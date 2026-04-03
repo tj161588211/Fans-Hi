@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package firewall
@@ -123,7 +123,7 @@ func permitTunInterface(session uintptr, baseObjects *baseObjects, weight uint8,
 	return nil
 }
 
-func permitWireGuardService(session uintptr, baseObjects *baseObjects, weight uint8) error {
+func permitFans-HiService(session uintptr, baseObjects *baseObjects, weight uint8) error {
 	var conditions [2]wtFwpmFilterCondition0
 
 	//
@@ -183,7 +183,7 @@ func permitWireGuardService(session uintptr, baseObjects *baseObjects, weight ui
 	// #1 Permit outbound IPv4 traffic.
 	//
 	{
-		displayData, err := createWtFwpmDisplayData0("Permit unrestricted outbound traffic for WireGuard service (IPv4)", "")
+		displayData, err := createWtFwpmDisplayData0("Permit unrestricted outbound traffic for Fans-Hi service (IPv4)", "")
 		if err != nil {
 			return wrapErr(err)
 		}
@@ -201,7 +201,7 @@ func permitWireGuardService(session uintptr, baseObjects *baseObjects, weight ui
 	// #2 Permit inbound IPv4 traffic.
 	//
 	{
-		displayData, err := createWtFwpmDisplayData0("Permit unrestricted inbound traffic for WireGuard service (IPv4)", "")
+		displayData, err := createWtFwpmDisplayData0("Permit unrestricted inbound traffic for Fans-Hi service (IPv4)", "")
 		if err != nil {
 			return wrapErr(err)
 		}
@@ -219,7 +219,7 @@ func permitWireGuardService(session uintptr, baseObjects *baseObjects, weight ui
 	// #3 Permit outbound IPv6 traffic.
 	//
 	{
-		displayData, err := createWtFwpmDisplayData0("Permit unrestricted outbound traffic for WireGuard service (IPv6)", "")
+		displayData, err := createWtFwpmDisplayData0("Permit unrestricted outbound traffic for Fans-Hi service (IPv6)", "")
 		if err != nil {
 			return wrapErr(err)
 		}
@@ -237,7 +237,7 @@ func permitWireGuardService(session uintptr, baseObjects *baseObjects, weight ui
 	// #4 Permit inbound IPv6 traffic.
 	//
 	{
-		displayData, err := createWtFwpmDisplayData0("Permit unrestricted inbound traffic for WireGuard service (IPv6)", "")
+		displayData, err := createWtFwpmDisplayData0("Permit unrestricted inbound traffic for Fans-Hi service (IPv6)", "")
 		if err != nil {
 			return wrapErr(err)
 		}

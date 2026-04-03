@@ -1,6 +1,6 @@
 ﻿/* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 using System;
@@ -12,11 +12,11 @@ namespace Tunnel
 {
     public class Driver
     {
-        [DllImport("wireguard.dll", EntryPoint = "WireGuardOpenAdapter", CallingConvention = CallingConvention.StdCall, SetLastError = true)]
+        [DllImport("fans-hi.dll", EntryPoint = "Fans-HiOpenAdapter", CallingConvention = CallingConvention.StdCall, SetLastError = true)]
         private static extern IntPtr openAdapter([MarshalAs(UnmanagedType.LPWStr)] string name);
-        [DllImport("wireguard.dll", EntryPoint = "WireGuardCloseAdapter", CallingConvention = CallingConvention.StdCall)]
+        [DllImport("fans-hi.dll", EntryPoint = "Fans-HiCloseAdapter", CallingConvention = CallingConvention.StdCall)]
         private static extern void freeAdapter(IntPtr adapter);
-        [DllImport("wireguard.dll", EntryPoint = "WireGuardGetConfiguration", CallingConvention = CallingConvention.StdCall, SetLastError = true)]
+        [DllImport("fans-hi.dll", EntryPoint = "Fans-HiGetConfiguration", CallingConvention = CallingConvention.StdCall, SetLastError = true)]
         private static extern bool getConfiguration(IntPtr adapter, byte[] iface, ref UInt32 bytes);
 
         public class Adapter

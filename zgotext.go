@@ -83,7 +83,7 @@ var messageKeyToIndex = map[string]int{
 	"%s ago":                                  17,
 	"%s received, %s sent":                    69,
 	"%s: %q":                                  23,
-	"&About WireGuard…":                       106,
+	"&About Fans-Hi…":                       106,
 	"&Activate":                               50,
 	"&Block untunneled traffic (kill-switch)": 80,
 	"&Configuration:":                         83,
@@ -103,7 +103,7 @@ var messageKeyToIndex = map[string]int{
 	"(unknown)":                             79,
 	"A name is required.":                   85,
 	"A tunnel was unable to be removed: %s": 155,
-	"About WireGuard":                       44,
+	"About Fans-Hi":                       44,
 	"Activating":                            94,
 	"Active":                                93,
 	"Add &empty tunnel…":                    132,
@@ -115,8 +115,8 @@ var messageKeyToIndex = map[string]int{
 	"Allowed IPs:":                          58,
 	"An Update is Available!":               127,
 	"An interface must have a private key":  39,
-	"An update to WireGuard is available. It is highly advisable to update without delay.":        165,
-	"An update to WireGuard is now available. You are advised to update as soon as possible.":     129,
+	"An update to Fans-Hi is available. It is highly advisable to update without delay.":        165,
+	"An update to Fans-Hi is now available. You are advised to update as soon as possible.":     129,
 	"Another tunnel already exists with the name ‘%s’":                                            143,
 	"Another tunnel already exists with the name ‘%s’.":                                           89,
 	"App version: %s\nDriver version: %s\nGo version: %s\nOperating system: %s\nArchitecture: %s": 173,
@@ -141,7 +141,7 @@ var messageKeyToIndex = map[string]int{
 	"Edit tunnel":                                                                                 76,
 	"Endpoint:":                                                                                   59,
 	"Error":                                                                                       0,
-	"Error Exiting WireGuard":                                                                     163,
+	"Error Exiting Fans-Hi":                                                                     163,
 	"Error: ":                                                                                     171,
 	"Error: %v. Please try again.":                                                                169,
 	"Export all tunnels to &zip…":                                                                 137,
@@ -210,28 +210,28 @@ var messageKeyToIndex = map[string]int{
 	"Unable to delete tunnel":                                                                     154,
 	"Unable to delete tunnels":                                                                    156,
 	"Unable to determine whether the process is running under WOW64: %v":                          4,
-	"Unable to exit service due to: %v. You may want to stop WireGuard from the service manager.": 164,
+	"Unable to exit service due to: %v. You may want to stop Fans-Hi from the service manager.": 164,
 	"Unable to import configuration: %v":                                                          144,
 	"Unable to list existing tunnels":                                                             87,
 	"Unable to open current process token: %v":                                                    6,
-	"Unable to wait for WireGuard window to appear: %v":                                           111,
+	"Unable to wait for Fans-Hi window to appear: %v":                                           111,
 	"Unknown state":    97,
 	"Update Now":       167,
 	"Usage: %s [\n%s]": 2,
 	"When a configuration has exactly one peer, and that peer has an allowed IPs containing at least one of 0.0.0.0/0 or ::/0, and the interface does not have table off, then the tunnel service engages a firewall ruleset to block all traffic that is neither to nor from the tunnel interface or is to the wrong DNS server, with special exceptions for DHCP and NDP.": 176,
-	"WireGuard Activated":        119,
-	"WireGuard Deactivated":      121,
-	"WireGuard Detection Error":  110,
-	"WireGuard Tunnel Error":     123,
-	"WireGuard Update Available": 128,
-	"WireGuard is running, but the UI is only accessible from desktops of the Builtin %s group.": 8,
-	"WireGuard logo image": 45,
-	"WireGuard may only be used by users who are a member of the Builtin %s group.": 7,
-	"WireGuard system tray icon did not appear after 30 seconds.":                   9,
-	"WireGuard: %s":          124,
-	"WireGuard: Deactivated": 112,
+	"Fans-Hi Activated":        119,
+	"Fans-Hi Deactivated":      121,
+	"Fans-Hi Detection Error":  110,
+	"Fans-Hi Tunnel Error":     123,
+	"Fans-Hi Update Available": 128,
+	"Fans-Hi is running, but the UI is only accessible from desktops of the Builtin %s group.": 8,
+	"Fans-Hi logo image": 45,
+	"Fans-Hi may only be used by users who are a member of the Builtin %s group.": 7,
+	"Fans-Hi system tray icon did not appear after 30 seconds.":                   9,
+	"Fans-Hi: %s":          124,
+	"Fans-Hi: Deactivated": 112,
 	"Writing file failed":    91,
-	"You must use the native version of WireGuard on this computer.": 5,
+	"You must use the native version of Fans-Hi on this computer.": 5,
 	"[EnumerationSeparator]":            42,
 	"[UnitSeparator]":                   43,
 	"[none specified]":                  40,
@@ -304,11 +304,11 @@ const caData string = "" + // Size: 5211 bytes
 	"\x02Error\x02(sense argument): eleva i instala el servei d'administrador" +
 	"\x02Ús: %[1]s [\x0a%[2]s]\x02Opcions de línia d'ordres\x02No s'ha pogut " +
 	"determinar si el procés corre sota WOW64: %[1]v\x02Heu de fer servir la " +
-	"versio nativa de WireGuard en aquest ordinador.\x02No s'ha pogut obrir e" +
-	"l token del procés actual: %[1]v\x02WireGuard només es pot fer servir pe" +
-	"r els usuaris que són membres del grup del sistema %[1]s.\x02WireGuard s" +
+	"versio nativa de Fans-Hi en aquest ordinador.\x02No s'ha pogut obrir e" +
+	"l token del procés actual: %[1]v\x02Fans-Hi només es pot fer servir pe" +
+	"r els usuaris que són membres del grup del sistema %[1]s.\x02Fans-Hi s" +
 	"'està executsnt, pero la interfície gràfica només és accessible als usua" +
-	"ris que són membres del grup del sistema %[1]s.\x02La icona de WireGuard" +
+	"ris que són membres del grup del sistema %[1]s.\x02La icona de Fans-Hi" +
 	" de la safata del sistema no ha aparegut després de 30 segons.\x02Ara" +
 	"\x02El rellotge del sistema s'ha atraçat!\x14\x01\x81\x01\x00\x02\x0a" +
 	"\x02%[1]d any\x00\x0b\x02%[1]d anys\x14\x01\x81\x01\x00\x02\x0a\x02%[1]d" +
@@ -326,7 +326,7 @@ const caData string = "" + // Size: 5211 bytes
 	"au ha de tenir un valor\x02La clau no és vàlida per la secció [Interface" +
 	"]\x02La clau no és vàlida per la secció [Peer]\x02Una interfície ha de t" +
 	"enir una clau privada\x02[no especificat]\x02Tots els parells han de ten" +
-	"ir claus públiques\x02, \x02, \x02Sobre WireGuard\x02Logo de WireGuard" +
+	"ir claus públiques\x02, \x02, \x02Sobre Fans-Hi\x02Logo de Fans-Hi" +
 	"\x02Tanca\x02♥ & Dona!\x02Estat:\x02&Desactiva\x02&Activa\x02Clau públic" +
 	"a:\x02Port d'escolta:\x02MTU:\x02Adreces:\x02Servidors DNS:\x02Scripts:" +
 	"\x02Clau precompartida:\x02IPs permeses:\x02Extrem:\x02Missatge de persi" +
@@ -345,17 +345,17 @@ const caData string = "" + // Size: 5211 bytes
 	"ivant\x02Inactiu\x02Desactivant\x02Estat desconegut\x02Registre\x02&Copi" +
 	"a\x02Selecciona-ho tot\x02Desa en un arxiu…\x02Temps\x02Missatge de regi" +
 	"stre\x02Fitxers de text (*.txt)|*.txt|Tots els fitxers (*.*)|*.*\x02Expo" +
-	"rta registre a fitxer\x02&Sobre WireGuard…\x02Error de túnel\x02%[1]s" +
+	"rta registre a fitxer\x02&Sobre Fans-Hi…\x02Error de túnel\x02%[1]s" +
 	"\x0a\x0aSi us plau, consulteu el registre per més informació.\x02%[1]s (" +
-	"desactualitzat)\x02Error en detectar WireGuard\x02No ha estat possible e" +
-	"sperar que aparegui la finestra de WireGuard: %[1]v\x02WireGuard: Desact" +
+	"desactualitzat)\x02Error en detectar Fans-Hi\x02No ha estat possible e" +
+	"sperar que aparegui la finestra de Fans-Hi: %[1]v\x02Fans-Hi: Desact" +
 	"ivat\x02Estat: Desconegut\x02Adreces: Cap\x02&Administrar túnels…\x02&Im" +
-	"portar túnel(s) des d'un fitxer…\x02&Surt\x02&Túnels\x02WireGuard Activa" +
-	"t\x02El túnel %[1]s ha estat activat.\x02WireGuard Desactivat\x02El túne" +
-	"l %[1]s ha estat desactivat.\x02Error en el túnel de WireGuard\x02WireGu" +
+	"portar túnel(s) des d'un fitxer…\x02&Surt\x02&Túnels\x02Fans-Hi Activa" +
+	"t\x02El túnel %[1]s ha estat activat.\x02Fans-Hi Desactivat\x02El túne" +
+	"l %[1]s ha estat desactivat.\x02Error en el túnel de Fans-Hi\x02WireGu" +
 	"ard: %[1]s\x02Estat: %[1]s\x02Adreces: %[1]s\x02Hi ha una actualització " +
-	"disponible!\x02Actualització de WireGuard disponible\x02Hi ha una actual" +
-	"ització de WireGuard. Es recomana actualitzar el més aviat millor.\x02Tú" +
+	"disponible!\x02Actualització de Fans-Hi disponible\x02Hi ha una actual" +
+	"ització de Fans-Hi. Es recomana actualitzar el més aviat millor.\x02Tú" +
 	"nels\x02&Editar\x02Afegir &túnel buit…\x02Afegir túnel\x02Eliminar túnel" +
 	"(s) seleccionats\x02Exportar túnels a zip\x02&Alterna\x02Exportar tots e" +
 	"ls túnels a &zip…\x02Editar túnels &seleccionats…\x02&Eliminar túnel(s) " +
@@ -377,9 +377,9 @@ const caData string = "" + // Size: 5211 bytes
 	"de configuració (*.zip, *.conf)|*.zip;*.conf|Tots els fitxers (*.*)|*.*" +
 	"\x02Importar túnel(s) des d'un fitxer\x02Fitxers ZIP de configuració (*." +
 	"zip)|*.zip\x02Exportar túnels a zip\x02%[1]s (compilació no signada, sen" +
-	"se actualitzacions)\x02Error al sortir de WireGuard\x02No s'ha pogut sor" +
-	"tir del servei a causa de l'error: %[1]v. Pot intentar aturar WireGuard " +
-	"des de l'administrador de serveis.\x02Una actualització per WireGuard es" +
+	"se actualitzacions)\x02Error al sortir de Fans-Hi\x02No s'ha pogut sor" +
+	"tir del servei a causa de l'error: %[1]v. Pot intentar aturar Fans-Hi " +
+	"des de l'administrador de serveis.\x02Una actualització per Fans-Hi es" +
 	"tà disponible. Es recomana actualitzar immediatament.\x02Estat: Esperant" +
 	" a l'usuari\x02Actualitza ara\x02Estat: Esperant el servei d'actualitzac" +
 	"ions\x02Error: %[1]v. Si us plau, torneu-ho a provar.\x02Estat: Completa" +
@@ -443,9 +443,9 @@ const csData string = "" + // Size: 5423 bytes
 	"\x02Chyba\x02(žádný argument): Zvýšit oprávnění a instalovat službu sprá" +
 	"vce\x02Použití: %[1]s [\x0a%[2]s]\x02Možnosti příkazového řádku\x02Nelze" +
 	" zjistit, zda proces běží pod WOW64: %[1]v\x02Musíte použít nativní verz" +
-	"i aplikace WireGuard na tomto počítači.\x02Nelze otevřít token aktuálníh" +
-	"o procesu: %[1]v\x02WireGuard můžou používat pouze uživatelé, kteří jsou" +
-	" členy Builtin skupiny %[1]s.\x02WireGuard je spuštěn, ale uživatelské r" +
+	"i aplikace Fans-Hi na tomto počítači.\x02Nelze otevřít token aktuálníh" +
+	"o procesu: %[1]v\x02Fans-Hi můžou používat pouze uživatelé, kteří jsou" +
+	" členy Builtin skupiny %[1]s.\x02Fans-Hi je spuštěn, ale uživatelské r" +
 	"ozhraní je přístupné pouze uživatelům Builtin skupiny %[1]s.\x02Ikona Wi" +
 	"reGuard se ani po 30 sekundách nezobrazila na systémové liště.\x02Teď" +
 	"\x02Systémové hodiny byly posunuty dozadu!\x14\x01\x81\x01\x00\x04\x0b" +
@@ -466,7 +466,7 @@ const csData string = "" + // Size: 5423 bytes
 	"ělovač (znak 'rovná se')\x02Klíč musí mít hodnotu\x02Neplatný klíč pro " +
 	"sekci [Interface]\x02Neplatný klíč pro sekci [Peer]\x02Rozhraní musí obs" +
 	"ahovat soukromý klíč\x02[není specifikováno]\x02Všichni peeři musí mít v" +
-	"eřejné klíče\x02, \x02, \x02O aplikaci WireGuard\x02Obrázek loga WireGua" +
+	"eřejné klíče\x02, \x02, \x02O aplikaci Fans-Hi\x02Obrázek loga WireGua" +
 	"rd\x02Zavřít\x02♥ &Darovat!\x02Stav:\x02&Deaktivovat\x02&Aktivovat\x02Ve" +
 	"řejný klíč:\x02Port pro naslouchání:\x02MTU:\x02Adresy:\x02DNS servery:" +
 	"\x02Skripty:\x02Předsdílený klíč:\x02Povolené IP:\x02Endpoint:\x02Persis" +
@@ -484,16 +484,16 @@ const csData string = "" + // Size: 5423 bytes
 	"sat?\x02Aktivní\x02Aktivuji\x02Neaktivní\x02Deaktivuji\x02Neznámý stav" +
 	"\x02Záznamy\x02&Kopírovat\x02Vybr&at vše\x02&Uložit do souboru…\x02Čas" +
 	"\x02Zpráva logu\x02Textové soubory (*.txt)|*.txt|Všechny soubory (*.*)|*" +
-	".*\x02Exportovat záznam do souboru\x02&O aplikaci WireGuard…\x02Chyba tu" +
+	".*\x02Exportovat záznam do souboru\x02&O aplikaci Fans-Hi…\x02Chyba tu" +
 	"nelu\x02%[1]s\x0a\x0aPro více informací se prosím podívejte do logu.\x02" +
-	"%[1]s (neaktuální)\x02Chyba při detekci WireGuard\x02Nelze čekat na zobr" +
-	"azení okna WireGuard: %[1]v\x02WireGuard: Deaktivován\x02Stav: Neznámý" +
+	"%[1]s (neaktuální)\x02Chyba při detekci Fans-Hi\x02Nelze čekat na zobr" +
+	"azení okna Fans-Hi: %[1]v\x02Fans-Hi: Deaktivován\x02Stav: Neznámý" +
 	"\x02Adresy: žádné\x02Spravovat tunely…\x02&Importovat tunel(y) ze soubor" +
-	"u…\x02U&končit\x02&Tunely\x02WireGuard aktivován\x02Tunel %[1]s byl akti" +
-	"vován.\x02WireGuard deaktivován\x02Tunel %[1]s byl deaktivován.\x02WireG" +
-	"uard Chyba Tunelu\x02WireGuard: %[1]s\x02Stav: %[1]s\x02Adresy: %[1]s" +
-	"\x02Aktualizace je k dispozici!\x02Aktualizace WireGuard je k dispozici" +
-	"\x02Aktualizace aplikace WireGuard je nyní k dispozici. Doporučujeme ji " +
+	"u…\x02U&končit\x02&Tunely\x02Fans-Hi aktivován\x02Tunel %[1]s byl akti" +
+	"vován.\x02Fans-Hi deaktivován\x02Tunel %[1]s byl deaktivován.\x02WireG" +
+	"uard Chyba Tunelu\x02Fans-Hi: %[1]s\x02Stav: %[1]s\x02Adresy: %[1]s" +
+	"\x02Aktualizace je k dispozici!\x02Aktualizace Fans-Hi je k dispozici" +
+	"\x02Aktualizace aplikace Fans-Hi je nyní k dispozici. Doporučujeme ji " +
 	"aktualizovat co nejdříve.\x02Tunely\x02&Upravit\x02Přidat &prázdný tunel" +
 	"…\x02Přidat tunel\x02Odstranit vybrané tunely\x02Exportovat všechny tu" +
 	"nely do zip\x02&Přepnout\x02Exportovat všechny tunely do &zip…\x02Upravi" +
@@ -520,9 +520,9 @@ const csData string = "" + // Size: 5423 bytes
 	"nfigurace souborů (*.zip, *.conf)|*.zip; *.conf|Všechny soubory (*.*)|*." +
 	"*\x02Importovat tunel(y) ze souboru\x02Konfigurace souborů ZIP (*.zip)|*" +
 	".zip\x02Exportovat tunely do zip\x02%[1]s (nepodepsaná verze, žádné aktu" +
-	"alizace)\x02Chyba při ukončování aplikace WireGuard\x02Nelze ukončit slu" +
-	"žbu z důvodu: %[1]v. WireGuard můžete zastavit ve správci služeb.\x02Ak" +
-	"tualizace aplikace WireGuard je nyní k dispozici. Silně doporučujeme ji " +
+	"alizace)\x02Chyba při ukončování aplikace Fans-Hi\x02Nelze ukončit slu" +
+	"žbu z důvodu: %[1]v. Fans-Hi můžete zastavit ve správci služeb.\x02Ak" +
+	"tualizace aplikace Fans-Hi je nyní k dispozici. Silně doporučujeme ji " +
 	"aktualizovat co nejdříve.\x02Stav: Čekání na uživatele\x02Aktualizovat n" +
 	"yní\x02Stav: Čeká se na službu aktualizací\x02Chyba: %[1]v. Zkuste to zn" +
 	"ovu.\x02Stav: Dokončeno!"
@@ -587,10 +587,10 @@ const deData string = "" + // Size: 5531 bytes
 	"noptionen\x02Es kann nicht festgestellt werden, ob der Prozess unter WOW" +
 	"64 ausgeführt wird: %[1]v\x02Sie müssen die Version von Wireguard benutz" +
 	"en, die für ihren Computer bestimmt ist.\x02Konnte aktuellen Prozess-Tok" +
-	"en nicht öffnen: %[1]v\x02WireGuard kann nur von Benutzern verwendet wer" +
-	"den, die Mitglied der Gruppe %[1]s sind.\x02WireGuard wird ausgeführt, a" +
+	"en nicht öffnen: %[1]v\x02Fans-Hi kann nur von Benutzern verwendet wer" +
+	"den, die Mitglied der Gruppe %[1]s sind.\x02Fans-Hi wird ausgeführt, a" +
 	"ber auf die Benutzeroberfläche kann nur von Desktops der Gruppe %[1]s zu" +
-	"gegriffen werden.\x02Das WireGuard-Taskleistensymbol ist nicht innerhalb" +
+	"gegriffen werden.\x02Das Fans-Hi-Taskleistensymbol ist nicht innerhalb" +
 	" von 30 Sekunden erschienen.\x02Jetzt\x02Die Systemuhr wurde zurück gest" +
 	"ellt!\x14\x01\x81\x01\x00\x02\x0b\x02%[1]d Jahr\x00\x0c\x02%[1]d Jahre" +
 	"\x14\x01\x81\x01\x00\x02\x0a\x02%[1]d Tag\x00\x0b\x02%[1]d Tage\x14\x01" +
@@ -609,7 +609,7 @@ const deData string = "" + // Size: 5531 bytes
 	"\x02Ungültiger Eintrag im [Peer] Abschnitt\x02Eine Schnittstelle muss ei" +
 	"nen privaten Schlssel enthalten\x02[nicht spezifiziert]\x02Alle Teilnehm" +
 	"er (peers) müssen öffentliche Schlüssel haben\x02, \x02, \x02Über WireGu" +
-	"ard\x02WireGuard Logo\x02Schließen\x02♥ &Spenden!\x02Status:\x02&Deaktiv" +
+	"ard\x02Fans-Hi Logo\x02Schließen\x02♥ &Spenden!\x02Status:\x02&Deaktiv" +
 	"ieren\x02&Aktivieren\x02Öffentlicher Schlüssel:\x02Eingangsport:\x02MTU:" +
 	"\x02Adressen:\x02DNS-Server:\x02Skripte:\x02Geteilter Schlüssel:\x02Erla" +
 	"ubte IPs:\x02Endpunkt:\x02Erhaltungsintervall:\x02Letzter Schlüsseltausc" +
@@ -629,17 +629,17 @@ const deData string = "" + // Size: 5531 bytes
 	"tzen?\x02Aktiv\x02Aktiviere\x02Inaktiv\x02Deaktiviere\x02Unbekannter Zus" +
 	"tand\x02Protokoll\x02&Kopieren\x02&Alles markieren\x02&In Datei Speicher" +
 	"n…\x02Zeit\x02Protokolleintrag\x02Textdateien (*.txt)|*.txt|Alle Dateien" +
-	" (*.*)|*.*\x02Exportiere Protokoll in Datei\x02&Über WireGuard…\x02Tunne" +
+	" (*.*)|*.*\x02Exportiere Protokoll in Datei\x02&Über Fans-Hi…\x02Tunne" +
 	"l Fehler\x02%[1]s\x0a\x0aBitte lesen Sie das Protokoll für weitere Infor" +
-	"mationen.\x02%[1]s (veraltet)\x02WireGuard Erkennungsfehler\x02Warten au" +
-	"f das Erscheinen des WireGuard Fensters nicht möglich: %[1]v \x02WireGua" +
+	"mationen.\x02%[1]s (veraltet)\x02Fans-Hi Erkennungsfehler\x02Warten au" +
+	"f das Erscheinen des Fans-Hi Fensters nicht möglich: %[1]v \x02WireGua" +
 	"rd: Deaktiviert\x02Status: Unbekannt\x02Adressen: Keine\x02Tunnel &verwa" +
 	"lten…\x02Tunnel aus Datei &importieren…\x02&Beenden\x02&Tunnel\x02WireGu" +
-	"ard aktiviert\x02Der Tunnel %[1]s wurde aktiviert.\x02WireGuard deaktivi" +
-	"ert\x02Der Tunnel %[1]s wurde deaktiviert.\x02WireGuard Tunnel Fehler" +
-	"\x02WireGuard: %[1]s\x02Status: %[1]s\x02Adressen: %[1]s\x02Eine Aktuali" +
-	"sierung ist verfügbar!\x02WireGuard Aktualisierung verfügbar\x02Eine Akt" +
-	"ualisierung für WireGuard ist jetzt verfügbar. Es wird empfohlen diese s" +
+	"ard aktiviert\x02Der Tunnel %[1]s wurde aktiviert.\x02Fans-Hi deaktivi" +
+	"ert\x02Der Tunnel %[1]s wurde deaktiviert.\x02Fans-Hi Tunnel Fehler" +
+	"\x02Fans-Hi: %[1]s\x02Status: %[1]s\x02Adressen: %[1]s\x02Eine Aktuali" +
+	"sierung ist verfügbar!\x02Fans-Hi Aktualisierung verfügbar\x02Eine Akt" +
+	"ualisierung für Fans-Hi ist jetzt verfügbar. Es wird empfohlen diese s" +
 	"chnellstmöglich durchzuführen.\x02Tunnel\x02&Bearbeiten\x02Einen &leeren" +
 	" Tunnel hinzufügen…\x02Tunnel hinzufügen\x02Markierte(n) Tunnel entferne" +
 	"n\x02Alle Tunnel in eine Zip-Datei exportieren\x02&Umschalten\x02Exporti" +
@@ -663,9 +663,9 @@ const deData string = "" + // Size: 5531 bytes
 	"erden.\x02Konfigurationsdateien (*.zip, *.conf)|*.zip;*.conf|Alle Dateie" +
 	"n (*.*)|*.*\x02Importiere Tunnel aus Datei\x02Konfigurations-ZIP-Dateien" +
 	" (*.zip)|*.zip\x02Exportiere Tunnel in Zip-Datei\x02%[1]s (unsigniert, k" +
-	"eine Aktualisierungen)\x02Fehler beim Beenden von WireGuard\x02Der Diens" +
-	"t konnte nicht gestoppt werden: %[1]v. Versuchen Sie WireGuard in der Di" +
-	"enstverwaltung zu beenden.\x02Eine Aktualisierung für WireGuard ist verf" +
+	"eine Aktualisierungen)\x02Fehler beim Beenden von Fans-Hi\x02Der Diens" +
+	"t konnte nicht gestoppt werden: %[1]v. Versuchen Sie Fans-Hi in der Di" +
+	"enstverwaltung zu beenden.\x02Eine Aktualisierung für Fans-Hi ist verf" +
 	"ügbar. Es ist höchst empfehlenswert diese sofort durchzuführen.\x02Stat" +
 	"us: Auf Nutzer warten\x02Jetzt aktualisieren\x02Status: Auf Aktualisieru" +
 	"ngsdienst warten\x02Fehler: %[1]v. Bitte versuchen Sie es erneut.\x02Sta" +
@@ -729,10 +729,10 @@ const enData string = "" + // Size: 5101 bytes
 	"\x02Error\x02(no argument): elevate and install manager service\x02Usage" +
 	": %[1]s [\x0a%[2]s]\x02Command Line Options\x02Unable to determine wheth" +
 	"er the process is running under WOW64: %[1]v\x02You must use the native " +
-	"version of WireGuard on this computer.\x02Unable to open current process" +
-	" token: %[1]v\x02WireGuard may only be used by users who are a member of" +
-	" the Builtin %[1]s group.\x02WireGuard is running, but the UI is only ac" +
-	"cessible from desktops of the Builtin %[1]s group.\x02WireGuard system t" +
+	"version of Fans-Hi on this computer.\x02Unable to open current process" +
+	" token: %[1]v\x02Fans-Hi may only be used by users who are a member of" +
+	" the Builtin %[1]s group.\x02Fans-Hi is running, but the UI is only ac" +
+	"cessible from desktops of the Builtin %[1]s group.\x02Fans-Hi system t" +
 	"ray icon did not appear after 30 seconds.\x02Now\x02System clock wound b" +
 	"ackward!\x14\x01\x81\x01\x00\x02\x0b\x02%[1]d year\x00\x0c\x02%[1]d year" +
 	"s\x14\x01\x81\x01\x00\x02\x0a\x02%[1]d day\x00\x0b\x02%[1]d days\x14\x01" +
@@ -748,7 +748,7 @@ const enData string = "" + // Size: 5101 bytes
 	"ig key is missing an equals separator\x02Key must have a value\x02Invali" +
 	"d key for [Interface] section\x02Invalid key for [Peer] section\x02An in" +
 	"terface must have a private key\x02[none specified]\x02All peers must ha" +
-	"ve public keys\x02, \x02, \x02About WireGuard\x02WireGuard logo image" +
+	"ve public keys\x02, \x02, \x02About Fans-Hi\x02Fans-Hi logo image" +
 	"\x02Close\x02♥ &Donate!\x02Status:\x02&Deactivate\x02&Activate\x02Public" +
 	" key:\x02Listen port:\x02MTU:\x02Addresses:\x02DNS servers:\x02Scripts:" +
 	"\x02Preshared key:\x02Allowed IPs:\x02Endpoint:\x02Persistent keepalive:" +
@@ -765,16 +765,16 @@ const enData string = "" + // Size: 5101 bytes
 	"ou want to overwrite it?\x02Active\x02Activating\x02Inactive\x02Deactiva" +
 	"ting\x02Unknown state\x02Log\x02&Copy\x02Select &all\x02&Save to file…" +
 	"\x02Time\x02Log message\x02Text Files (*.txt)|*.txt|All Files (*.*)|*.*" +
-	"\x02Export log to file\x02&About WireGuard…\x02Tunnel Error\x02%[1]s\x0a" +
+	"\x02Export log to file\x02&About Fans-Hi…\x02Tunnel Error\x02%[1]s\x0a" +
 	"\x0aPlease consult the log for more information.\x02%[1]s (out of date)" +
-	"\x02WireGuard Detection Error\x02Unable to wait for WireGuard window to " +
-	"appear: %[1]v\x02WireGuard: Deactivated\x02Status: Unknown\x02Addresses:" +
+	"\x02Fans-Hi Detection Error\x02Unable to wait for Fans-Hi window to " +
+	"appear: %[1]v\x02Fans-Hi: Deactivated\x02Status: Unknown\x02Addresses:" +
 	" None\x02&Manage tunnels…\x02&Import tunnel(s) from file…\x02E&xit\x02&T" +
-	"unnels\x02WireGuard Activated\x02The %[1]s tunnel has been activated." +
-	"\x02WireGuard Deactivated\x02The %[1]s tunnel has been deactivated.\x02W" +
-	"ireGuard Tunnel Error\x02WireGuard: %[1]s\x02Status: %[1]s\x02Addresses:" +
-	" %[1]s\x02An Update is Available!\x02WireGuard Update Available\x02An up" +
-	"date to WireGuard is now available. You are advised to update as soon as" +
+	"unnels\x02Fans-Hi Activated\x02The %[1]s tunnel has been activated." +
+	"\x02Fans-Hi Deactivated\x02The %[1]s tunnel has been deactivated.\x02W" +
+	"ireGuard Tunnel Error\x02Fans-Hi: %[1]s\x02Status: %[1]s\x02Addresses:" +
+	" %[1]s\x02An Update is Available!\x02Fans-Hi Update Available\x02An up" +
+	"date to Fans-Hi is now available. You are advised to update as soon as" +
 	" possible.\x02Tunnels\x02&Edit\x02Add &empty tunnel…\x02Add Tunnel\x02Re" +
 	"move selected tunnel(s)\x02Export all tunnels to zip\x02&Toggle\x02Expor" +
 	"t all tunnels to &zip…\x02Edit &selected tunnel…\x02&Remove selected tun" +
@@ -795,9 +795,9 @@ const enData string = "" + // Size: 5101 bytes
 	"re unable to be removed.\x02Configuration Files (*.zip, *.conf)|*.zip;*." +
 	"conf|All Files (*.*)|*.*\x02Import tunnel(s) from file\x02Configuration " +
 	"ZIP Files (*.zip)|*.zip\x02Export tunnels to zip\x02%[1]s (unsigned buil" +
-	"d, no updates)\x02Error Exiting WireGuard\x02Unable to exit service due " +
-	"to: %[1]v. You may want to stop WireGuard from the service manager.\x02A" +
-	"n update to WireGuard is available. It is highly advisable to update wit" +
+	"d, no updates)\x02Error Exiting Fans-Hi\x02Unable to exit service due " +
+	"to: %[1]v. You may want to stop Fans-Hi from the service manager.\x02A" +
+	"n update to Fans-Hi is available. It is highly advisable to update wit" +
 	"hout delay.\x02Status: Waiting for user\x02Update Now\x02Status: Waiting" +
 	" for updater service\x02Error: %[1]v. Please try again.\x02Status: Compl" +
 	"ete!\x04\x00\x01 \x07\x02Error:\x04\x00\x01 \x14\x02Invalid IP address:" +
@@ -869,11 +869,11 @@ const es_ESData string = "" + // Size: 5420 bytes
 	"\x02Error\x02(sin argumento): eleve e instale el servicio de administrad" +
 	"or\x02Uso: %[1]s [\x0a%[2]s]\x02Opciones de línea de comandos\x02No fue " +
 	"posible determinar si el proceso se está ejecutando bajo WOW64: %[1]v" +
-	"\x02Debe usar la versión nativa de WireGuard en este equipo.\x02No fue p" +
-	"osible abrir el token del proceso actual: %[1]v\x02WireGuard solo puede " +
+	"\x02Debe usar la versión nativa de Fans-Hi en este equipo.\x02No fue p" +
+	"osible abrir el token del proceso actual: %[1]v\x02Fans-Hi solo puede " +
 	"ser usado por usuarios que sean miembros del grupo integrado %[1]s.\x02W" +
 	"ireGuard se está ejecutando, pero la interfaz de usuario solo es accesib" +
-	"le desde escritorios del grupo integrado %[1]s.\x02El icono WireGuard de" +
+	"le desde escritorios del grupo integrado %[1]s.\x02El icono Fans-Hi de" +
 	" la bandeja del sistema no apareció después de 30 segundos.\x02Ahora\x02" +
 	"¡El reloj del sistema ha retrocedido!\x14\x01\x81\x01\x00\x02\x0b\x02%[" +
 	"1]d año\x00\x0c\x02%[1]d años\x14\x01\x81\x01\x00\x02\x0b\x02%[1]d día" +
@@ -891,8 +891,8 @@ const es_ESData string = "" + // Size: 5420 bytes
 	"\x02La clave debe tener un valor\x02La clave no es válida para la secció" +
 	"n [Interface]\x02La clave no es válida para la sección [Peer]\x02Una int" +
 	"erfaz debe tener una clave privada\x02[ninguno especificado]\x02Todos lo" +
-	"s pares deben tener claves públicas\x02, \x02, \x02Acerca de WireGuard" +
-	"\x02Logotipo de WireGuard\x02Cerrar\x02♥ &¡Dona!\x02Estado:\x02&Desactiv" +
+	"s pares deben tener claves públicas\x02, \x02, \x02Acerca de Fans-Hi" +
+	"\x02Logotipo de Fans-Hi\x02Cerrar\x02♥ &¡Dona!\x02Estado:\x02&Desactiv" +
 	"ar\x02&Activar\x02Clave pública:\x02Puerto de escucha:\x02MTU:\x02Direcc" +
 	"iones:\x02Servidores DNS:\x02Secuencias de comandos:\x02Clave compartida" +
 	":\x02IPs permitidas:\x02Endpoint:\x02Keepalive persistente:\x02Último sa" +
@@ -912,17 +912,17 @@ const es_ESData string = "" + // Size: 5420 bytes
 	"sconocido\x02Registro\x02&Copiar\x02Seleccionar &todos\x02&Guardar en ar" +
 	"chivo…\x02Tiempo\x02Mensaje del registro\x02Archivos de texto (*.txt)|*." +
 	"txt|Todos los archivos (*.*)|*.*\x02Exportar registro a archivo\x02&Acer" +
-	"ca de WireGuard…\x02Error en el túnel\x02%[1]s\x0a\x0aPor favor, consult" +
+	"ca de Fans-Hi…\x02Error en el túnel\x02%[1]s\x0a\x0aPor favor, consult" +
 	"e el registro para más información.\x02%[1]s (desactualizado)\x02Error a" +
-	"l detectar WireGuard\x02No fue posible esperar a que aparezca la ventana" +
-	" de WireGuard: %[1]v\x02WireGuard: Desactivado\x02Estado: Desconocido" +
+	"l detectar Fans-Hi\x02No fue posible esperar a que aparezca la ventana" +
+	" de Fans-Hi: %[1]v\x02Fans-Hi: Desactivado\x02Estado: Desconocido" +
 	"\x02Direcciones: Ninguna\x02&Administrar túneles…\x02&Importar túnel(es)" +
-	" desde archivo…\x02&Salir\x02&Túneles\x02WireGuard Activado\x02El túnel " +
-	"%[1]s ha sido activado.\x02WireGuard Desactivado\x02El túnel %[1]s ha si" +
-	"do desactivado.\x02Error en el túnel de WireGuard\x02WireGuard: %[1]s" +
+	" desde archivo…\x02&Salir\x02&Túneles\x02Fans-Hi Activado\x02El túnel " +
+	"%[1]s ha sido activado.\x02Fans-Hi Desactivado\x02El túnel %[1]s ha si" +
+	"do desactivado.\x02Error en el túnel de Fans-Hi\x02Fans-Hi: %[1]s" +
 	"\x02Estado: %[1]s\x02Direcciones: %[1]s\x02¡Hay una actualización dispon" +
-	"ible!\x02Actualización de WireGuard disponible\x02Está disponible una ac" +
-	"tualización de WireGuard. Se recomienda actualizar lo antes posible.\x02" +
+	"ible!\x02Actualización de Fans-Hi disponible\x02Está disponible una ac" +
+	"tualización de Fans-Hi. Se recomienda actualizar lo antes posible.\x02" +
 	"Túneles\x02&Editar\x02Agregar &túnel vacío…\x02Agregar túnel\x02Eliminar" +
 	" túnel(es) seleccionados\x02Exportar todos los túneles a ZIP\x02&Cambiar" +
 	" estado\x02Exportar todos los túneles a &ZIP…\x02Editar túneles &selecci" +
@@ -945,8 +945,8 @@ const es_ESData string = "" + // Size: 5420 bytes
 	"ción (*.zip, *.conf)|*.zip;*.conf|All Files (*.*)|*.*\x02Importar túnel(" +
 	"es) desde archivo\x02Archivos ZIP de configuración (*.zip)|*.zip\x02Expo" +
 	"rtar túneles a ZIP\x02%[1]s (compilación no firmada, sin actualizaciones" +
-	")\x02Error al salir de WireGuard\x02No fue posible terminar el servicio " +
-	"debido a: %[1]v. Puede intentar detener WireGuard desde el administrador" +
+	")\x02Error al salir de Fans-Hi\x02No fue posible terminar el servicio " +
+	"debido a: %[1]v. Puede intentar detener Fans-Hi desde el administrador" +
 	" de servicios.\x02Hay una actualización de Wireguard disponible. Es muy " +
 	"recomendable actualizar de inmediato.\x02Estado: Esperando al usuario" +
 	"\x02Actualizar ahora\x02Estado: Esperando al servicio de actualización" +
@@ -1010,9 +1010,9 @@ const etData string = "" + // Size: 4916 bytes
 	"\x02Viga\x02(tühi muutuja): paigalda haldusteenus ülemõigustega\x02Kasut" +
 	"us: %[1]s [ \x0a%[2]s]\x02Käsurea valikud\x02Pole võimalik tuvastada, ka" +
 	"s protsess töötab WOW64 kontekstis: %[1]v\x02Peate kasutama antud arvuti" +
-	"ga sobivat WireGuard'i versiooni.\x02Praeguse protsessi tähist ei saa av" +
-	"ada: %[1]v\x02WireGuard'i võivad kasutada ainult kasutajad, kes on sisse" +
-	"ehitatud %[1]s grupi liikmed.\x02WireGuard töötab, aga kasutajaliides on" +
+	"ga sobivat Fans-Hi'i versiooni.\x02Praeguse protsessi tähist ei saa av" +
+	"ada: %[1]v\x02Fans-Hi'i võivad kasutada ainult kasutajad, kes on sisse" +
+	"ehitatud %[1]s grupi liikmed.\x02Fans-Hi töötab, aga kasutajaliides on" +
 	" ainult ligipääsetav sisseehitatud %[1]s grupi töölaudadest.\x02WireGuar" +
 	"d'i süsteemisalve ikoon ei ilmunud 30 sekundi jooksul.\x02Nüüd\x02Süstee" +
 	"mi kella on tagasi keritud!\x14\x01\x81\x01\x00\x02\x0c\x02%[1]d aasta" +
@@ -1030,7 +1030,7 @@ const etData string = "" + // Size: 4916 bytes
 	"tmel on võrdusmärk eraldajana puudu\x02Võti peab omama väärtust\x02Sobim" +
 	"atu võti [Interface] lõigus\x02Sobimatu võti [Peer] lõigus\x02Liides pea" +
 	"b omama privaatvõtit\x02[pole määratud]\x02Kõik partnerid peavad omama a" +
-	"valikke võtmeid\x02, \x02, \x02WireGuard'ist\x02WireGuard logo pilt\x02S" +
+	"valikke võtmeid\x02, \x02, \x02Fans-Hi'ist\x02Fans-Hi logo pilt\x02S" +
 	"ulge\x02♥ &Anneta!\x02Staatus:\x02&Ühendu lahti\x02&Ühenda\x02Avalik võt" +
 	"i:\x02Kuulamisport:\x02MTU:\x02Aadressid:\x02DNS-serverid:\x02Skriptid:" +
 	"\x02Eeljagatud võti:\x02Lubatud IP-aadressid:\x02Lõpp-punkt:\x02Kestev ü" +
@@ -1050,14 +1050,14 @@ const etData string = "" + // Size: 4916 bytes
 	"\x02Logi\x02&Kopeeri\x02Vali &kõik\x02&Salvesta faili…\x02Aeg\x02Logisõn" +
 	"um\x02Tekstifailid (*.txt)|*.txt|Kõik failid (*.*)|*.*\x02Ekspordi logid" +
 	" faili\x02WireGu&ard'ist…\x02Tunneli viga\x02%[1]s\x0a\x0aLisainformatsi" +
-	"ooni saamiseks palun vaadake logisid.\x02%[1]s (uuendamata)\x02WireGuard" +
-	"'i tuvastusviga\x02WireGuard'i akna ilmumise ootamine ebaõnnestus: %[1]v" +
-	"\x02WireGuard: Lahti ühendatud\x02Staatus: Tundmatu olek\x02Aadressid: P" +
+	"ooni saamiseks palun vaadake logisid.\x02%[1]s (uuendamata)\x02Fans-Hi" +
+	"'i tuvastusviga\x02Fans-Hi'i akna ilmumise ootamine ebaõnnestus: %[1]v" +
+	"\x02Fans-Hi: Lahti ühendatud\x02Staatus: Tundmatu olek\x02Aadressid: P" +
 	"ole\x02&Halda tunneleid…\x02&Impordi tunnel(id) failist…\x02Sul&e\x02&Tu" +
-	"nnelid\x02WireGuard ühendatud\x02Tunnel '%[1]s' on ühendatud.\x02WireGua" +
-	"rd lahti ühendatud\x02Tunnel '%[1]s' on lahti ühendatud.\x02WireGuard tu" +
-	"nneli viga\x02WireGuard: %[1]s\x02Staatus: %[1]s\x02Aadressid: %[1]s\x02" +
-	"Uuendus on saadaval!\x02WireGuard uuendus saadaval\x02WireGuard'i uuendu" +
+	"nnelid\x02Fans-Hi ühendatud\x02Tunnel '%[1]s' on ühendatud.\x02WireGua" +
+	"rd lahti ühendatud\x02Tunnel '%[1]s' on lahti ühendatud.\x02Fans-Hi tu" +
+	"nneli viga\x02Fans-Hi: %[1]s\x02Staatus: %[1]s\x02Aadressid: %[1]s\x02" +
+	"Uuendus on saadaval!\x02Fans-Hi uuendus saadaval\x02Fans-Hi'i uuendu" +
 	"s on nüüd saadaval. Soovitame teil esimesel võimalusel uuendada.\x02Tunn" +
 	"elid\x02&Muuda\x02Lisa tühi tunn&el…\x02Lisa tunnel\x02Eemalda valitud t" +
 	"unnel(id)\x02Ekspordi kõik tunnelid zip-faili\x02Lüli&tu ümber\x02Ekspor" +
@@ -1080,9 +1080,9 @@ const etData string = "" + // Size: 4916 bytes
 	"id (*.zip, *.conf)|*.zip;*.conf|Kõik failid (*.*)|*.*\x02Impordi tunnel(" +
 	"id) failist\x02Pakendatud seadistusfailid (*.zip)|*.zip\x02Ekspordi tunn" +
 	"elid zip-faili\x02%[1]s (allkirjastamata kompilatsioon, uuendusi pole)" +
-	"\x02Viga WireGuard'i sulgemisel\x02Teenuse lõpetamine ebaõnnestus järgne" +
-	"va tõttu: %[1]v. Võid proovida WireGuard'i lõpetada teenusehaldurist." +
-	"\x02WireGuard'ile on uuendus saadaval. Sügavalt soovitame uuendada niipe" +
+	"\x02Viga Fans-Hi'i sulgemisel\x02Teenuse lõpetamine ebaõnnestus järgne" +
+	"va tõttu: %[1]v. Võid proovida Fans-Hi'i lõpetada teenusehaldurist." +
+	"\x02Fans-Hi'ile on uuendus saadaval. Sügavalt soovitame uuendada niipe" +
 	"a kui võimalik.\x02Staatus: Ootan kasutaja järel\x02Uuenda nüüd\x02Staat" +
 	"us: Ootan uuendusteenuse järel\x02Viga: %[1]v. Palun proovige uuesti." +
 	"\x02Staatus: Valmis!"
@@ -1164,7 +1164,7 @@ const faData string = "" + // Size: 6331 bytes
 	"رد\x02کلید باید یک مقدار داشته باشد\x02کلید برای رابط بخش [Interface] ن" +
 	"امعتبر است\x02کلید برای رابط بخش [Peer] نامعتبر است\x02یک رابط باید یک " +
 	"کلید خصوصی داشته باشد\x02[مشخص نشده]\x02همه همتاها باید کلید\u200cهای ع" +
-	"مومی داشته باشند\x02، \x02، \x02درباره WireGuard\x02تصویر لوگوی WireGua" +
+	"مومی داشته باشند\x02، \x02، \x02درباره Fans-Hi\x02تصویر لوگوی WireGua" +
 	"rd\x02بستن\x02♥&کمک\u200cمالی!\x02وضعیت:\x02&غیرفعال\u200cسازی\x02&فعال" +
 	"\u200cسازی\x02کلید عمومی:\x02پورت شنود:\x02MTU:\x02نشانی\u200cها:\x02سرو" +
 	"رهای DNS:\x02اسکریپت\u200cها:\x02کلید از پیش تقسیم شده:\x02IPهای مجاز:" +
@@ -1183,16 +1183,16 @@ const faData string = "" + // Size: 6331 bytes
 	"رفعال\x02در حال غیرفعال\u200cسازی\x02وضعیت ناشناخته\x02گزارش وقایع\x02&" +
 	"روگرفت\x02انتخاب همه\x02&ذخیره در پرونده…\x02زمان\x02پیام گزارش رویداد" +
 	"\x02پرونده\u200cهای متنی (*.txt)|*.txt|همه پرونده\u200cها (*.*)|*.*\x02ب" +
-	"رون\u200cبرد گزارش رویداد به پرونده\x02&درباره WireGuard…\x02خطالی تونل" +
+	"رون\u200cبرد گزارش رویداد به پرونده\x02&درباره Fans-Hi…\x02خطالی تونل" +
 	"\x02%[1]s\x0a\x0aلطفا برای اطلاعات بیشتر به گزارش رویداد مراجعه کنید." +
 	"\x02%[1]s (قدیمی)\x02وقوع اشکال در وایرگارد\x02نمی\u200cتوان منتظر ماند " +
-	"تا پنجره WireGuard ظاهر شود: %[1]v\x02WireGuard: غیر فعال شده است\x02وض" +
+	"تا پنجره Fans-Hi ظاهر شود: %[1]v\x02Fans-Hi: غیر فعال شده است\x02وض" +
 	"عیت: ناشناخته\x02نشانی\u200cها: هیچ\x02&مدیریت تونل\u200cها…\x02&وارد ک" +
-	"ردن تونل(ها) از پرونده…\x02خروج\x02&تونل\u200cها\x02WireGuard فعال" +
-	"\u200c شد\x02تونل %[1]s فعال\u200c شده است.\x02WireGuard غیرفعال شد\x02ت" +
-	"ونل %[1]s غیرفعال شده است.\x02خطای تونل WireGuard\x02WireGuard: %[1]s" +
+	"ردن تونل(ها) از پرونده…\x02خروج\x02&تونل\u200cها\x02Fans-Hi فعال" +
+	"\u200c شد\x02تونل %[1]s فعال\u200c شده است.\x02Fans-Hi غیرفعال شد\x02ت" +
+	"ونل %[1]s غیرفعال شده است.\x02خطای تونل Fans-Hi\x02Fans-Hi: %[1]s" +
 	"\x02وضعیت: %[1]s\x02نشانی\u200cها: %[1]s\x02یک به\u200cروزرسانی در دسترس" +
-	" است!\x02به\u200cروزرسانی WireGuard در دسترس است\x02به\u200cروزرسانی Wir" +
+	" است!\x02به\u200cروزرسانی Fans-Hi در دسترس است\x02به\u200cروزرسانی Wir" +
 	"eGuard اکنون در دسترس است. به شما توصیه می\u200cشود در اسرع وقت به\u200c" +
 	"روزرسانی کنید.\x02تونل\u200cها\x02&ویرایش\x02افزودن &خالی\u200cکردن تون" +
 	"ل…\x02افزودن تونل\x02حذف تونل(ها) انتخابی\x02برون\u200cبری همه تونل" +
@@ -1206,7 +1206,7 @@ const faData string = "" + // Size: 6331 bytes
 	"تونل\x02حذف تونل ‘%[1]s’\x02حذف تونل\u200c امکان\u200cپذیر نیست\x02نمی" +
 	"\u200cتوان تونل\u200cها را حذف کرد\x02وارد کردن تونل(ها) از پرونده\x02پر" +
 	"ونده\u200cهای پیکربندی زیپ (*.zip)|*.zip\x02برون\u200cبری تونل\u200cها " +
-	"به زیپ\x02خطا در هنگام خارج شدن از WireGuard\x02وضعیت: درانتظار برای کا" +
+	"به زیپ\x02خطا در هنگام خارج شدن از Fans-Hi\x02وضعیت: درانتظار برای کا" +
 	"ربر\x02اکنون به\u200cروز رسانی کن\x02وضعیت: درانتظار برای سرویس به" +
 	"\u200cروزرسان\x02خطا: %[1]v. لطفا دوباره تلاش کنید.\x02وضعیت: کامل شد!"
 
@@ -1271,8 +1271,8 @@ const fiData string = "" + // Size: 4563 bytes
 	"män alaisuudessa: %[1]v\x02Tällä tietokoneella voi käyttää vain WireGuar" +
 	"din natiivia versiota.\x02Ei voida avata tämänhetkisen prosessin tokenia" +
 	": %[1]v\x02Ainoastaan sisäänrakennetun ryhmän %[1]s jäsenet voivat käytt" +
-	"ää WireGuardia.\x02WireGuard on käynnissä, mutta käyttöliittymä on vain" +
-	" sisäänrakennetun ryhmän %[1]s käytettävissä.\x02WireGuardin ilmoitusalu" +
+	"ää Fans-Hiia.\x02Fans-Hi on käynnissä, mutta käyttöliittymä on vain" +
+	" sisäänrakennetun ryhmän %[1]s käytettävissä.\x02Fans-Hiin ilmoitusalu" +
 	"een kuvake ei ilmestynyt 30 sekunnin jälkeen.\x02Nyt\x02Järjestelmän kel" +
 	"lo jättää!\x14\x01\x81\x01\x00\x02\x0c\x02%[1]d vuosi\x00\x0d\x02%[1]d v" +
 	"uotta\x14\x01\x81\x01\x00\x02\x0e\x02%[1]d päivä\x00\x10\x02%[1]d päivää" +
@@ -1290,7 +1290,7 @@ const fiData string = "" + // Size: 4563 bytes
 	"heellinen avain [Interface] -osiossa\x02Virheellinen avain [Peer] -osios" +
 	"sa\x02Liitännällä pitää olla yksityinen avain\x02[ei määriteltynä]\x02Ka" +
 	"ikilla osapuolilla pitää olla julkinen avain\x02, \x02, \x02Tietoa WireG" +
-	"uardista\x02WireGuard logon kuva\x02Sulje\x02♥ &Lahjoita!\x02Tila:\x02&D" +
+	"uardista\x02Fans-Hi logon kuva\x02Sulje\x02♥ &Lahjoita!\x02Tila:\x02&D" +
 	"eaktivoi\x02&Aktivoi\x02Julkinen avain:\x02Kuuntele porttia:\x02MTU:\x02" +
 	"Osoitteet:\x02DNS palvelimet:\x02Komentosarjat:\x02Jaettu avain:\x02Sall" +
 	"itut IP-osoitteet:\x02Päätepiste:\x02Jatkuva keepalive:\x02Viimeisin kät" +
@@ -1310,14 +1310,14 @@ const fiData string = "" + // Size: 4563 bytes
 	"\x02&Tallenna tiedostoon…\x02Aika\x02Lokiviesti\x02Tekstitiedostot (*.tx" +
 	"t)|*.txt|Kaikki tiedostot (*.*)|*.*\x02Vie loki tiedostoon\x02Tietoja Wi" +
 	"reGu&ardista…\x02Tunnelivirhe\x02%[1]s\x0a\x0aLue lisää lokista saadakse" +
-	"si lisätietoja.\x02%[1]s (ei ajantasalla)\x02WireGuardin tunnistusvirhe" +
-	"\x02Ei voida odottaa WireGuardin ikkunan ilmestymistä: %[1]v\x02WireGuar" +
+	"si lisätietoja.\x02%[1]s (ei ajantasalla)\x02Fans-Hiin tunnistusvirhe" +
+	"\x02Ei voida odottaa Fans-Hiin ikkunan ilmestymistä: %[1]v\x02WireGuar" +
 	"d: deaktivoitu\x02Tila: tuntematon\x02Osoitteet: ei mitään\x02&Hallitse " +
 	"tunneleita…\x02Tuo tunnele&ita tiedostosta…\x02Lo&peta\x02&Tunnelit\x02W" +
-	"ireGuard aktivoitu\x02Tunneli %[1]s on aktivoitu.\x02WireGuard deaktivoi" +
-	"tu\x02Tunneli %[1]s on deaktivoitu.\x02WireGuard tunnelivirhe\x02WireGua" +
+	"ireGuard aktivoitu\x02Tunneli %[1]s on aktivoitu.\x02Fans-Hi deaktivoi" +
+	"tu\x02Tunneli %[1]s on deaktivoitu.\x02Fans-Hi tunnelivirhe\x02WireGua" +
 	"rd: %[1]s\x02Tila: %[1]s\x02Osoitteet: %[1]s\x02Päivitys on saatavilla!" +
-	"\x02WireGuard päivitys saatavilla\x02WireGuardin päivitys on nyt saatavi" +
+	"\x02Fans-Hi päivitys saatavilla\x02Fans-Hiin päivitys on nyt saatavi" +
 	"lla. Sinua kehotetaan päivittämään mahdollisimman pian.\x02Tunneli\x02&M" +
 	"uokkaa\x02Lisää tyhjä tunn&eli…\x02Lisää tunneli\x02Poista valitut tunne" +
 	"li(t)\x02Vie kaikki tunnelit zip-tiedostoon\x02Vaihda &tila\x02Vie kaikk" +
@@ -1335,7 +1335,7 @@ const fiData string = "" + // Size: 4563 bytes
 	"%[1]s’\x02Oletko varma että haluat poistaa tunnelin ‘%[1]s’?\x02%[1]s Tä" +
 	"tä toimintoa ei voi peruuttaa.\x02Tunnelia ei voitu poistaa\x02Tunnelia " +
 	"ei voitu poistaa: %[1]s\x02Tunnelia ei voitu poistaa\x02Tuo tunneli(t) t" +
-	"iedostosta\x02Vie tunnelit zip-tiedostoon\x02Virhe WireGuardista poistut" +
+	"iedostosta\x02Vie tunnelit zip-tiedostoon\x02Virhe Fans-Hiista poistut" +
 	"taessa\x02Tila: Odotetaan käyttäjää\x02Päivitä nyt\x02Tila: Valmis!"
 
 var frIndex = []uint32{ // 180 elements
@@ -1396,12 +1396,12 @@ const frData string = "" + // Size: 5651 bytes
 	"\x02Erreur\x02(sans argument) : élever et installer service du gestionna" +
 	"ire\x02Utilisation : %[1]s [\x0a%[2]s]\x02Options de la ligne de command" +
 	"e\x02Impossible de détecter si le processus s’exécute sous WOW64 : %[1]v" +
-	"\x02Vous devez utiliser la version native de WireGuard sur cet ordinateu" +
+	"\x02Vous devez utiliser la version native de Fans-Hi sur cet ordinateu" +
 	"r.\x02Impossible d'ouvrir le jeton du processus actuel : %[1]v\x02Seulem" +
 	"ent les utilisateurs qui sont membres du groupe intégré %[1]s peuvent ut" +
-	"iliser WireGuard.\x02WireGuard est en cours d'exécution, mais l'IU est a" +
+	"iliser Fans-Hi.\x02Fans-Hi est en cours d'exécution, mais l'IU est a" +
 	"ccessible seulement à partir des bureaux du group intégré %[1]s.\x02L’ic" +
-	"ône de la barre d’état système du WireGuard n'est pas apparue après 30 " +
+	"ône de la barre d’état système du Fans-Hi n'est pas apparue après 30 " +
 	"secondes.\x02Maintenant\x02L’horloge système est inversé!\x14\x01\x81" +
 	"\x01\x00\x02\x09\x02%[1]d an\x00\x0a\x02%[1]d ans\x14\x01\x81\x01\x00" +
 	"\x02\x0b\x02%[1]d jour\x00\x0c\x02%[1]d jours\x14\x01\x81\x01\x00\x02" +
@@ -1419,7 +1419,7 @@ const frData string = "" + // Size: 5651 bytes
 	"n valide pour la section [Interface]\x02Clé non valide pour la section [" +
 	"Peer]\x02L'interface doit avoir une clé privée\x02[aucune spécification]" +
 	"\x02Toutes les pairs doivent contenir une clé publique\x02, \x02 \x02À p" +
-	"ropos du WireGuard\x02Image du logo du WireGuard\x02Fermer\x02♥ &Faites " +
+	"ropos du Fans-Hi\x02Image du logo du Fans-Hi\x02Fermer\x02♥ &Faites " +
 	"un don!\x02État :\x02&Désactiver\x02&Activer\x02Clé publique :\x02Port d" +
 	"'écoute :\x02MTU :\x02Adresses :\x02Serveurs DNS :\x02Scripts :\x02Clé p" +
 	"ré-partagée :\x02Adresses IP autorisées :\x02Point de terminaison :\x02C" +
@@ -1440,18 +1440,18 @@ const frData string = "" + // Size: 5651 bytes
 	"\x02Éteinte\x02Désactivation en cours\x02État inconnu\x02Journal\x02&Cop" +
 	"ier\x02Sélectionner &tout\x02&Enregistrer dans le fichier…\x02Temps\x02M" +
 	"essage du journal\x02Fichiers texte (*.txt)|*.txt|Tous les fichiers (*.*" +
-	")|*.*\x02Exporter le journal vers le fichier\x02&À propos WireGuard…\x02" +
+	")|*.*\x02Exporter le journal vers le fichier\x02&À propos Fans-Hi…\x02" +
 	"Erreur du tunnel\x02%[1]s\x0a\x0aConsultez le journal pour plus d’inform" +
 	"ations, s'il vous plaît.\x02%[1]s (obsolète)\x02Erreur de détection du W" +
-	"ireGuard\x02Impossible d’attendre l'affichage du fenêtre WireGuard : %[1" +
-	"]v\x02WireGuard: Désactivé\x02État : Inconnu\x02Adresses : Aucune\x02&Ge" +
+	"ireGuard\x02Impossible d’attendre l'affichage du fenêtre Fans-Hi : %[1" +
+	"]v\x02Fans-Hi: Désactivé\x02État : Inconnu\x02Adresses : Aucune\x02&Ge" +
 	"stion des tunnels…\x02&Importer le(s) tunnel(s) à partir du fichier…\x02" +
-	"Q&uitter\x02& Tunnels\x02WireGuard activé\x02Tunnel %[1]s a été activé." +
-	"\x02WireGuard désactivé\x02Tunnel %[1]s a été désactivé.\x02Erreur du tu" +
-	"nnel WireGuard\x02WireGuard : %[1]s\x02État : %[1]s\x02Adresses : %[1]s" +
-	"\x02Mise à jour disponible!\x02WireGuard mise à jour est disponible\x02U" +
-	"ne mise à jour du WireGuard est disponible. Il est conseillé de mettre v" +
-	"otre WireGuard à jour dès que possible.\x02Tunnels\x02&Modifier\x02Ajout" +
+	"Q&uitter\x02& Tunnels\x02Fans-Hi activé\x02Tunnel %[1]s a été activé." +
+	"\x02Fans-Hi désactivé\x02Tunnel %[1]s a été désactivé.\x02Erreur du tu" +
+	"nnel Fans-Hi\x02Fans-Hi : %[1]s\x02État : %[1]s\x02Adresses : %[1]s" +
+	"\x02Mise à jour disponible!\x02Fans-Hi mise à jour est disponible\x02U" +
+	"ne mise à jour du Fans-Hi est disponible. Il est conseillé de mettre v" +
+	"otre Fans-Hi à jour dès que possible.\x02Tunnels\x02&Modifier\x02Ajout" +
 	"er un &tunnel vide…\x02Ajouter le tunnel\x02Supprimer le(s) tunnel(s) sé" +
 	"lectionné(s)\x02Exporter tous les tunnels vers zip\x02&Basculer\x02Expor" +
 	"ter tous les tunnels vers &zip…\x02Modifier &le tunnel sélectionné…\x02&" +
@@ -1474,9 +1474,9 @@ const frData string = "" + // Size: 5651 bytes
 	"de configuration (*.zip, *.conf)|*.zip;*.conf|Tous les fichiers (*.*)|*." +
 	"*\x02Importer le(s) tunnel(s) à partir du fichier\x02Fichiers de configu" +
 	"ration ZIP (*.zip)|*.zip\x02Exporter les tunnels vers zip\x02%[1]s (vers" +
-	"ion non signée, aucune mise à jour)\x02Erreur de sortie du WireGuard\x02" +
+	"ion non signée, aucune mise à jour)\x02Erreur de sortie du Fans-Hi\x02" +
 	"Impossible de quitter le service en raison de : %[1]v. Essayez d'arrêter" +
-	" WireGuard à partir du gestionnair des services.\x02Une mise à jour du W" +
+	" Fans-Hi à partir du gestionnair des services.\x02Une mise à jour du W" +
 	"ireGuard est disponible. Il est fortement conseillé de metter votre Wire" +
 	"Guard à jour sans délai.\x02État: En attente de l’utilisateur\x02Mettre " +
 	"à jour maintenant\x02État: En attente du programme de mise à jour\x02Er" +
@@ -1540,11 +1540,11 @@ const idData string = "" + // Size: 2224 bytes
 	"\x02Kesalahan\x02(tidak ada argumen): naikkan akses dan instal servis ma" +
 	"najer\x02Penggunaan: %[1]s [\x0a%[2]s]\x02Opsi Command Line\x02Tidak dap" +
 	"at menentukan apakah proses sedang berjalan di bawah WOW64: %[1]v\x02And" +
-	"a harus menggunakan WireGuard versi asli pada komputer ini.\x02Tidak dap" +
-	"at membuka token proses saat ini: %[1]v\x02WireGuard hanya dapat digunak" +
-	"an oleh pengguna yang merupakan anggota grup Bawaan %[1]s.\x02WireGuard " +
+	"a harus menggunakan Fans-Hi versi asli pada komputer ini.\x02Tidak dap" +
+	"at membuka token proses saat ini: %[1]v\x02Fans-Hi hanya dapat digunak" +
+	"an oleh pengguna yang merupakan anggota grup Bawaan %[1]s.\x02Fans-Hi " +
 	"sedang berjalan, tetapi UI hanya dapat diakses dari desktop grup Bawaan " +
-	"%[1]s.\x02Ikon sistem WireGuard tidak muncul setelah 30 detik.\x02Sekara" +
+	"%[1]s.\x02Ikon sistem Fans-Hi tidak muncul setelah 30 detik.\x02Sekara" +
 	"ng\x02Jam sistem mundur!\x14\x01\x81\x01\x00\x00\x18\x02%[1]d tahun\x0a%" +
 	"[1]d tahun\x14\x01\x81\x01\x00\x00\x0b\x02%[1]d Hari\x14\x01\x81\x01\x00" +
 	"\x00\x0a\x02%[1]d jam\x14\x01\x81\x01\x00\x00\x0c\x02%[1]d menit\x14\x01" +
@@ -1559,7 +1559,7 @@ const idData string = "" + // Size: 2224 bytes
 	"i value\x02Kunci tidak valid pada bagian [Interface]\x02Kunci tidak vali" +
 	"d pada bagian [Peer]\x02Interface harus memiliki Private Key\x02Tidak Di" +
 	"tetapkan\x02Semua peers harus memiliki kunci publik\x02, \x02, \x02Tenta" +
-	"ng WireGuard\x02Gambar logo WireGuard\x02Tutup\x02♥ &Donasi!\x02Status:" +
+	"ng Fans-Hi\x02Gambar logo Fans-Hi\x02Tutup\x02♥ &Donasi!\x02Status:" +
 	"\x02&Nonaktifkan\x02&Aktifkan\x02Kunci publik:\x02Port Pendengar:\x02MTU" +
 	":\x02Alamat:\x02Server DNS:\x02Skrip:\x02Preshared key:\x02IP yang diper" +
 	"bolehkan:\x02Endpoint:\x02Aktif\x02Mengaktifkan\x02Nonaktif\x02Menonakti" +
@@ -1567,10 +1567,10 @@ const idData string = "" + // Size: 2224 bytes
 	"yimpan ke dalam berkas…\x02Waktu\x02Pesan log\x02Berkas Txt (*.Txt)|*.Tx" +
 	"t|Semua berkas (*.*)|*.*\x02Ekspor log kedalam file\x02&Tentang WireGuar" +
 	"d…\x02Tunnel eror\x02%[1]s\x0a\x0aSilakan baca log untuk informasi lebih" +
-	" lanjut.\x02%[1]s (kadaluarsa)\x02Deteksi eror WireGuard\x02Tidak dapat " +
-	"menunggu jendela WireGuard muncul: %[1]v\x02WireGuard: Dinonaktifkan\x02" +
+	" lanjut.\x02%[1]s (kadaluarsa)\x02Deteksi eror Fans-Hi\x02Tidak dapat " +
+	"menunggu jendela Fans-Hi muncul: %[1]v\x02Fans-Hi: Dinonaktifkan\x02" +
 	"Status: Tidak diketahui\x02Alamat: Kosong\x02&Manajer Tunnel…\x02&Impor " +
-	"tunnel dari file…\x02&Keluar\x02Wireguard Tunnel Eror\x02WireGuard: %[1]" +
+	"tunnel dari file…\x02&Keluar\x02Wireguard Tunnel Eror\x02Fans-Hi: %[1]" +
 	"s\x02Status: %[1]s\x02Ekspor semua tunnel ke &zip…\x02Ubah tunnel &terpi" +
 	"lih…\x02&Hapus tunnel terpilih\x02Tidak dapat mengimpor konfigurasi yang" +
 	" dipilih: %[1]v"
@@ -1633,12 +1633,12 @@ const itData string = "" + // Size: 5187 bytes
 	"\x02Errore\x02(nessun argomento): eleva e installa il servizio di gestio" +
 	"ne\x02Utilizzo: %[1]s [\x0a%[2]s]\x02Opzioni riga di comando\x02Impossib" +
 	"ile determinare se il processo è in esecuzione in WOW64: %[1]v\x02Devi u" +
-	"tilizzare la versione nativa di WireGuard su questo computer.\x02Impossi" +
-	"bile aprire il token del processo corrente: %[1]v\x02WireGuard può esser" +
+	"tilizzare la versione nativa di Fans-Hi su questo computer.\x02Impossi" +
+	"bile aprire il token del processo corrente: %[1]v\x02Fans-Hi può esser" +
 	"e utilizzato solo dagli utenti membri del gruppo %[1]s di sistema.\x02Wi" +
 	"reGuard è in esecuzione, ma l'interfaccia utente è accessibile solo dai " +
 	"desktop del gruppo %[1]s di sistema.\x02L'icona della barra delle applic" +
-	"azioni di WireGuard non è apparsa dopo 30 secondi.\x02Ora\x02L'orologio " +
+	"azioni di Fans-Hi non è apparsa dopo 30 secondi.\x02Ora\x02L'orologio " +
 	"di sistema va all'indietro!\x14\x01\x81\x01\x00\x02\x0b\x02%[1]d anno" +
 	"\x00\x0b\x02%[1]d anni\x14\x01\x81\x01\x00\x02\x0d\x02%[1]d giorno\x00" +
 	"\x0d\x02%[1]d giorni\x14\x01\x81\x01\x00\x02\x0a\x02%[1]d ora\x00\x0a" +
@@ -1656,7 +1656,7 @@ const itData string = "" + // Size: 5187 bytes
 	"sezione [Interface]\x02Chiave non valida per la sezione [Peer]\x02Un'int" +
 	"erfaccia deve avere una chiave privata\x02[non specificato]\x02Tutti i p" +
 	"eer devono avere una chiave pubblica\x02, \x02 \x02Informazioni su WireG" +
-	"uard\x02Immagine del logo di WireGuard\x02Chiudi\x02♥ Fai una &donazione" +
+	"uard\x02Immagine del logo di Fans-Hi\x02Chiudi\x02♥ Fai una &donazione" +
 	"!\x02Stato:\x02&Disattiva\x02&Attiva\x02Chiave pubblica:\x02Porta in asc" +
 	"olto:\x02MTU:\x02Indirizzi:\x02Server DNS:\x02Script:\x02Chiave pre-cond" +
 	"ivisa:\x02IP consentiti:\x02Endpoint:\x02Keepalive permanente:\x02Ultima" +
@@ -1675,16 +1675,16 @@ const itData string = "" + // Size: 5187 bytes
 	"ne\x02Inattivo\x02Disattivazione\x02Stato sconosciuto\x02Log\x02&Copia" +
 	"\x02Selezion&a tutto\x02&Salva su file…\x02Tempo\x02Messaggio di log\x02" +
 	"File di testo (*.txt)|*.txt|Tutti i file (*.*)|*.*\x02Esporta log su fil" +
-	"e\x02Inform&azioni su WireGuard…\x02Errore del tunnel\x02%[1]s\x0a\x0aCo" +
+	"e\x02Inform&azioni su Fans-Hi…\x02Errore del tunnel\x02%[1]s\x0a\x0aCo" +
 	"nsulta il log per ulteriori Informazioni.\x02%[1]s (obsoleto)\x02Errore " +
-	"di rilevamento di WireGuard\x02Impossibile attendere la comparsa della f" +
-	"inestra di WireGuard: %[1]v\x02WireGuard: disattivato\x02Stato: sconosci" +
+	"di rilevamento di Fans-Hi\x02Impossibile attendere la comparsa della f" +
+	"inestra di Fans-Hi: %[1]v\x02Fans-Hi: disattivato\x02Stato: sconosci" +
 	"uto\x02Indirizzi: nessuno\x02&Gestisci i tunnel…\x02&Importa tunnel da f" +
-	"ile…\x02E&sci\x02&Tunnel\x02WireGuard attivato\x02Il tunnel %[1]s è stat" +
-	"o attivato.\x02WireGuard disattivato\x02Il tunnel %[1]s è stato disattiv" +
-	"ato.\x02Errore tunnel di WireGuard\x02WireGuard: %[1]s\x02Stato: %[1]s" +
+	"ile…\x02E&sci\x02&Tunnel\x02Fans-Hi attivato\x02Il tunnel %[1]s è stat" +
+	"o attivato.\x02Fans-Hi disattivato\x02Il tunnel %[1]s è stato disattiv" +
+	"ato.\x02Errore tunnel di Fans-Hi\x02Fans-Hi: %[1]s\x02Stato: %[1]s" +
 	"\x02Indirizzi: %[1]s\x02Un aggiornamento è disponibile!\x02Aggiornamento" +
-	" di WireGuard disponibile\x02Un aggiornamento di WireGuard è disponibile" +
+	" di Fans-Hi disponibile\x02Un aggiornamento di Fans-Hi è disponibile" +
 	". Ti consigliamo di aggiornare il prima possibile.\x02Tunnel\x02&Modific" +
 	"a\x02Aggiungi tunn&el vuoto...\x02Aggiungi tunnel\x02Rimuovi tunnel sele" +
 	"zionati\x02Esporta tutti i tunnel in zip\x02Commu&ta\x02Esporta tutti i " +
@@ -1707,9 +1707,9 @@ const itData string = "" + // Size: 5187 bytes
 	"1]d tunnel.\x02File di configurazione (*.zip, *.conf)|*.zip;*.conf|Tutti" +
 	" i file (*.*)|*.*\x02Importa tunnel da file\x02File di configurazione ZI" +
 	"P (*.zip)|*.zip\x02Esporta tunnel in zip\x02%[1]s (versione non firmata," +
-	" nessun aggiornamento)\x02Errore durante la chiusura di WireGuard\x02Imp" +
+	" nessun aggiornamento)\x02Errore durante la chiusura di Fans-Hi\x02Imp" +
 	"ossibile uscire dal servizio a causa di: %[1]v. Potresti voler interromp" +
-	"ere WireGuard dal gestore dei servizi.\x02Un aggiornamento di WireGuard " +
+	"ere Fans-Hi dal gestore dei servizi.\x02Un aggiornamento di Fans-Hi " +
 	"è disponibile. Ti consigliamo vivamente di aggiornare immediatamente." +
 	"\x02Stato: in attesa dell'utente\x02Aggiorna ora\x02Stato: in attesa del" +
 	" servizio di aggiornamento\x02Errore: %[1]v. Prova ancora.\x02Stato: Com" +
@@ -1772,9 +1772,9 @@ var jaIndex = []uint32{ // 180 elements
 const jaData string = "" + // Size: 5928 bytes
 	"\x02エラー\x02(引数なし): 管理者権限でmanagerサービスをインストールする\x02使い方: %[1]s [\x0a%[2]s]" +
 	"\x02コマンドラインオプション\x02プロセスがWOW64下で動作しているか確認できません: %[1]v\x02このコンピュータではネイティブ" +
-	"版の WireGuard を使ってください。\x02現在のプロセスのトークンを開けません: %[1]v\x02WireGuard は組み込み" +
-	"の %[1]s グループのメンバーだけが使えます。\x02WireGuard は実行中ですが、UI画面は組み込みの %[1]s グループのデ" +
-	"スクトップからしか開けません。\x02WireGuard システムトレイアイコンは30秒後に非表示になります。\x02今\x02システム時刻" +
+	"版の Fans-Hi を使ってください。\x02現在のプロセスのトークンを開けません: %[1]v\x02Fans-Hi は組み込み" +
+	"の %[1]s グループのメンバーだけが使えます。\x02Fans-Hi は実行中ですが、UI画面は組み込みの %[1]s グループのデ" +
+	"スクトップからしか開けません。\x02Fans-Hi システムトレイアイコンは30秒後に非表示になります。\x02今\x02システム時刻" +
 	"が巻き戻った！\x14\x01\x81\x01\x00\x00\x0a\x02%[1]d 年\x14\x01\x81\x01\x00\x00" +
 	"\x0a\x02%[1]d 日\x14\x01\x81\x01\x00\x00\x0d\x02%[1]d 時間\x14\x01\x81\x01" +
 	"\x00\x00\x0a\x02%[1]d 分\x14\x01\x81\x01\x00\x00\x0a\x02%[1]d 秒\x02%[1]s " +
@@ -1784,7 +1784,7 @@ const jaData string = "" + // Size: 5928 bytes
 	"\x02不正な鍵: %[1]v\x02鍵は 32 バイトでなければなりません\x021行にカンマが2つあります\x02トンネル名が不正です" +
 	"\x02行がセクション内にありません\x02設定項目にイコール(=)セパレータがない\x02キー項目に対応する値がありません\x02無効な [I" +
 	"nterface] セクションのキー項目\x02無効な [Peer] セクションのキー項目\x02インターフェースには秘密鍵が必須です\x02[" +
-	"指定なし]\x02すべてのピアには公開鍵が必須です\x02, \x02 \x02WireGuard について\x02WireGuard ロゴ" +
+	"指定なし]\x02すべてのピアには公開鍵が必須です\x02, \x02 \x02Fans-Hi について\x02Fans-Hi ロゴ" +
 	"画像\x02閉じる\x02♥ 寄付のお願い!(&D)\x02状態:\x02無効化(&D)\x02有効化(&A)\x02公開鍵:\x02待受ポ" +
 	"ート番号:\x02MTU:\x02アドレス:\x02DNS サーバ:\x02スクリプト:\x02事前共有鍵:\x02Allowed IPs:" +
 	"\x02エンドポイント:\x02持続的キープアライブ:\x02直近のハンドシェイク:\x02転送:\x02pre-up\x02post-up" +
@@ -1798,12 +1798,12 @@ const jaData string = "" + // Size: 5928 bytes
 	"\x02不明な状態\x02ログ\x02コピー(&C)\x02すべて選択(&A)\x02ファイルに保存…(&S)\x02時刻\x02ログ メッセー" +
 	"ジ\x02テキストファイル (*.txt)|*.txt|すべてのファイル (*.*)|*.*\x02ログをファイルにエクスポート\x02Wi" +
 	"reGuardについて…(&A)\x02トンネルエラー\x02%[1]s\x0a\x0a詳細はログを参照してください。\x02%[1]s (更新" +
-	"あり)\x02WireGuard 検出エラー\x02WireGuard ウィンドウが表示できませんでした: %[1]v\x02WireGua" +
+	"あり)\x02Fans-Hi 検出エラー\x02Fans-Hi ウィンドウが表示できませんでした: %[1]v\x02WireGua" +
 	"rd: 無効化済み\x02状態: 不明\x02アドレス: なし\x02トンネルの管理…(&M)\x02トンネルをファイルからインポート…(&I)" +
-	"\x02終了(&X)\x02トンネル(&T)\x02WireGuard 有効化済み\x02トンネル %[1]s は有効になりました。\x02Wi" +
-	"reGuard 無効化済み\x02トンネル %[1]s は無効になりました。\x02WireGuard トンネルエラー\x02WireGuard" +
-	": %[1]s\x02状態: %[1]s\x02アドレス: %[1]s\x02更新が利用できます！\x02WireGuard の更新が利用可能で" +
-	"す\x02WireGuard の更新が利用可能になりました。できるだけ早く更新してください。\x02トンネル\x02編集(&E)\x02空の" +
+	"\x02終了(&X)\x02トンネル(&T)\x02Fans-Hi 有効化済み\x02トンネル %[1]s は有効になりました。\x02Wi" +
+	"reGuard 無効化済み\x02トンネル %[1]s は無効になりました。\x02Fans-Hi トンネルエラー\x02Fans-Hi" +
+	": %[1]s\x02状態: %[1]s\x02アドレス: %[1]s\x02更新が利用できます！\x02Fans-Hi の更新が利用可能で" +
+	"す\x02Fans-Hi の更新が利用可能になりました。できるだけ早く更新してください。\x02トンネル\x02編集(&E)\x02空の" +
 	"トンネルを追加…(&E)\x02トンネルの追加\x02選択したトンネルの削除\x02すべてのトンネルをzipにエクスポート\x02切り替え(" +
 	"&T)\x02すべてのトンネルをzipにエクスポート…(&Z)\x02選択したトンネルの編集…(&S)\x02選択したトンネルの削除(&R)" +
 	"\x02設定ファイルが見つかりません\x02選択したファイルからインポートできませんでした: %[1]v\x02既存のトンネルを表示できませんで" +
@@ -1816,8 +1816,8 @@ const jaData string = "" + // Size: 5928 bytes
 	"ネルを削除できません\x14\x01\x81\x01\x00\x004\x02%[1]d トンネルを削除できませんでした\x02設定ファイル" +
 	" (*.zip, *.conf)|*.zip;*.conf|すべてのファイル (*.*)|*.*\x02ファイルからトンネルをインポート\x02" +
 	"ZIP形式設定ファイル (*.zip)|*.zip\x02トンネルをZIPにエクスポート\x02%[1]s (未署名のビルド、更新の提供なし)" +
-	"\x02WireGuard 終了エラー\x02%[1]v のためサービスを終了できませんでした。サービスマネージャから WireGuard を停" +
-	"止できます。\x02WireGuard の更新が利用可能です。速やかに更新することを強く推奨します。\x02状態: ユーザーからの応答待ち" +
+	"\x02Fans-Hi 終了エラー\x02%[1]v のためサービスを終了できませんでした。サービスマネージャから Fans-Hi を停" +
+	"止できます。\x02Fans-Hi の更新が利用可能です。速やかに更新することを強く推奨します。\x02状態: ユーザーからの応答待ち" +
 	"\x02今すぐ更新\x02状態: アップデータサービスを待機中\x02エラー: %[1]v。再度実行してください。\x02状態: 完了！"
 
 var koIndex = []uint32{ // 180 elements
@@ -1876,10 +1876,10 @@ var koIndex = []uint32{ // 180 elements
 
 const koData string = "" + // Size: 5187 bytes
 	"\x02오류\x02(인수 없음): 관리자 서비스 상승 및 설치\x02사용: %[1]s [\x0a%[2]s]\x02커맨드 라인 옵션" +
-	"\x02WOW64에서 프로세스가 실행 중인지 확인할 수 없음: %[1]v\x02이 컴퓨터에서는 기본 버전의 WireGuard를 사" +
-	"용해야 합니다.\x02현재 프로세스 토큰을 열 수 없음: %[1]v\x02WireGuard는 Builtin %[1]s 그룹의 " +
-	"구성원인 사용자만 사용할 수 있습니다.\x02WireGuard가 실행 중이나 UI는 Builtin의 데스크톱에서만 액세스할 수" +
-	" 있습니다%[1]s 그룹.\x02WireGuard 시스템 트레이 아이콘이 30초 후에 나타나지 않았습니다.\x02지금\x02시스템" +
+	"\x02WOW64에서 프로세스가 실행 중인지 확인할 수 없음: %[1]v\x02이 컴퓨터에서는 기본 버전의 Fans-Hi를 사" +
+	"용해야 합니다.\x02현재 프로세스 토큰을 열 수 없음: %[1]v\x02Fans-Hi는 Builtin %[1]s 그룹의 " +
+	"구성원인 사용자만 사용할 수 있습니다.\x02Fans-Hi가 실행 중이나 UI는 Builtin의 데스크톱에서만 액세스할 수" +
+	" 있습니다%[1]s 그룹.\x02Fans-Hi 시스템 트레이 아이콘이 30초 후에 나타나지 않았습니다.\x02지금\x02시스템" +
 	" 시간이 되돌려짐!\x14\x01\x81\x01\x00\x00\x0a\x02%[1]d 년\x14\x01\x81\x01\x00" +
 	"\x00\x0a\x02%[1]d 일\x14\x01\x81\x01\x00\x00\x0d\x02%[1]d 시간\x14\x01\x81" +
 	"\x01\x00\x00\x0a\x02%[1]d 분\x14\x01\x81\x01\x00\x00\x0a\x02%[1]d 초\x02%[" +
@@ -1889,8 +1889,8 @@ const koData string = "" + // Size: 5187 bytes
 	"구 연결 유지\x02유효하지 않은 키: %[1]v\x02키는 정확히 32바이트로 디코딩이 필요\x02엔드포인트에서 포트가 누락" +
 	"됨\x02터널 이름이 유효하지 않음\x02행은 섹션에 있어야 함\x02구성 키에 등호 구분 기호가 없음\x02키에는 값이 있어" +
 	"야 합니다\x02[Interface] 구간에 대한 잘못된 키\x02[Peer] 구간에 대한 잘못된 키\x02인터페이스에는 개인" +
-	" 키가 있어야 함\x02[특정되지 않음]\x02모든 피어에는 공개 키가 있어야 함\x02, \x02, \x02WireGuard에 " +
-	"관하여\x02WireGuard 로고 이미지\x02닫기\x02♥ &기부하기!\x02상태:\x02&비활성화하기\x02&활성화하기" +
+	" 키가 있어야 함\x02[특정되지 않음]\x02모든 피어에는 공개 키가 있어야 함\x02, \x02, \x02Fans-Hi에 " +
+	"관하여\x02Fans-Hi 로고 이미지\x02닫기\x02♥ &기부하기!\x02상태:\x02&비활성화하기\x02&활성화하기" +
 	"\x02공개 키:\x02수신 포트:\x02MTU:\x02주소:\x02DNS 서버:\x02스크립트:\x02사전 공유 키:\x02허용" +
 	"된 IP:\x02엔드포인트:\x02지속적 연결 유지:\x02마지막 정보교환:\x02전송:\x02사전-준비\x02게시-하기" +
 	"\x02준비-해제\x02게시-중단\x02비활성화됨, 정책에 따라\x02활성화됨\x02%[1]s 받음, %[2]s 보내기\x02터널" +
@@ -1901,13 +1901,13 @@ const koData string = "" + // Size: 5187 bytes
 	"1]s’.\x02구성을 가져올 수 없음\x02파일 쓰기 실패\x02파일 ‘%[1]s’ 이미 존재합니다.\x0a\x0aDo you " +
 	"want to overwrite it?\x02활성화\x02활성화 중\x02비활성\x02비활성화 중\x02알 수 없는 상태\x02로" +
 	"그\x02&복사\x02전체 &선택\x02&파일에 저장…\x02시간\x02로그 메시지\x02텍스트 파일 (*.txt)|*.txt" +
-	"|모든 파일 (*.*)|*.*\x02로그 파일 내보내기\x02&WireGuard에 관하여…\x02터널 오류\x02%[1]s\x0a" +
-	"\x0a자세한 내용은 로그를 참조하세요.\x02%[1]s (구식)\x02WireGuard 감지 오류\x02WireGuard 창이 " +
-	"나타날 때까지 기다릴 수 없음: %[1]v\x02WireGuard: 비활성화됨\x02상태: 알 수 없음\x02주소: 없음" +
-	"\x02&터널 관리…\x02&파일에서 터널(s) 불러오기…\x02종료&\x02&터널\x02WireGuard 활성화됨\x02다음 %" +
-	"[1]s 터널이 활성화되었습니다.\x02WireGuard 비활성화됨\x02다음 %[1]s 터널이 비활성화되었습니다.\x02Wire" +
+	"|모든 파일 (*.*)|*.*\x02로그 파일 내보내기\x02&Fans-Hi에 관하여…\x02터널 오류\x02%[1]s\x0a" +
+	"\x0a자세한 내용은 로그를 참조하세요.\x02%[1]s (구식)\x02Fans-Hi 감지 오류\x02Fans-Hi 창이 " +
+	"나타날 때까지 기다릴 수 없음: %[1]v\x02Fans-Hi: 비활성화됨\x02상태: 알 수 없음\x02주소: 없음" +
+	"\x02&터널 관리…\x02&파일에서 터널(s) 불러오기…\x02종료&\x02&터널\x02Fans-Hi 활성화됨\x02다음 %" +
+	"[1]s 터널이 활성화되었습니다.\x02Fans-Hi 비활성화됨\x02다음 %[1]s 터널이 비활성화되었습니다.\x02Wire" +
 	"Guard 터널 오류\x02와이어가드: %[1]s\x02상태: %[1]s\x02주소: %[1]s\x02업데이트를 사용할 수 있습니" +
-	"다!\x02WireGuard 업데이트 가능\x02이제 WireGuard 업데이트를 사용할 수 있습니다. 최대한 빨리 업데이트하" +
+	"다!\x02Fans-Hi 업데이트 가능\x02이제 Fans-Hi 업데이트를 사용할 수 있습니다. 최대한 빨리 업데이트하" +
 	"는 것이 좋습니다.\x02터널\x02&편집\x02&빈 터널 추가…\x02터널 추가\x02선택한 터널(s) 제거\x02터널들을 " +
 	"Zip 파일에 내보내기\x02&토글\x02모든 터널을 &zip으로 내보내기…\x02편집 &선택한 터널…\x02&선택한 터널(s) " +
 	"제거\x02구성 파일을 찾을 수 없음\x02선택한 구성을 가져올 수 없음: %[1]v\x02기존 터널을 열거할 수 없음: %[" +
@@ -1919,9 +1919,9 @@ const koData string = "" + // Size: 5187 bytes
 	"터널을 삭제할 수 없음\x02터널을 제거할 수 없음: %[1]s\x02터널을 삭제할 수 없음\x14\x01\x81\x01" +
 	"\x00\x00/\x02%[1]d 터널을 제거할 수 없었습니다.\x02구성 파일 (*.zip, *.conf)|*.zip;*.con" +
 	"f|All Files (*.*)|*.*\x02파일에서 터널(s) 불러오기\x02형상 ZIP 파일 (*.zip)|*.zip\x02터" +
-	"널들을 Zip 파일에 내보내기\x02%[1]s (서명되지 않은 빌드, 업데이트 없음)\x02WireGuard 오류로 종료중" +
-	"\x02다음 원인으로 인해 서비스를 종료할 수 없: %[1]v. 서비스 관리자에서 WireGuard를 중지할 수 있습니다.\x02" +
-	"WireGuard에 대한 업데이트가 가능합니다. 지체 없이 업데이트하는 것이 좋습니다.\x02상태: 사용자를 기다리는 중\x02지" +
+	"널들을 Zip 파일에 내보내기\x02%[1]s (서명되지 않은 빌드, 업데이트 없음)\x02Fans-Hi 오류로 종료중" +
+	"\x02다음 원인으로 인해 서비스를 종료할 수 없: %[1]v. 서비스 관리자에서 Fans-Hi를 중지할 수 있습니다.\x02" +
+	"Fans-Hi에 대한 업데이트가 가능합니다. 지체 없이 업데이트하는 것이 좋습니다.\x02상태: 사용자를 기다리는 중\x02지" +
 	"금 업데이트\x02상태: 업데이터 서비스를 기다리는 중\x02오류: %[1]v. 다시 시도해 주세요.\x02상태: 완료!"
 
 var nlIndex = []uint32{ // 180 elements
@@ -1982,10 +1982,10 @@ const nlData string = "" + // Size: 4847 bytes
 	"\x02Foutmelding\x02(geen argumenten): Verhoog rechten en installeer behe" +
 	"erder-service\x02Gebruikswijze: %[1]s [\x0a%[2]s]\x02Opdracht-prompt Opt" +
 	"ies\x02Kan niet bepalen of het proces wordt uitgevoerd onder WOW64: %[1]" +
-	"v\x02Je moet de native versie van WireGuard gebruiken op deze computer." +
-	"\x02Kan de huidige proces-token niet openen: %[1]v\x02WireGuard mag alle" +
+	"v\x02Je moet de native versie van Fans-Hi gebruiken op deze computer." +
+	"\x02Kan de huidige proces-token niet openen: %[1]v\x02Fans-Hi mag alle" +
 	"en gebruikt worden door gebruikers die deel uitmaken van de ingebouwde %" +
-	"[1]s groep.\x02WireGuard is actief, maar de gebruikersinterface is allee" +
+	"[1]s groep.\x02Fans-Hi is actief, maar de gebruikersinterface is allee" +
 	"n toegankelijk via de desktops van de Ingebouwde %[1]s groep.\x02WireGua" +
 	"rd systeem tray icoon is niet weergegeven na 30 seconden.\x02Nu\x02Syste" +
 	"emklok is achteruit gezet!\x14\x01\x81\x01\x00\x02\x0b\x02%[1]d jaar\x00" +
@@ -2004,7 +2004,7 @@ const nlData string = "" + // Size: 4847 bytes
 	"ge sleutel voor [Interface]-gedeelte\x02Ongeldige sleutel voor [Peer]-ge" +
 	"deelte\x02Een interface moet een privé sleutel hebben\x02[Niets opgegeve" +
 	"n]\x02Alle peers moeten publieke sleutels hebben\x02, \x02 \x02Over Wire" +
-	"Guard\x02WireGuard logo-afbeelding\x02Sluiten\x02♥ &Doneer!\x02Status:" +
+	"Guard\x02Fans-Hi logo-afbeelding\x02Sluiten\x02♥ &Doneer!\x02Status:" +
 	"\x02&Deactiveer\x02&Activeer\x02Publieke sleutel:\x02Luister op poort:" +
 	"\x02MTU:\x02Adressen:\x02DNS-servers:\x02Scripts:\x02Gedeelde sleutel:" +
 	"\x02Toegestane IP-adressen:\x02Eindpunt:\x02Recentste uitwisseling:\x02O" +
@@ -2024,13 +2024,13 @@ const nlData string = "" + // Size: 4847 bytes
 	"logboek naar bestand\x02Over Wiregu&ard…\x02Tunnel-fout\x02%[1]s\x0a\x0a" +
 	"Raadpleeg het logboek voor meer informatie.\x02%[1]s (out-of-date)\x02Wi" +
 	"reGuard Detection Fout\x02Kan niet wachten op het Wireguard-window: %[1]" +
-	"v\x02WireGuard: Gedeactiveerd\x02Status: Onbekend\x02Addressen: Geen\x02" +
+	"v\x02Fans-Hi: Gedeactiveerd\x02Status: Onbekend\x02Addressen: Geen\x02" +
 	"&Tunnels beheren…\x02&Importeer tunnel(s) van bestand…\x02&Afsluiten\x02" +
-	"&Tunnels\x02WireGuard Geactiveerd\x02De %[1]s tunnel is geactiveerd.\x02" +
-	"WireGuard Gedeactiveerd\x02De %[1]s tunnel is gedeactiveerd.\x02WireGuar" +
-	"d Tunnel Fout\x02WireGuard: %[1]s\x02Status: %[1]s\x02Addressen: %[1]s" +
-	"\x02Een Update is Beschikbaar!\x02WireGuard update beschikbaar\x02Een up" +
-	"date voor WireGuard is beschikbaar. Het wordt aangeraden zo snel mogelij" +
+	"&Tunnels\x02Fans-Hi Geactiveerd\x02De %[1]s tunnel is geactiveerd.\x02" +
+	"Fans-Hi Gedeactiveerd\x02De %[1]s tunnel is gedeactiveerd.\x02WireGuar" +
+	"d Tunnel Fout\x02Fans-Hi: %[1]s\x02Status: %[1]s\x02Addressen: %[1]s" +
+	"\x02Een Update is Beschikbaar!\x02Fans-Hi update beschikbaar\x02Een up" +
+	"date voor Fans-Hi is beschikbaar. Het wordt aangeraden zo snel mogelij" +
 	"k bij te werken.\x02Tunnels\x02B&ewerken\x02Voeg l&ege tunnel toe…\x02Tu" +
 	"nnel toevoegen\x02Geselecteerde tunnel(s) verwijderen\x02Alle tunnels na" +
 	"ar een zip-bestand exporteren\x02In-/ui&tschakelen\x02Alle tunnels naar " +
@@ -2054,7 +2054,7 @@ const nlData string = "" + // Size: 4847 bytes
 	".\x02Configuratiebestanden (*.zip, *.conf)|*.zip;*.conf|Alle bestanden (" +
 	"*.*)|*.*\x02Importeer tunnel(s) uit bestand\x02Configuratiebestanden ZIP" +
 	" (*.zip)|*.zip\x02Alle tunnels naar zip-bestand exporteren\x02Fout bij a" +
-	"fsluiten WireGuard\x02Er is een update voor WireGuard beschikbaar. Het w" +
+	"fsluiten Fans-Hi\x02Er is een update voor Fans-Hi beschikbaar. Het w" +
 	"ordt ten sterkste aangeraden deze zo snel mogelijk te installeren.\x02St" +
 	"atus: Wachten op gebruiker\x02Nu Bijwerken\x02Fout: %[1]v. Probeer het o" +
 	"pnieuw.\x02Status: Voltooid!"
@@ -2116,11 +2116,11 @@ var pa_INIndex = []uint32{ // 180 elements
 const pa_INData string = "" + // Size: 8350 bytes
 	"\x02ਗ਼ਲਤੀ\x02ਵਰਤੋਂ: %[1]s [\x0a%[2]s]\x02ਕਮਾਂਡ ਲਾਈਨ ਚੋਣਾਂ\x02ਪਤਾ ਲਗਾਉਣ ਲ" +
 	"ਈ ਅਸਮਰੱਥ ਹੈ ਕਿ ਪਰੋਸੈਸ WOW64 ਅਧੀਨ ਚੱਲ ਰਿਹਾ ਹੈ: %[1]v\x02ਤੁਹਾਨੂੰ ਇਸ ਕੰਪਿ" +
-	"ਊਟਰ ਉੱਤੇ WireGuard ਦਾ ਮੂਲ ਵਰਜ਼ਨ ਵਰਤਣਾ ਚਾਹੀਦਾ ਹੈ।\x02ਮੌਜੂਦਾ ਪਰੋਸੈਸ ਟੋਕਨ " +
-	"ਖੋਲ੍ਹਣ ਲਈ ਅਸਮਰੱਥ: %[1]v\x02WireGuard ਨੂੰ ਸਿਰਫ਼ ਉਹੀ ਵਰਤੋਂਕਾਰ ਵਰਤ ਸਕਦੇ ਹ" +
-	"ਨ, ਜੋ ਕਿ ਪਹਿਲਾਂ ਮੌਜੂਦ %[1]s ਗਰੁੱਪ ਦੇ ਮੈਂਬਰ ਹਨ।\x02WireGuard ਚੱਲ ਰਿਹਾ ਹ" +
+	"ਊਟਰ ਉੱਤੇ Fans-Hi ਦਾ ਮੂਲ ਵਰਜ਼ਨ ਵਰਤਣਾ ਚਾਹੀਦਾ ਹੈ।\x02ਮੌਜੂਦਾ ਪਰੋਸੈਸ ਟੋਕਨ " +
+	"ਖੋਲ੍ਹਣ ਲਈ ਅਸਮਰੱਥ: %[1]v\x02Fans-Hi ਨੂੰ ਸਿਰਫ਼ ਉਹੀ ਵਰਤੋਂਕਾਰ ਵਰਤ ਸਕਦੇ ਹ" +
+	"ਨ, ਜੋ ਕਿ ਪਹਿਲਾਂ ਮੌਜੂਦ %[1]s ਗਰੁੱਪ ਦੇ ਮੈਂਬਰ ਹਨ।\x02Fans-Hi ਚੱਲ ਰਿਹਾ ਹ" +
 	"ੈ, ਪਰ UI ਨੂੰ ਸਿਰਫ਼ ਪਹਿਲਾਂ ਮੌਜੂਦ %[1]s ਗਰੁੱਪ ਦੇ ਡੈਸਕਟਾਪ ਰਾਹੀਂ ਹੀ ਵਰਤਿਆ " +
-	"ਜਾ ਸਕਦਾ ਹੈ।\x02WireGuard ਸਿਸਟਮ ਟਰੇ ਆਈਕਾਨ 30 ਸਕਿੰਟਾਂ ਬਾਅਦ ਦਿਖਾਈ ਨਹੀਂ ਦਿ" +
+	"ਜਾ ਸਕਦਾ ਹੈ।\x02Fans-Hi ਸਿਸਟਮ ਟਰੇ ਆਈਕਾਨ 30 ਸਕਿੰਟਾਂ ਬਾਅਦ ਦਿਖਾਈ ਨਹੀਂ ਦਿ" +
 	"ੱਤਾ ਹੈ।\x02ਹੁਣ\x02ਸਿਸਟਮ ਘੜੀ ਪੁ਼ੱਠੀ ਮੋੜੀ ਗਈ!\x14\x01\x81\x01\x00\x02" +
 	"\x10\x02%[1]d ਸਾਲ\x00\x10\x02%[1]d ਸਾਲ\x14\x01\x81\x01\x00\x02\x10\x02%[" +
 	"1]d ਦਿਨ\x00\x10\x02%[1]d ਦਿਨ\x14\x01\x81\x01\x00\x02\x13\x02%[1]d ਘੰਟਾ" +
@@ -2149,7 +2149,7 @@ const pa_INData string = "" + // Size: 8350 bytes
 	"&C)\x02ਸਾਰੇ ਚੁਣੋ(&a)\x02ਫ਼ਾਇਲ ਵਿੱਚ ਸੰਭਾਲੋ(&S)…\x02ਸਮਾਂ\x02ਲਾਗ ਸੁਨੇਹਾ\x02" +
 	"ਲਿਖਤ ਫ਼ਾਇਲਾਂ (*.txt)|*.txt|ਸਾਰੀਆਂ ਫ਼ਾਇਲਾਂ (*.*)|*.*\x02ਲਾਗ ਫ਼ਾਇਲ ਵਿੱਚ " +
 	"ਬਰਾਮਦ ਕਰੋ\x02ਵਾਇਰਗਾਰਡ ਬਾਰੇ(&A)…\x02ਟਨਲ ਗਲਤੀ\x02%[1]s\x0a\x0aPlease con" +
-	"sult the log for more information.\x02%[1]s (out of date)\x02WireGuard ਖ" +
+	"sult the log for more information.\x02%[1]s (out of date)\x02Fans-Hi ਖ" +
 	"ੋਜ ਗ਼ਲਤੀ\x02ਵਾਇਰਗਾਰਡ: ਨਾ-ਸਰਗਰਮ ਕੀਤਾ\x02ਸਥਿਤੀ: ਅਣਪਛਾਤੀ\x02ਸਿਰਨਾਵੇਂ: ਕੋਈ" +
 	" ਨਹੀਂ\x02ਟਨਲਾਂ ਦਾ ਇੰਤਜ਼ਾਮ ਕਰੋ(&M)…\x02ਫ਼ਾਇਲ ਤੋਂ ਟਨਲਾਂ ਦਰਾਮਦ ਕਰੋ(&I)…\x02ਬ" +
 	"ਾਹਰ(&x)\x02ਟਨਲ(&T)\x02ਵਾਇਰਗਾਰਡ ਸਰਗਰਮ ਕੀਤਾ\x02%[1]s ਟਨਲ ਸਰਗਰਮ ਕੀਤੀ ਗਈ ਹ" +
@@ -2171,9 +2171,9 @@ const pa_INData string = "" + // Size: 8350 bytes
 	"ਸਕਦੇ ਹੋ।\x02ਟਨਲ ਹਟਾਉਣ ਲਈ ਅਸਮਰੱਥ\x02ਟਨਲ ਹਟਾਉਣ ਲਈ ਅਸਮਰੱਥ ਹੈ: %[1]s\x02ਟਨ" +
 	"ਲਾਂ ਹਟਾਉਣ ਲਈ ਅਸਮਰੱਥ\x02ਸੰਰਚਨਾ ਫ਼ਾਇਲਾਂ (*.zip, *.conf)|*.zip;*.conf|ਸਾਰ" +
 	"ੀਆਂ ਫ਼ਾਇਲਾਂ (*.*)|*.*\x02ਫ਼ਾਇਲ ਤੋਂ ਟਨਲਾਂ ਦਰਾਮਦ ਕਰੋ\x02ਸੰਰਚਨਾ ਜ਼ਿੱਪ ਫਾਇਲ" +
-	"ਾਂ (*.zip)|*.zip\x02WireGuard ਤੋਂ ਬਾਹਰ ਜਾਣ ਲਈ ਗ਼ਲਤੀ\x02ਸੇਵਾ ਤੋਂ ਬਾਹਰ ਜ" +
-	"ਾਣ ਲਈ ਅਸਮਰੱਥ, ਕਾਰਨ: %[1]v। ਤੁਸੀਂ ਸੇਵਾ ਮੈਨੇਜਰ ਤੋਂ WireGuard ਨੂੰ ਰੋਕਣਾ ਚ" +
-	"ਾਹੋਗੇ।\x02WireGuard ਲਈ ਅੱਪਡੇਟ ਮੌਜੂਦ ਹੈ। ਤੁਹਾਨੂੰ ਬਿਨਾਂ ਦੇਰ ਕੀਤਿਆਂ ਅੱਪਡੇ" +
+	"ਾਂ (*.zip)|*.zip\x02Fans-Hi ਤੋਂ ਬਾਹਰ ਜਾਣ ਲਈ ਗ਼ਲਤੀ\x02ਸੇਵਾ ਤੋਂ ਬਾਹਰ ਜ" +
+	"ਾਣ ਲਈ ਅਸਮਰੱਥ, ਕਾਰਨ: %[1]v। ਤੁਸੀਂ ਸੇਵਾ ਮੈਨੇਜਰ ਤੋਂ Fans-Hi ਨੂੰ ਰੋਕਣਾ ਚ" +
+	"ਾਹੋਗੇ।\x02Fans-Hi ਲਈ ਅੱਪਡੇਟ ਮੌਜੂਦ ਹੈ। ਤੁਹਾਨੂੰ ਬਿਨਾਂ ਦੇਰ ਕੀਤਿਆਂ ਅੱਪਡੇ" +
 	"ਟ ਕਰਨ ਦੀ ਸਲਾਹ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ।\x02ਹਾਲਤ: ਵਰਤੋਂਕਾਰ ਲਈ ਉਡੀਕ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ" +
 	"\x02ਹੁਣੇ ਅੱਪਡੇਟ ਕਰੋ\x02ਹਾਲਤ: ਅੱਪਡੇਟਰ ਸੇਵਾ ਦੀ ਉਡੀਕ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ\x02ਗ਼ਲਤ" +
 	"ੀ: %[1]v। ਫੇਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ।\x02ਸਥਿਤੀ: ਪੂਰਾ!"
@@ -2236,11 +2236,11 @@ const plData string = "" + // Size: 5700 bytes
 	"\x02Błąd\x02(brak argumentu): Podnieś uprawnienia i zainstaluj usługę me" +
 	"nedżera\x02Użycie: %[1]s [\x0a%[2]s]\x02Opcje wiersza poleceń\x02Nie moż" +
 	"na określić, czy proces jest uruchomiony w środowisku WOW64: %[1]v\x02Na" +
-	"leży użyć natywnej wersji WireGuard na tym komputerze.\x02Nie można otwo" +
-	"rzyć bieżącego tokenu procesu: %[1]v\x02WireGuard może być używany tylko" +
+	"leży użyć natywnej wersji Fans-Hi na tym komputerze.\x02Nie można otwo" +
+	"rzyć bieżącego tokenu procesu: %[1]v\x02Fans-Hi może być używany tylko" +
 	" przez użytkowników, którzy są członkami wbudowanej grupy %[1]s.\x02Wire" +
 	"Guard jest uruchomiony, ale interfejs jest dostępny tylko z poziomu użyt" +
-	"kowników należących do wbudowanej grupy %[1]s.\x02Ikona WireGuard nie po" +
+	"kowników należących do wbudowanej grupy %[1]s.\x02Ikona Fans-Hi nie po" +
 	"jawiła się po 30 sekundach w zasobniku systemowym.\x02Teraz\x02Zegar sys" +
 	"temowy został cofnięty!\x14\x01\x81\x01\x00\x04\x0b\x02%[1]d lata\x05" +
 	"\x0a\x02%[1]d lat\x02\x0a\x02%[1]d rok\x00\x0a\x02%[1]d lat\x14\x01\x81" +
@@ -2261,8 +2261,8 @@ const plData string = "" + // Size: 5700 bytes
 	"eparatora równorzędnego\x02Klucz musi mieć wartość\x02Nieprawidłowy kluc" +
 	"z dla sekcji [Interface]\x02Nieprawidłowy klucz dla sekcji [Peer]\x02Int" +
 	"erfejs musi mieć klucz prywatny\x02[nie określono]\x02Wszyscy uczestnicy" +
-	" muszą mieć klucze publiczne\x02, \x02, \x02Informacje o WireGuard\x02Lo" +
-	"go WireGuard\x02Zamknij\x02♥ &Wpłać!\x02Status:\x02&Dezaktywuj\x02&Aktyw" +
+	" muszą mieć klucze publiczne\x02, \x02, \x02Informacje o Fans-Hi\x02Lo" +
+	"go Fans-Hi\x02Zamknij\x02♥ &Wpłać!\x02Status:\x02&Dezaktywuj\x02&Aktyw" +
 	"uj\x02Klucz publiczny:\x02Port nasłuchu:\x02MTU:\x02Adresy:\x02Serwery D" +
 	"NS:\x02Skrypty:\x02PSK:\x02Dozwolone adresy IP:\x02Urządzenie końcowe:" +
 	"\x02Utrzymanie połączenia:\x02Ostatni uścisk dłoni (handshake):\x02Trans" +
@@ -2281,15 +2281,15 @@ const plData string = "" + // Size: 5700 bytes
 	"\x02Stan nieznany\x02Dziennik\x02&Kopiuj\x02Wybierz &wszystko\x02&Zapisz" +
 	" do pliku…\x02Czas\x02Wiadomości dziennika\x02Pliki tekstowe (*.txt)|*.t" +
 	"xt|Wszystkie pliki (*.*)|*.*\x02Eksportuj dziennik do pliku\x02&Informac" +
-	"je o WireGuard…\x02Błąd tunelu\x02%[1]s\x0a\x0aAby uzyskać więcej inform" +
+	"je o Fans-Hi…\x02Błąd tunelu\x02%[1]s\x0a\x0aAby uzyskać więcej inform" +
 	"acji, zapoznaj się z dziennikiem.\x02%[1]s (nieaktualny)\x02Błąd detekcj" +
-	"i WireGuard\x02Nie można poczekać na pojawienie się okna WireGuard: %[1]" +
-	"v\x02WireGuard: Dezaktywowany\x02Status: Nieznany\x02Adresy: Brak\x02&Za" +
+	"i Fans-Hi\x02Nie można poczekać na pojawienie się okna Fans-Hi: %[1]" +
+	"v\x02Fans-Hi: Dezaktywowany\x02Status: Nieznany\x02Adresy: Brak\x02&Za" +
 	"rządzaj tunelami…\x02&Importuj tunel(e) z pliku…\x02W&yjście\x02&Tunele" +
-	"\x02WireGuard Aktywny\x02Tunel %[1]s został aktywowany.\x02WireGuard dez" +
-	"aktywowany\x02Tunel %[1]s został dezaktywowany.\x02Błąd tunelu WireGuard" +
-	"\x02WireGuard: %[1]s\x02Status: %[1]s\x02Adresy: %[1]s\x02Dostępna nowa " +
-	"aktualizacja!\x02Aktualizacja WireGuard jest dostępna\x02Aktualizacja Wi" +
+	"\x02Fans-Hi Aktywny\x02Tunel %[1]s został aktywowany.\x02Fans-Hi dez" +
+	"aktywowany\x02Tunel %[1]s został dezaktywowany.\x02Błąd tunelu Fans-Hi" +
+	"\x02Fans-Hi: %[1]s\x02Status: %[1]s\x02Adresy: %[1]s\x02Dostępna nowa " +
+	"aktualizacja!\x02Aktualizacja Fans-Hi jest dostępna\x02Aktualizacja Wi" +
 	"reGuard jest już dostępna. Zaleca się jak najszybszą aktualizację.\x02Tu" +
 	"nele\x02&Edytuj\x02Dodaj &pusty tunel…\x02Dodaj tunel\x02Usuń wybrany(-e" +
 	") tunel(e)\x02Eksportuj wszystkie tunele do archiwum ZIP\x02&Przełącz" +
@@ -2317,9 +2317,9 @@ const plData string = "" + // Size: 5700 bytes
 	"i konfiguracji (*.zip, *.conf)|*.zip;*.conf|Wszystkie pliki (*.*)|*.*" +
 	"\x02Importuj tunel(e) z pliku\x02Pliki ZIP konfiguracji (*.zip)|*.zip" +
 	"\x02Eksportuj tunele do archiwum ZIP\x02%[1]s (wersja niepodpisana, brak" +
-	" aktualizacji)\x02Błąd podczas zamykania WireGuard\x02Nie można wyłączyć" +
-	" usługi ze względu na: %[1]v. Jeśli chcesz wyłączyć WireGuard, możesz to" +
-	" zrobić z poziomu menedżera usług.\x02Aktualizacja WireGuard jest dostęp" +
+	" aktualizacji)\x02Błąd podczas zamykania Fans-Hi\x02Nie można wyłączyć" +
+	" usługi ze względu na: %[1]v. Jeśli chcesz wyłączyć Fans-Hi, możesz to" +
+	" zrobić z poziomu menedżera usług.\x02Aktualizacja Fans-Hi jest dostęp" +
 	"na. Zaleca się natychmiastową aktualizację.\x02Status: Czekam na użytkow" +
 	"nika\x02Uaktualnij teraz\x02Status: Czekam na usługę aktualizacji\x02Błą" +
 	"d: %[1]v. Spróbuj ponownie.\x02Status: Ukończone!"
@@ -2382,8 +2382,8 @@ const pt_BRData string = "" + // Size: 5221 bytes
 	"\x02Erro\x02(sem argumento): elevar e instalar o serviço gerenciador\x02" +
 	"Uso: %[1]s [\x0a%[2]s]\x02Opções de linha de comando\x02Não foi possível" +
 	" determinar se o processo está sendo executado em WOW64: %[1]v\x02Você d" +
-	"eve usar a versão nativa do WireGuard neste computador.\x02Não foi possí" +
-	"vel abrir o token do processo atual: %[1]v\x02O WireGuard só pode ser us" +
+	"eve usar a versão nativa do Fans-Hi neste computador.\x02Não foi possí" +
+	"vel abrir o token do processo atual: %[1]v\x02O Fans-Hi só pode ser us" +
 	"ado por usuários que são membros do grupo incorporado %[1]s.\x02O WireGu" +
 	"ard está funcionando, mas a interface do usuário só é acessível em deskt" +
 	"ops do grupo incorporado %[1]s.\x02O ícone do sistema da barra do WireGu" +
@@ -2403,7 +2403,7 @@ const pt_BRData string = "" + // Size: 5221 bytes
 	"em ter um valor\x02Chave inválida para a seção [Interface]\x02Chave invá" +
 	"lida para a seção [Peer]\x02Uma interface deve ter uma chave privada\x02" +
 	"[nenhum especificado]\x02Todos os pares devem ter chaves públicas\x02, " +
-	"\x02, \x02Sobre o WireGuard\x02Imagem do logotipo WireGuard\x02Fechar" +
+	"\x02, \x02Sobre o Fans-Hi\x02Imagem do logotipo Fans-Hi\x02Fechar" +
 	"\x02♥ &Doar!\x02Status:\x02Desativado\x02&Ativar\x02Chaves públicas:\x02" +
 	"Porta de escuta:\x02MTU:\x02Endereços:\x02Servidores DNS:\x02Scripts:" +
 	"\x02Tecla Pressionada:\x02IPs Permitidos:\x02Ponto Final:\x02Mensagem pe" +
@@ -2422,16 +2422,16 @@ const pt_BRData string = "" + // Size: 5221 bytes
 	"Situação desconhecida\x02Registro\x02&Copiar\x02Selecionar &Tudo\x02&Sal" +
 	"var em arquivo…\x02Tempo\x02Registro de mensagens\x02Arquivos de texto (" +
 	"*.txt)|*.txt|Todos os arquivos (*.*)|*.*\x02Exportar arquivo de log\x02&" +
-	"Sobre o WireGuard…\x02Erro de túnel\x02%[1]s\x0a\x0aPor favor, consulte " +
+	"Sobre o Fans-Hi…\x02Erro de túnel\x02%[1]s\x0a\x0aPor favor, consulte " +
 	"o log para obter mais informações.\x02%[1]s (desatualizado)\x02Erro de D" +
-	"etecção do WireGuard\x02Não foi possível esperar a janela do WireGuard a" +
-	"parecer: %[1]v\x02WireGuard: Desativado\x02Status desconhecido\x02Endere" +
+	"etecção do Fans-Hi\x02Não foi possível esperar a janela do Fans-Hi a" +
+	"parecer: %[1]v\x02Fans-Hi: Desativado\x02Status desconhecido\x02Endere" +
 	"ços: Nenhum\x02&Gerenciar túneis…\x02&Importar túnel(s) do arquivo…\x02" +
-	"Sai&r\x02&Túneis\x02WireGuard ativado\x02O túnel %[1]s foi ativado.\x02W" +
+	"Sai&r\x02&Túneis\x02Fans-Hi ativado\x02O túnel %[1]s foi ativado.\x02W" +
 	"ireGuard: Desativado\x02O túnel %[1]s foi desativado.\x02Erro no Túnel W" +
-	"ireGuard\x02WireGuard: %[1]s\x02Status: %[1]s\x02Endereços: %[1]s\x02Uma" +
-	" atualização está disponível!\x02Atualização do WireGuard disponível\x02" +
-	"Uma atualização para o WireGuard está agora disponível. Recomenda-se atu" +
+	"ireGuard\x02Fans-Hi: %[1]s\x02Status: %[1]s\x02Endereços: %[1]s\x02Uma" +
+	" atualização está disponível!\x02Atualização do Fans-Hi disponível\x02" +
+	"Uma atualização para o Fans-Hi está agora disponível. Recomenda-se atu" +
 	"alizar o mais rápido possível.\x02Túneis\x02&Editar\x02Adicionar &túnel " +
 	"vazio…\x02Adicionar um túnel\x02Remover túneis selecionados\x02Exportar " +
 	"todos os túneis para zip\x02&Alternancia\x02Exportar todos os túneis par" +
@@ -2454,9 +2454,9 @@ const pt_BRData string = "" + // Size: 5221 bytes
 	"\x02Arquivos de configuração (*.zip, *.conf)|*.zip;*.conf|Todos os arqui" +
 	"vos (*.*)|*.*\x02Importar túnel(es) do arquivo\x02Arquivos ZIP de config" +
 	"uração (*.zip)|*.zip\x02Exportar túneis para zip\x02%[1]s (versão não as" +
-	"sinada, sem atualizações)\x02Erro ao sair do WireGuard\x02Não é possível" +
-	" sair do serviço devido a: %[1]v. Você pode querer parar o WireGuard do " +
-	"gerenciador de serviços.\x02Uma atualização para o WireGuard está dispon" +
+	"sinada, sem atualizações)\x02Erro ao sair do Fans-Hi\x02Não é possível" +
+	" sair do serviço devido a: %[1]v. Você pode querer parar o Fans-Hi do " +
+	"gerenciador de serviços.\x02Uma atualização para o Fans-Hi está dispon" +
 	"ível. É altamente aconselhável atualizar sem demora.\x02Status: Aguarda" +
 	"ndo o usuário\x02Atualizar agora\x02Estado: Aguardando o serviço do atua" +
 	"lizador\x02Erro: %[1]v. Por favor, tente novamente.\x02Status da tarefa:" +
@@ -2520,12 +2520,12 @@ const roData string = "" + // Size: 5631 bytes
 	"\x02Eroare\x02(fără argument): obținere drept administrativ și instalare" +
 	" serviciu de gestionare\x02Utilizare: %[1]s [\x0a%[2]s]\x02Opțiuni linie" +
 	" de comandă\x02Nu se poate determina dacă procesul rulează sub WOW64: %[" +
-	"1]v\x02Trebuie să utilizezi versiunea nativă a WireGuard pe acest calcul" +
+	"1]v\x02Trebuie să utilizezi versiunea nativă a Fans-Hi pe acest calcul" +
 	"ator.\x02Nu poate fi deschis tokenul actual de proces: %[1]v\x02WireGuar" +
 	"d poate fi utilizat doar de către utilizatorii care sunt membri ai grupu" +
-	"lui Builtin %[1]s.\x02WireGuard rulează, dar interfața cu utilizatorul e" +
+	"lui Builtin %[1]s.\x02Fans-Hi rulează, dar interfața cu utilizatorul e" +
 	"ste accesibilă doar din spațiile de lucru ale grupului Builtin %[1]s." +
-	"\x02Pictograma WireGuard din bara de sistem nu a apărut după 30 de secun" +
+	"\x02Pictograma Fans-Hi din bara de sistem nu a apărut după 30 de secun" +
 	"de.\x02Acum\x02Ceasul de sistem a fost dat în spate!\x14\x01\x81\x01\x00" +
 	"\x04\x0a\x02%[1]d ani\x02\x09\x02%[1]d an\x00\x0d\x02%[1]d de ani\x14" +
 	"\x01\x81\x01\x00\x04\x0b\x02%[1]d zile\x02\x09\x02%[1]d zi\x00\x0e\x02%[" +
@@ -2545,7 +2545,7 @@ const roData string = "" + // Size: 5631 bytes
 	"Cheie invalidă pentru secțiunea [Interface]\x02Cheie invalidă pentru sec" +
 	"țiunea [Peer]\x02O interfață trebuie să aibă o cheie privată\x02[niciun" +
 	"a specificată]\x02Toate perechile trebuie să aibă chei publice\x02, \x02" +
-	", \x02Despre WireGuard\x02Imagine siglă WireGuard\x02Închidere\x02♥ &Don" +
+	", \x02Despre Fans-Hi\x02Imagine siglă Fans-Hi\x02Închidere\x02♥ &Don" +
 	"ează!\x02Stare:\x02&Dezactivare\x02&Activare\x02Cheie publică:\x02Port d" +
 	"e ascultare:\x02MTU:\x02Adrese:\x02Servere DNS:\x02Scripturi:\x02Cheie p" +
 	"redistribuită:\x02IP-uri permise:\x02Punct final:\x02Mesaj keepalive per" +
@@ -2566,15 +2566,15 @@ const roData string = "" + // Size: 5631 bytes
 	" în fișier…\x02Timp\x02Mesaj de jurnal\x02Fișiere text (*.txt)|*.txt|Toa" +
 	"te fișierele (*.*)|*.*\x02Exportare jurnal în fișier\x02&Despre WireGuar" +
 	"d…\x02Eroare de tunel\x02%[1]s\x0a\x0aConsultă jurnalul pentru mai multe" +
-	" informații.\x02%[1]s (neactualizat)\x02Eroare de detectare WireGuard" +
-	"\x02Nu se poate aștepta ca fereastra WireGuard să apară: %[1]v\x02WireGu" +
+	" informații.\x02%[1]s (neactualizat)\x02Eroare de detectare Fans-Hi" +
+	"\x02Nu se poate aștepta ca fereastra Fans-Hi să apară: %[1]v\x02WireGu" +
 	"ard: dezactivat\x02Stare: necunoscută\x02Adrese: niciuna\x02&Gestionare " +
 	"tuneluri…\x02&Importare tunel(uri) din fișier…\x02Ie&șire\x02&Tuneluri" +
-	"\x02WireGuard activat\x02Tunelul %[1]s a fost activat.\x02WireGuard deza" +
-	"ctivat\x02Tunelul %[1]s a fost dezactivat.\x02Eroare de tunel WireGuard" +
-	"\x02WireGuard: %[1]s\x02Stare: %[1]s\x02Adrese: %[1]s\x02Este disponibil" +
-	"ă o actualizare!\x02Actualizare disponibilă pentru WireGuard\x02O actua" +
-	"lizare pentru WireGuard este acum disponibilă. Se recomandă efectuarea a" +
+	"\x02Fans-Hi activat\x02Tunelul %[1]s a fost activat.\x02Fans-Hi deza" +
+	"ctivat\x02Tunelul %[1]s a fost dezactivat.\x02Eroare de tunel Fans-Hi" +
+	"\x02Fans-Hi: %[1]s\x02Stare: %[1]s\x02Adrese: %[1]s\x02Este disponibil" +
+	"ă o actualizare!\x02Actualizare disponibilă pentru Fans-Hi\x02O actua" +
+	"lizare pentru Fans-Hi este acum disponibilă. Se recomandă efectuarea a" +
 	"ctualizării cât mai rapid posibil.\x02Tuneluri\x02&Editare\x02Adăugare t" +
 	"unel &gol…\x02Adăugare tunel\x02Eliminare tunel(uri) selectat(e)\x02Expo" +
 	"rtă toate tunelurile în zip\x02&Comutare\x02Exportă toate tunelurile în " +
@@ -2600,9 +2600,9 @@ const roData string = "" + // Size: 5631 bytes
 	"e configurare (*.zip, *.conf)|*.zip;*.conf|Toate fișierele (*.*)|*.*\x02" +
 	"Importare tunel(uri) din fișier\x02Fișiere ZIP de configurare (*.zip)|*." +
 	"zip\x02Exportare tuneluri în zip\x02%[1]s (versiune nesemnată, fără actu" +
-	"alizări)\x02Eroare la ieșirea din WireGuard\x02Nu se poate ieși din serv" +
-	"iciu din cauza: %[1]v. Poți opri WireGuard din managerul de servicii." +
-	"\x02Este disponibilă o actualizare pentru WireGuard. Se recomandă ferm a" +
+	"alizări)\x02Eroare la ieșirea din Fans-Hi\x02Nu se poate ieși din serv" +
+	"iciu din cauza: %[1]v. Poți opri Fans-Hi din managerul de servicii." +
+	"\x02Este disponibilă o actualizare pentru Fans-Hi. Se recomandă ferm a" +
 	"ctualizarea imediată.\x02Stare: se așteaptă utilizatorul\x02Actualizează" +
 	" acum\x02Stare: se așteaptă serviciul de actualizare\x02Eroare: %[1]v. Î" +
 	"ncearcă din nou.\x02Stare: finalizată!"
@@ -2665,11 +2665,11 @@ const ruData string = "" + // Size: 8982 bytes
 	"\x02Алдаа\x02(нет аргумента): получить права администратора и установить" +
 	" административную службу\x02Хэрэглээ: %[1]s [\x0a%[2]s]\x02Коммандын мөр" +
 	"ний сонголтууд\x02Процесс ажиллаж байгаа эсэхийг тодорхойлох боломжгүй " +
-	"байна\x0a WOW64: %[1]v\x02Та энэ компьютер дээр WireGuard-ийн эх хувилб" +
+	"байна\x0a WOW64: %[1]v\x02Та энэ компьютер дээр Fans-Hi-ийн эх хувилб" +
 	"арыг ашиглах ёстой.\x02Одоогийн процессын токеныг нээх боломжгүй байна:" +
-	" %[1]v\x02WireGuard может использоваться только пользователями, входящим" +
-	"и во встроенную группу %[1]s.\x02WireGuard запущен, но пользовательский" +
-	" интерфейс доступен только с рабочих столов группы %[1]s.\x02WireGuard с" +
+	" %[1]v\x02Fans-Hi может использоваться только пользователями, входящим" +
+	"и во встроенную группу %[1]s.\x02Fans-Hi запущен, но пользовательский" +
+	" интерфейс доступен только с рабочих столов группы %[1]s.\x02Fans-Hi с" +
 	"истемийн тавиурын дүрс 30 секундын дараа гарч ирсэнгүй.\x02Одоо\x02Сист" +
 	"емийн цаг хойшоо эргэж байна!\x14\x01\x81\x01\x00\x04\x0f\x02%[1]d года" +
 	"\x05\x0d\x02%[1]d лет\x02\x0d\x02%[1]d год\x00\x0d\x02%[1]d лет\x14\x01" +
@@ -2689,7 +2689,7 @@ const ruData string = "" + // Size: 8982 bytes
 	"ль\x02Ключ должен иметь значение\x02Неверный ключ для секции [Interface" +
 	"]\x02Неверный ключ для секции [Peer]\x02Для интерфейса должен быть задан" +
 	" приватный ключ\x02[не указан]\x02Все пиры должны иметь публичные ключи" +
-	"\x02, \x02, \x02О WireGuard\x02Логотип WireGuard\x02Закрыть\x02♥ &Пожерт" +
+	"\x02, \x02, \x02О Fans-Hi\x02Логотип Fans-Hi\x02Закрыть\x02♥ &Пожерт" +
 	"вовать!\x02Статус:\x02&Отключить\x02&Подключить\x02Публичный ключ:\x02П" +
 	"орт:\x02MTU:\x02IP-адреса:\x02DNS-серверы:\x02Скрипты:\x02Общий ключ:" +
 	"\x02Разрешенные IP-адреса:\x02IP-адрес сервера:\x02Поддерживание соедине" +
@@ -2708,16 +2708,16 @@ const ruData string = "" + // Size: 8982 bytes
 	"\x02Подключение\x02Отключен\x02Отключение\x02Неизвестное состояние\x02Жу" +
 	"рнал\x02&Копировать\x02Выбрать &все\x02&Сохранить в файл…\x02Время\x02С" +
 	"ообщение журнала\x02Текстовые файлы (*.txt)|*.txt|Все файлы (*.*)|*.*" +
-	"\x02Экспорт журнала в файл\x02&О WireGuard…\x02Ошибка туннеля\x02%[1]s" +
+	"\x02Экспорт журнала в файл\x02&О Fans-Hi…\x02Ошибка туннеля\x02%[1]s" +
 	"\x0a\x0aОбратитесь к журналу для получения дополнительной информации." +
-	"\x02%[1]s (устарел)\x02Ошибка обнаружения WireGuard\x02Не удалось дождат" +
-	"ься появления окна WireGuard: %[1]v\x02WireGuard: деактивирован\x02Стат" +
+	"\x02%[1]s (устарел)\x02Ошибка обнаружения Fans-Hi\x02Не удалось дождат" +
+	"ься появления окна Fans-Hi: %[1]v\x02Fans-Hi: деактивирован\x02Стат" +
 	"ус: неизвестен\x02Адреса: нет\x02&Управление туннелями…\x02&Импорт тунн" +
-	"елей из файла…\x02Вы&ход\x02&Туннели\x02WireGuard включен\x02Туннель %[" +
-	"1]s подключен.\x02WireGuard выключен\x02Туннель %[1]s отключен.\x02Ошибк" +
-	"а туннеля WireGuard\x02WireGuard: %[1]s\x02Статус: %[1]s\x02Адреса: %[1" +
-	"]s\x02Доступно обновление!\x02Доступно обновление WireGuard\x02Доступно " +
-	"обновление для WireGuard. Рекомендуется обновить его как можно скорее." +
+	"елей из файла…\x02Вы&ход\x02&Туннели\x02Fans-Hi включен\x02Туннель %[" +
+	"1]s подключен.\x02Fans-Hi выключен\x02Туннель %[1]s отключен.\x02Ошибк" +
+	"а туннеля Fans-Hi\x02Fans-Hi: %[1]s\x02Статус: %[1]s\x02Адреса: %[1" +
+	"]s\x02Доступно обновление!\x02Доступно обновление Fans-Hi\x02Доступно " +
+	"обновление для Fans-Hi. Рекомендуется обновить его как можно скорее." +
 	"\x02Туннели\x02&Редактировать\x02Добавить &пустой туннель…\x02Добавить т" +
 	"уннель\x02Удалить выбранные туннели\x02Экспорт всех туннелей в zip-архи" +
 	"в\x02&Переключить\x02Экспорт всех туннелей в &zip-архив…\x02Редактирова" +
@@ -2745,9 +2745,9 @@ const ruData string = "" + // Size: 8982 bytes
 	"ить.\x02Файлы конфигурации (*.zip, *.conf)|*.zip;*.conf|Все файлы (*.*)" +
 	"|*.*\x02Импорт туннелей из файла\x02ZIP-файлы конфигурации (*.zip)|*.zip" +
 	"\x02Экспорт туннелей в zip-архив\x02%[1]s (неподписанная сборка, нет обн" +
-	"овлений)\x02Ошибка при завершении WireGuard\x02Не удалось завершить слу" +
-	"жбу: %[1]v. Вы можете остановить WireGuard вручную из оснастки Службы." +
-	"\x02Доступно обновление WireGuard. Настоятельно рекомендуем обновить при" +
+	"овлений)\x02Ошибка при завершении Fans-Hi\x02Не удалось завершить слу" +
+	"жбу: %[1]v. Вы можете остановить Fans-Hi вручную из оснастки Службы." +
+	"\x02Доступно обновление Fans-Hi. Настоятельно рекомендуем обновить при" +
 	"ложение.\x02Статус: ожидание пользователя\x02Обновить сейчас\x02Статус:" +
 	" ожидание обновления\x02Ошибка: %[1]v. Попробуйте еще раз.\x02Статус: за" +
 	"вершено!"
@@ -2810,11 +2810,11 @@ const si_LKData string = "" + // Size: 10590 bytes
 	"\x02දෝෂයකි\x02(තර්කයක් නැත): කළමනාකරු සේවාව ඉහළ නැංවීම සහ ස්ථාපනය කිරීම" +
 	"\x02භාවිතය: %[1]s [\x0a%[2]s]\x02විධාන රේඛා විකල්ප\x02ක්\u200dරියාවලිය W" +
 	"OW64: %[1]vයටතේ ක්\u200dරියාත්මක වේද යන්න තීරණය කළ නොහැක\x02ඔබ මෙම පරිගණ" +
-	"කයේ WireGuard හි දේශීය අනුවාදය භාවිතා කළ යුතුය.\x02වත්මන් ක්\u200dරියා" +
-	"වලි ටෝකනය විවෘත කළ නොහැක: %[1]v\x02WireGuard භාවිතා කළ හැක්කේ Builtin " +
-	"%[1]s කණ්ඩායමේ සාමාජිකයෙකු වන පරිශීලකයින් විසින් පමණි.\x02WireGuard ක්" +
+	"කයේ Fans-Hi හි දේශීය අනුවාදය භාවිතා කළ යුතුය.\x02වත්මන් ක්\u200dරියා" +
+	"වලි ටෝකනය විවෘත කළ නොහැක: %[1]v\x02Fans-Hi භාවිතා කළ හැක්කේ Builtin " +
+	"%[1]s කණ්ඩායමේ සාමාජිකයෙකු වන පරිශීලකයින් විසින් පමණි.\x02Fans-Hi ක්" +
 	"\u200dරියාත්මක වේ, නමුත් UI ප්\u200dරවේශ විය හැක්කේ Builtin %[1]s කාණ්ඩය" +
-	"ේ ඩෙස්ක්ටොප් වලින් පමණි.\x02WireGuard පද්ධති තැටි නිරූපකය තත්පර 30කට ප" +
+	"ේ ඩෙස්ක්ටොප් වලින් පමණි.\x02Fans-Hi පද්ධති තැටි නිරූපකය තත්පර 30කට ප" +
 	"සුව දිස් නොවීය.\x02දැන්\x02පද්ධති ඔරලෝසුව පසුපසට තුවාල වී ඇත!\x14\x01" +
 	"\x81\x01\x00\x02\x1c\x02අවුරුදු %[1]d\x00\x1c\x02අවුරුදු %[1]d\x14\x01" +
 	"\x81\x01\x00\x02\x13\x02දවස් %[1]d\x00\x13\x02දවස් %[1]d\x14\x01\x81\x01" +
@@ -2831,7 +2831,7 @@ const si_LKData string = "" + // Size: 10590 bytes
 	"තුය\x02[Interface] කොටස සඳහා වලංගු නොවන යතුර\x02[Peer] කොටස සඳහා වලංගු" +
 	" නොවන යතුර\x02අතුරුමුහුතකට පුද්. යතුරක් තිබිය යුතුය\x02[කිසිවක් සඳහන් කර" +
 	" නැත]\x02සියලුම සම වයසේ මිතුරන්ට පොදු යතුරු තිබිය යුතුය\x02, \x02, \x02ව" +
-	"යර්ගාඩ් ගැන\x02WireGuard ලාංඡන රූපය\x02වසන්න\x02♥ &පරිත්\u200dයාග!\x02" +
+	"යර්ගාඩ් ගැන\x02Fans-Hi ලාංඡන රූපය\x02වසන්න\x02♥ &පරිත්\u200dයාග!\x02" +
 	"තත්\u200dවය:\x02&අක්\u200dරිය කරන්න\x02&සක්රිය කරන්න\x02පොදු යතුර:\x02" +
 	"සවන්දීමේ තොට:\x02MTU:\x02ලිපින:\x02ව.නා.ප. සේවාදායක:\x02ස්ක්\u200dරිප්" +
 	"ට්:\x02පෙර බෙදාගත් යතුර:\x02ඉඩදුන් අ.ජා.කෙ.:\x02අන්ත ලක්ෂ්\u200dයය:" +
@@ -2851,14 +2851,14 @@ const si_LKData string = "" + // Size: 10590 bytes
 	"ල්ල තෝරන්න\x02&ගොනුවකට සුරකින්න…\x02වේලාව\x02ලොග් පණිවිඩය\x02පෙළ ගොනු " +
 	"(*.txt)|*.txt|සියලු ගොනු (*.*)|*.*\x02ලොගය ගොනුවට අපනයනය කරන්න\x02&වයර්ග" +
 	"ාඩ් ගැන…\x02උමං දෝෂය\x02%[1]s\x0a\x0aවැඩි විස්තර සඳහා කරුණාකර ලඝු-සටහන" +
-	" බලන්න.\x02%[1]s (ඉකුත් වී ඇත)\x02WireGuard හඳුනාගැනීමේ දෝෂය\x02වයර්ගාඩ්" +
-	" කවුළුව පෙනෙන තෙක් බලා සිටීමට බලාපොරොත්තු වේ: %[1]v\x02WireGuard: අක්" +
+	" බලන්න.\x02%[1]s (ඉකුත් වී ඇත)\x02Fans-Hi හඳුනාගැනීමේ දෝෂය\x02වයර්ගාඩ්" +
+	" කවුළුව පෙනෙන තෙක් බලා සිටීමට බලාපොරොත්තු වේ: %[1]v\x02Fans-Hi: අක්" +
 	"\u200dරිය කර ඇත\x02තත්\u200dවය: නොදනී\x02ලිපින: කිසිත් නැත\x02&උමං…කළමනා" +
 	"කරණය කරන්න\x02…ගොනුවෙන් උමං(ය) &ආයාත කරන්න\x02පි&ටවන්න\x02&උමං මාර්ග" +
-	"\x02වයර්ගාඩ් ක්\u200dරියාත්මකයි\x02%[1]s උමග සක්රිය කර ඇත.\x02WireGuard " +
-	"අක්රිය කර ඇත\x02%[1]s උමං මාර්ගය අක්\u200dරිය කර ඇත.\x02WireGuard උමං " +
+	"\x02වයර්ගාඩ් ක්\u200dරියාත්මකයි\x02%[1]s උමග සක්රිය කර ඇත.\x02Fans-Hi " +
+	"අක්රිය කර ඇත\x02%[1]s උමං මාර්ගය අක්\u200dරිය කර ඇත.\x02Fans-Hi උමං " +
 	"දෝෂය\x02තත්\u200dවය: %[1]s\x02ලිපින: %[1]s\x02යාවත්කාලීනයක් තිබේ!\x02W" +
-	"ireGuard යාවත්කාලීනය තිබේ\x02WireGuard වෙත යාවත්කාලීනයක් දැන් තිබේ. හැකි" +
+	"ireGuard යාවත්කාලීනය තිබේ\x02Fans-Hi වෙත යාවත්කාලීනයක් දැන් තිබේ. හැකි" +
 	" ඉක්මනින් යාවත්කාලීන කිරීමට ඔබට උපදෙස් දෙනු ලැබේ.\x02උමං මාර්ග\x02&සංස්ක" +
 	"රණය\x02හිස් උමං…එකතු කරන්න\x02උමග එකතු කරන්න\x02තෝරාගත් උමං(ය) ඉවත් කර" +
 	"න්න\x02සියලුම උමං zip වෙත අපනයනය කරන්න\x02&ටොගල් කරන්න\x02සියලුම උමං &" +
@@ -2880,8 +2880,8 @@ const si_LKData string = "" + // Size: 10590 bytes
 	"conf|සියලු ගොනු (*.*)|*.*\x02ගොනුවෙන් උමං(ය) ආයාත කරන්න\x02වින්\u200dයාස" +
 	" කිරීම ZIP ගොනු (*.zip)|*.zip\x02zip වෙත උමං අපනයනය කරන්න\x02%[1]s (අත්ස" +
 	"න් නොකළ ගොඩනැගීම, යාවත්කාලීන නැත)\x02වයර්ගාඩ් පිටවීමේදී දෝෂයකි\x02%[1]" +
-	"vනිසා සේවයෙන් ඉවත් විය නොහැක. ඔබට සේවා කළමනාකරුගෙන් WireGuard නැවැත්වීමට" +
-	" අවශ්\u200dය විය හැකිය.\x02WireGuard වෙත යාවත්කාලීනයක් තිබේ. ප්රමාදයකින්" +
+	"vනිසා සේවයෙන් ඉවත් විය නොහැක. ඔබට සේවා කළමනාකරුගෙන් Fans-Hi නැවැත්වීමට" +
+	" අවශ්\u200dය විය හැකිය.\x02Fans-Hi වෙත යාවත්කාලීනයක් තිබේ. ප්රමාදයකින්" +
 	" තොරව යාවත්කාලීන කිරීම ඉතා යෝග්ය වේ.\x02තත්\u200dවය: පරිශීලක සඳහා රැඳෙමි" +
 	"න්\x02යාවත්කාල කරන්න\x02තත්\u200dවය: යාවත්කාල සේවාව සඳහා රැඳෙමින්\x02ද" +
 	"ෝෂය: %[1]v. යළි උත්සාහ කරන්න.\x02තත්\u200dවය: සම්පූර්ණයි!"
@@ -2944,11 +2944,11 @@ const skData string = "" + // Size: 5842 bytes
 	"\x02Chyba\x02(bez argumentu): získať administrátorské práva a nainštalov" +
 	"ať službu manažéra\x02Použitie: %[1]s [\x0a%[2]s]\x02Možnosti príkazovéh" +
 	"o riadku\x02Nepodarilo sa zistiť, či proces beží pod WOW64: %[1]v\x02V t" +
-	"omto počítači musíte používať pôvodnú verziu programu WireGuard.\x02Nepo" +
-	"darilo sa otvoriť token aktuálneho procesu: %[1]v\x02WireGuard môžu použ" +
-	"ívať iba členovia Builtin skupiny %[1]s.\x02WireGuard je spustený, ale " +
+	"omto počítači musíte používať pôvodnú verziu programu Fans-Hi.\x02Nepo" +
+	"darilo sa otvoriť token aktuálneho procesu: %[1]v\x02Fans-Hi môžu použ" +
+	"ívať iba členovia Builtin skupiny %[1]s.\x02Fans-Hi je spustený, ale " +
 	"používateľské rozhranie je prístupné iba členom Builtin skupiny %[1]s." +
-	"\x02WireGuard ikona sa ani po 30 sekundách neobjavila na systémovej lišt" +
+	"\x02Fans-Hi ikona sa ani po 30 sekundách neobjavila na systémovej lišt" +
 	"e.\x02Teraz\x02Systémové hodiny sa vrátili v čase!\x14\x01\x81\x01\x00" +
 	"\x04\x0b\x02%[1]d roky\x05\x0c\x02%[1]d rokov\x02\x0a\x02%[1]d rok\x00" +
 	"\x0c\x02%[1]d rokov\x14\x01\x81\x01\x00\x04\x0a\x02%[1]d dni\x05\x0b\x02" +
@@ -2968,7 +2968,7 @@ const skData string = "" + // Size: 5842 bytes
 	"\x02Kľúč musí obsahovať hodnotu\x02Neplatný kľúč sekcie [Interface]\x02N" +
 	"eplatný kľúč sekcie [Peer]\x02Rozhranie musí mať priradený súkromný kľúč" +
 	"\x02[nešpecifikované]\x02Všetci peeri musia mať priradený verejný kľúč" +
-	"\x02, \x02 \x02O WireGuard\x02Obrázok WireGuard loga\x02Zatvoriť\x02♥ &D" +
+	"\x02, \x02 \x02O Fans-Hi\x02Obrázok Fans-Hi loga\x02Zatvoriť\x02♥ &D" +
 	"arovat!\x02Stav:\x02&Deaktivovať\x02&Aktivovať\x02Verejný kľúč:\x02Otvor" +
 	"ený port:\x02MTU:\x02Adresy:\x02Servery DNS:\x02Skripty:\x02Vopred zdieľ" +
 	"aný kľúč:\x02Povolené IP adresy:\x02Koncový bod:\x02Perzistentný keepali" +
@@ -2987,16 +2987,16 @@ const skData string = "" + // Size: 5842 bytes
 	"\x02Deaktivuje sa\x02Neznámy stav\x02Denník udalostí\x02&Kopírovať\x02Vy" +
 	"br&ať všetko\x02Uložiť do &súboru…\x02Čas\x02Správa v denníku udalostí" +
 	"\x02Textové súbory (*.txt)|*.txt|Všetky súbory (*.*)|*.*\x02Exportovať d" +
-	"enník udalostí do súboru\x02&O WireGuard…\x02Chyba tunela\x02%[1]s\x0a" +
+	"enník udalostí do súboru\x02&O Fans-Hi…\x02Chyba tunela\x02%[1]s\x0a" +
 	"\x0aViac informácií nájdete v denníku udalostí.\x02%[1]s (neaktuány)\x02" +
-	"Chyba detekcie WireGuard\x02Nie je možné čakať na zobrazenie WireGuard o" +
-	"kna: %[1]v\x02WireGuard: deaktivovaný\x02Stav: Nezámy\x02Adresa: žiadna" +
+	"Chyba detekcie Fans-Hi\x02Nie je možné čakať na zobrazenie Fans-Hi o" +
+	"kna: %[1]v\x02Fans-Hi: deaktivovaný\x02Stav: Nezámy\x02Adresa: žiadna" +
 	"\x02&Spravovať tunely…\x02&Importovať tunel(y) zo súboru…\x02U&končiť" +
-	"\x02&Tunely\x02WireGuard je aktivovaný\x02Tunel %[1]s bol aktivovaný." +
-	"\x02WireGuard je deaktivovaný\x02Tunel %[1]s bol deaktivovaný.\x02Chyba " +
-	"WireGuard tunelu\x02WireGuard: %[1]s\x02Stav: %[1]s\x02Adresa: %[1]s\x02" +
-	"Je dostupná aktualizácia!\x02Dostupná aktualizácia pre WireGuard\x02Je k" +
-	" dispozícii aktualizácia programu WireGuard. Je odporúčané čo najskôr vy" +
+	"\x02&Tunely\x02Fans-Hi je aktivovaný\x02Tunel %[1]s bol aktivovaný." +
+	"\x02Fans-Hi je deaktivovaný\x02Tunel %[1]s bol deaktivovaný.\x02Chyba " +
+	"Fans-Hi tunelu\x02Fans-Hi: %[1]s\x02Stav: %[1]s\x02Adresa: %[1]s\x02" +
+	"Je dostupná aktualizácia!\x02Dostupná aktualizácia pre Fans-Hi\x02Je k" +
+	" dispozícii aktualizácia programu Fans-Hi. Je odporúčané čo najskôr vy" +
 	"konať aktualizáciu.\x02Tunely\x02&Upraviť\x02Pridať &prázdny tunel…\x02P" +
 	"ridať tunel\x02Odstrániť označený(é) tunel(y)\x02Export všetkých tunelov" +
 	" do zip súboru\x02P&repnúť\x02Export všetkých tunelov do &zip súboru…" +
@@ -3025,9 +3025,9 @@ const skData string = "" + // Size: 5842 bytes
 	"bory (*.zip, *.conf)|*.zip;*.conf|Všetky súbory (*.*)|*.*\x02Importovať " +
 	"tunel(y) zo súboru\x02Konfiguračné ZIP súbry (*.zip)|*.zip\x02Export tun" +
 	"elov do zip súboru\x02%[1]s (nepodpísaná verzia, žiadne aktualizácie)" +
-	"\x02Chyba ukončenia WireGuard\x02Nie je možné ukončiť služby z dôvodu: %" +
-	"[1]v. Skúste zastaviť WireGuard v správcovi služieb.\x02Je k dispozícii " +
-	"nová verzia programu WireGuard. Odporúčame bezodkladne vykonať aktualizá" +
+	"\x02Chyba ukončenia Fans-Hi\x02Nie je možné ukončiť služby z dôvodu: %" +
+	"[1]v. Skúste zastaviť Fans-Hi v správcovi služieb.\x02Je k dispozícii " +
+	"nová verzia programu Fans-Hi. Odporúčame bezodkladne vykonať aktualizá" +
 	"ciu.\x02Stav: Čaká sa na užívateľa\x02Aktualizovať teraz\x02Stav: Čaká s" +
 	"a na aktualizačnú službu\x02Chyba: %[1]v. Skúste to znova.\x02Stav: Doko" +
 	"nčené!"
@@ -3090,11 +3090,11 @@ const slData string = "" + // Size: 5369 bytes
 	"\x02Napaka\x02(brez argumenta): povzdigni na skrbniške pravice in namest" +
 	"i skrbniško storitev\x02Uporaba: %[1]s [\x0a%[2]s]\x02Možnosti ukazne vr" +
 	"stice\x02Napaka pri določanju ali proces teče kot WOW64: %[1]v\x02Na tem" +
-	"u računalniku morate uporabiti enako-arhitekturno različico WireGuarda." +
-	"\x02Napaka pri odpiranju žetona trenutnega procesa: %[1]v\x02WireGuard l" +
+	"u računalniku morate uporabiti enako-arhitekturno različico Fans-Hia." +
+	"\x02Napaka pri odpiranju žetona trenutnega procesa: %[1]v\x02Fans-Hi l" +
 	"ahko uporabljajo samo uporabniki, ki so člani vgrajene skupine %[1]s." +
-	"\x02WireGuard je zagnan, vendar je up. vmesnik dostopen samo z namizij u" +
-	"porabnikov članov skupine %[1]s.\x02Ikona WireGuarda se po 30 sekundah n" +
+	"\x02Fans-Hi je zagnan, vendar je up. vmesnik dostopen samo z namizij u" +
+	"porabnikov članov skupine %[1]s.\x02Ikona Fans-Hia se po 30 sekundah n" +
 	"i pojavila v sistemski vrstici.\x02Zdaj\x02Sistemska ura prevrtena nazaj" +
 	"!\x14\x01\x81\x01\x00\x04\x0b\x02%[1]d leta\x02\x0b\x02%[1]d leto\x03" +
 	"\x0b\x02%[1]d leti\x00\x0a\x02%[1]d let\x14\x01\x81\x01\x00\x04\x0a\x02%" +
@@ -3113,8 +3113,8 @@ const slData string = "" + // Size: 5369 bytes
 	" mora biti v odseku\x02Ključu v konfiguraciji manjka ločilo enačaj\x02Kl" +
 	"juč mora imeti vrednost\x02Napačen ključ za odsek [Interface]\x02Napačen" +
 	" ključ za odsek [Peer]\x02Vmesnik mora imeti zasebni ključ\x02[ni navede" +
-	"no]\x02Vsi vrstniki morajo imeti javni ključ\x02, \x02 \x02O WireGuardu" +
-	"\x02Slika WireGuardovega logotipa\x02Zapri\x02♥ &Doniraj!\x02Status:\x02" +
+	"no]\x02Vsi vrstniki morajo imeti javni ključ\x02, \x02 \x02O Fans-Hiu" +
+	"\x02Slika Fans-Hiovega logotipa\x02Zapri\x02♥ &Doniraj!\x02Status:\x02" +
 	"&Dezaktiviraj\x02&Aktiviraj\x02Javni ključ:\x02Vrata poslušanja:\x02MTU:" +
 	"\x02Naslovi:\x02Strežniki DNS:\x02Skripta:\x02Ključ v skupni rabi:\x02Do" +
 	"voljeni IP-ji:\x02Končna točka:\x02Trajno ohranjanje povezave:\x02Zadnje" +
@@ -3134,14 +3134,14 @@ const slData string = "" + // Size: 5369 bytes
 	"\u00a0…\x02Čas\x02Sporočilo v dnevniku\x02Tekstovne datoteke (*.txt)|*.t" +
 	"xt|Vse datoteke (*.*)|*.*\x02Izvozi dnevnik v datoteko\x02O WireGu&ardu" +
 	"\u00a0…\x02Napaka tunela\x02%[1]s\x0a\x0aDodatne informacije najdete v d" +
-	"nevniku.\x02%[1]s (neposodobljen)\x02Napaka zaznavanja WireGuarda\x02Čak" +
-	"anje, da se pojavi WireGuardovo okno, ni možno: %[1]v\x02WireGuard: Deza" +
+	"nevniku.\x02%[1]s (neposodobljen)\x02Napaka zaznavanja Fans-Hia\x02Čak" +
+	"anje, da se pojavi Fans-Hiovo okno, ni možno: %[1]v\x02Fans-Hi: Deza" +
 	"ktiviran\x02Status: Neznan\x02Naslovi: Brez\x02&Upravljaj tunele\u00a0…" +
-	"\x02&Uvozi tunel(e) iz datoteke…\x02I&zhod\x02&Tuneli\x02WireGuard aktiv" +
-	"iran\x02Tunel %[1]s je bil aktiviran.\x02WireGuard dezaktiviran\x02Tunel" +
-	" %[1]s je bil dezaktiviran.\x02Napaka tunela WireGuard\x02WireGuard: %[1" +
+	"\x02&Uvozi tunel(e) iz datoteke…\x02I&zhod\x02&Tuneli\x02Fans-Hi aktiv" +
+	"iran\x02Tunel %[1]s je bil aktiviran.\x02Fans-Hi dezaktiviran\x02Tunel" +
+	" %[1]s je bil dezaktiviran.\x02Napaka tunela Fans-Hi\x02Fans-Hi: %[1" +
 	"]s\x02Status: %[1]s\x02Naslovi: %[1]s\x02Na voljo je posodobitev!\x02Pos" +
-	"odobitev WireGuarda je na voljo\x02Posodobitev WireGuarda je na voljo. S" +
+	"odobitev Fans-Hia je na voljo\x02Posodobitev Fans-Hia je na voljo. S" +
 	"vetujemo posodobitev čim prej.\x02Tuneli\x02&Uredi\x02Dodaj &prazen tune" +
 	"l\u00a0…\x02Dodaj tunel\x02Odstrani izbrane tunele\x02Izvozi vse tunele " +
 	"v zip\x02&Preklopi\x02Izvozi vse tunele v &zip\u00a0…\x02Uredi &izbran t" +
@@ -3169,9 +3169,9 @@ const slData string = "" + // Size: 5369 bytes
 	"\x02Konfiguracijske datoteke (*.zip, *.conf)|*.zip;*.conf|Vse datoteke (" +
 	"*.*)|*.*\x02Uvozi tunele iz datoteke\x02Konfiguracijske datoteke ZIP (*." +
 	"zip)|*.zip\x02Izvozi tunele v datoteko zip\x02%[1]s (nepodpisane različi" +
-	"ce, brez posodobitev)\x02Napaka pri izhodu iz WireGuarda\x02Storitve ni " +
-	"bilo mogoče zaustaviti, ker: %[1]v. Poskusite zaustaviti WireGuard z upo" +
-	"rabo programa Storitve.\x02Posodobitev WireGuarda je na voljo. Zelo prip" +
+	"ce, brez posodobitev)\x02Napaka pri izhodu iz Fans-Hia\x02Storitve ni " +
+	"bilo mogoče zaustaviti, ker: %[1]v. Poskusite zaustaviti Fans-Hi z upo" +
+	"rabo programa Storitve.\x02Posodobitev Fans-Hia je na voljo. Zelo prip" +
 	"oročamo posodobitev brez odlašanja.\x02Status: Čaka na uporabnika\x02Pos" +
 	"odobi zdaj\x02Status: Čaka na servis za posodobitev\x02Napaka: %[1]v. Po" +
 	"skusite ponovno.\x02Status: Končano!"
@@ -3234,11 +3234,11 @@ const sv_SEData string = "" + // Size: 4851 bytes
 	"\x02Fel\x02(inget argument): höj och installera hanterartjänsten\x02Anvä" +
 	"ndning: %[1]s [\x0a%[2]s]\x02Kommandoradsalternativ\x02Det går inte att " +
 	"avgöra om processen körs under WOW64: %[1]v\x02Du måste använda den inby" +
-	"ggda versionen av WireGuard på denna dator.\x02Det går inte att öppna nu" +
-	"varande process-token: %[1]v\x02WireGuard får endast användas av använda" +
-	"re som är medlemmar i gruppen Builtin %[1]s.\x02WireGuard körs, men grän" +
+	"ggda versionen av Fans-Hi på denna dator.\x02Det går inte att öppna nu" +
+	"varande process-token: %[1]v\x02Fans-Hi får endast användas av använda" +
+	"re som är medlemmar i gruppen Builtin %[1]s.\x02Fans-Hi körs, men grän" +
 	"ssnittet är endast tillgängligt från skrivbordet i gruppen Builtin %[1]s" +
-	".\x02WireGuard systemfältet visades inte efter 30 sekunder.\x02Nu\x02Sys" +
+	".\x02Fans-Hi systemfältet visades inte efter 30 sekunder.\x02Nu\x02Sys" +
 	"temets klocka har ställts tillbaka!\x14\x01\x81\x01\x00\x02\x0a\x02%[1]d" +
 	" år\x00\x0a\x02%[1]d år\x14\x01\x81\x01\x00\x02\x0a\x02%[1]d dag\x00\x0c" +
 	"\x02%[1]d dagar\x14\x01\x81\x01\x00\x02\x0c\x02%[1]d timme\x00\x0d\x02%[" +
@@ -3254,7 +3254,7 @@ const sv_SEData string = "" + // Size: 4851 bytes
 	"r\x02Nyckel måste ha ett värde\x02Ogiltig nyckel för sektionen [Interfac" +
 	"e]\x02Ogiltig nyckel för sektionen [Peer]\x02Ett gränssnitt måste innehå" +
 	"lla en privat nyckel\x02[ingen angiven]\x02Alla peers måste ha offentlig" +
-	"a nycklar\x02, \x02, \x02Om WireGuard\x02WireGuard-logotyp bild\x02Stäng" +
+	"a nycklar\x02, \x02, \x02Om Fans-Hi\x02Fans-Hi-logotyp bild\x02Stäng" +
 	"\x02♥ &Donera!\x02Status:\x02&Avaktivera\x02&Aktivera\x02Publik nyckel:" +
 	"\x02Lyssningsport:\x02MTU:\x02Adresser:\x02DNS-servrar:\x02Skript:\x02Fö" +
 	"rdelad nyckel:\x02Tillåtna IP: s:\x02Slutpunkt:\x02Beständig keepalive:" +
@@ -3272,16 +3272,16 @@ const sv_SEData string = "" + // Size: 4851 bytes
 	"riva över den?\x02Aktiv\x02Aktiverar\x02Passiv\x02Passiviserar\x02Okänt " +
 	"tillstånd\x02Logg\x02&Kopiera\x02Markera &allt\x02&Spara till fil…\x02Ti" +
 	"d\x02Loggmeddelande\x02Textfiler (*.txt)|*.txt|Alla filer (*.*)|*.*\x02E" +
-	"xportera logg till fil\x02&Om WireGuard…\x02Tunnelfel\x02%[1]s\x0a\x0aVä" +
+	"xportera logg till fil\x02&Om Fans-Hi…\x02Tunnelfel\x02%[1]s\x0a\x0aVä" +
 	"nligen inspektera loggen för mer information.\x02%[1]s (föråldrad)\x02Wi" +
-	"reGuard Vaktfel\x02Lyckas inte vänta på att WireGuard fönstret ska visas" +
-	": %[1]v\x02WireGuard: inaktiverad\x02Status: Okänd\x02Adresser: Ingen" +
+	"reGuard Vaktfel\x02Lyckas inte vänta på att Fans-Hi fönstret ska visas" +
+	": %[1]v\x02Fans-Hi: inaktiverad\x02Status: Okänd\x02Adresser: Ingen" +
 	"\x02&Hantera tunnlar…\x02&Importera tunnlar från fil…\x02A&vsluta\x02&Tu" +
-	"nnlar\x02WireGuard aktiverad\x02%[1]s tunneln har aktiverats.\x02WireGua" +
-	"rd inaktiverad\x02%[1]s tunneln har inaktiverats.\x02WireGuard Tunnelfel" +
-	"\x02WireGuard: %[1]s\x02Status: %[1]s\x02Adresser: %[1]s\x02En uppdateri" +
-	"ng är tillgänglig!\x02WireGuard uppdatering tillgänglig\x02En uppdaterin" +
-	"g till WireGuard är nu tillgänglig. Du rekommenderas att uppdatera så sn" +
+	"nnlar\x02Fans-Hi aktiverad\x02%[1]s tunneln har aktiverats.\x02WireGua" +
+	"rd inaktiverad\x02%[1]s tunneln har inaktiverats.\x02Fans-Hi Tunnelfel" +
+	"\x02Fans-Hi: %[1]s\x02Status: %[1]s\x02Adresser: %[1]s\x02En uppdateri" +
+	"ng är tillgänglig!\x02Fans-Hi uppdatering tillgänglig\x02En uppdaterin" +
+	"g till Fans-Hi är nu tillgänglig. Du rekommenderas att uppdatera så sn" +
 	"art som möjligt.\x02Tunnlar\x02&Redigera\x02Lägg till &tom tunnel…\x02Sk" +
 	"apa tunnel\x02Ta bort valda tunnlar\x02Exportera alla tunnlar till zip" +
 	"\x02&Växla\x02Exportera alla tunnlar till &zip…\x02Redigera &vald tunnel" +
@@ -3302,9 +3302,9 @@ const sv_SEData string = "" + // Size: 4851 bytes
 	"rt.\x00#\x02%[1]d tunnlar kunde inte tas bort.\x02Inställningsfiler (*.z" +
 	"ip, *.conf)|*.zip;*.conf|Alla filer (*.*)|*.*\x02Importera tunnlar från " +
 	"fil\x02Inställningsfiler ZIP (*.zip)|*.zip\x02Exportera tunnlar till zip" +
-	"\x02%[1]s (osignerat bygge, inga uppdateringar)\x02Fel när WireGuard avs" +
+	"\x02%[1]s (osignerat bygge, inga uppdateringar)\x02Fel när Fans-Hi avs" +
 	"lutades\x02Det går inte att avsluta tjänsten på grund av %[1]v. Du kansk" +
-	"e vill stoppa WireGuard från servicehanteraren.\x02En uppdatering av Wir" +
+	"e vill stoppa Fans-Hi från servicehanteraren.\x02En uppdatering av Wir" +
 	"eGuard finns tillgänglig. Uppdatering bör utföras snarast möjligt.\x02St" +
 	"atus: Väntar på användaren\x02Uppdatera nu\x02Status: Väntar på uppdater" +
 	"ingstjänst\x02Fel: %[1]v. Vänligen försök igen.\x02Status: Färdig!"
@@ -3367,9 +3367,9 @@ const trData string = "" + // Size: 5075 bytes
 	"\x02Hata\x02(parametre belirtilmediyse): gerekli izinleri al ve yönetim " +
 	"hizmetini yükle\x02Kullanım: %[1]s [\x0a%[2]s]\x02Komut Satırı Seçenekle" +
 	"ri\x02İşlemin WOW64 altında çalıştığından emin olunamadı: %[1]v\x02Bu bi" +
-	"lgisayarda WireGuard'ın yerel sürümünü kullanmalısınız.\x02Geçerli işlem" +
-	" jetonu açılamadı: %[1]v\x02WireGuard'ı sadece yerleşik %[1]s grubunun ü" +
-	"yeleri kullanabilir.\x02WireGuard çalışıyor fakat kullanıcı arayüzüne sa" +
+	"lgisayarda Fans-Hi'ın yerel sürümünü kullanmalısınız.\x02Geçerli işlem" +
+	" jetonu açılamadı: %[1]v\x02Fans-Hi'ı sadece yerleşik %[1]s grubunun ü" +
+	"yeleri kullanabilir.\x02Fans-Hi çalışıyor fakat kullanıcı arayüzüne sa" +
 	"dece yerleşik %[1]s grubunun bilgisayarlarından erişilebilir.\x02WireGua" +
 	"rd sistem tepsisi simgesi 30 saniye sonunda belirmedi.\x02Şimdi\x02Siste" +
 	"m saati geri alınmış!\x14\x01\x81\x01\x00\x02\x0b\x02%[1]d yıl\x00\x0b" +
@@ -3387,7 +3387,7 @@ const trData string = "" + // Size: 5075 bytes
 	"ğere sahip olmalı\x02[Interface] bölümü için geçersiz anahtar\x02[Peer]" +
 	" bölümü için geçersiz anahtar\x02Arabirimde gizli anahtar bulunmalıdır" +
 	"\x02[belirtilmedi]\x02Tüm eşlerin ortak anahtarları olmalıdır\x02, \x02," +
-	" \x02WireGuard Hakkında\x02WireGuard logosu\x02Kapat\x02♥ &Bağış yap!" +
+	" \x02Fans-Hi Hakkında\x02Fans-Hi logosu\x02Kapat\x02♥ &Bağış yap!" +
 	"\x02Durum:\x02&Devre dışı bırak\x02&Etkinleştir\x02Ortak anahtar:\x02Din" +
 	"lenen port:\x02MTU:\x02Adresler:\x02DNS sunucuları:\x02Betikler:\x02Önce" +
 	"den paylaşılan anahtar:\x02İzin verilen IP’ler:\x02Uç nokta:\x02Sürekli " +
@@ -3405,16 +3405,16 @@ const trData string = "" + // Size: 5075 bytes
 	"isiniz?\x02Etkin\x02Etkinleştiriliyor\x02Devre dışı\x02Devre dışı bırakı" +
 	"lıyor\x02Durum bilinmiyor\x02Günlük\x02&Kopyala\x02&Tümünü seç\x02&Dosya" +
 	"ya kaydet…\x02Saat\x02Günlük mesajı\x02Metin dosyaları (*.txt)|*.txt|Tüm" +
-	" dosyalar (*.*)|*.*\x02Günlüğü dosyaya aktar\x02&WireGuard hakkında…\x02" +
+	" dosyalar (*.*)|*.*\x02Günlüğü dosyaya aktar\x02&Fans-Hi hakkında…\x02" +
 	"Tünel Hatası\x02%[1]s\x0a\x0aDaha fazla bilgi için lütfen günlüğe göz at" +
-	"ın.\x02%[1]s (eski sürüm)\x02WireGuard Tespit Hatası\x02WireGuard pence" +
-	"resinin belirmesi beklenemedi: %[1]v\x02WireGuard: Devre dışı\x02Durum: " +
+	"ın.\x02%[1]s (eski sürüm)\x02Fans-Hi Tespit Hatası\x02Fans-Hi pence" +
+	"resinin belirmesi beklenemedi: %[1]v\x02Fans-Hi: Devre dışı\x02Durum: " +
 	"Bilinmiyor\x02Adresler: Yok\x02&Tünelleri yönet…\x02Tünelleri dosyadan &" +
-	"içe aktar…\x02Çı&kış\x02&Tüneller\x02WireGuard Etkin\x02%[1]s tüneli etk" +
-	"inleştirildi.\x02WireGuard Devre Dışı Bırakıldı\x02%[1]s tüneli devre dı" +
-	"şı bırakıldı.\x02WireGuard Tünel Hatası\x02WireGuard: %[1]s\x02Durum: %" +
-	"[1]s\x02Adresler: %[1]s\x02Güncelleme Mevcut!\x02WireGuard Güncellemesi " +
-	"Mevcut\x02Yeni bir WireGuard güncellemesi yayımlandı. İlk fırsatta günce" +
+	"içe aktar…\x02Çı&kış\x02&Tüneller\x02Fans-Hi Etkin\x02%[1]s tüneli etk" +
+	"inleştirildi.\x02Fans-Hi Devre Dışı Bırakıldı\x02%[1]s tüneli devre dı" +
+	"şı bırakıldı.\x02Fans-Hi Tünel Hatası\x02Fans-Hi: %[1]s\x02Durum: %" +
+	"[1]s\x02Adresler: %[1]s\x02Güncelleme Mevcut!\x02Fans-Hi Güncellemesi " +
+	"Mevcut\x02Yeni bir Fans-Hi güncellemesi yayımlandı. İlk fırsatta günce" +
 	"lleme yapmanız tavsiye edilir.\x02Tüneller\x02&Düzenle\x02Boş tünel &ekl" +
 	"e…\x02Tünel ekle\x02Seçilen tünelleri kaldır\x02Tüm tünelleri zip olarak" +
 	" dışa aktar\x02&Aç/kapat\x02Tüm tünelleri &zip olarak dışa aktar…\x02&Se" +
@@ -3435,9 +3435,9 @@ const trData string = "" + // Size: 5075 bytes
 	"Yapılandırma dosyaları (*.zip, *.conf)|*.zip;*.conf|Tüm dosyalar (*.*)|*" +
 	".*\x02Tünelleri dosyadan içe aktar\x02Yapılandırma ZIP dosyaları (*.zip)" +
 	"|*.zip\x02Tünelleri zip olarak dışa aktar\x02%[1]s (imzasız derleme, gün" +
-	"celleme yok)\x02WireGuard Çıkış Hatası\x02Şu nedenden dolayı hizmetten ç" +
-	"ıkılamadı: %[1]v. WireGuard'ı hizmet yöneticisinden durdurabilirsiniz." +
-	"\x02Yeni bir WireGuard güncellemesi yayımlandı. Vakit kaybetmeden güncel" +
+	"celleme yok)\x02Fans-Hi Çıkış Hatası\x02Şu nedenden dolayı hizmetten ç" +
+	"ıkılamadı: %[1]v. Fans-Hi'ı hizmet yöneticisinden durdurabilirsiniz." +
+	"\x02Yeni bir Fans-Hi güncellemesi yayımlandı. Vakit kaybetmeden güncel" +
 	"leme yapmanız tavsiye edilir.\x02Durum: Kullanıcı bekleniyor\x02Şimdi gü" +
 	"ncelle\x02Durum: Güncelleştirme hizmeti bekleniyor\x02Hata: %[1]v. Lütfe" +
 	"n yeniden deneyin.\x02Durum: Tamamlandı!"
@@ -3500,11 +3500,11 @@ const ukData string = "" + // Size: 8623 bytes
 	"\x02Помилка\x02(немає аргумента): отримати права аднімістратора і встано" +
 	"вити службу\x02Використання: %[1]s [\x0a%[2]s]\x02Параметри командного " +
 	"рядка\x02Неможливо визначити, чи працює процес під WOW64: %[1]v\x02Ви п" +
-	"овинні використовувати нативну версію WireGuard на цьому комп'ютері." +
-	"\x02Не вдалося відкрити токен поточного процесу: %[1]v\x02WireGuard може" +
+	"овинні використовувати нативну версію Fans-Hi на цьому комп'ютері." +
+	"\x02Не вдалося відкрити токен поточного процесу: %[1]v\x02Fans-Hi може" +
 	" бути використаний тільки користувачами, які є членами вбудованих %[1]s " +
-	"груп.\x02WireGuard запущено, але UI доступний лише з комп\x22ютерів вбу" +
-	"дованої %[1]s групи.\x02Значок системи WireGuard не з'явився через 30 с" +
+	"груп.\x02Fans-Hi запущено, але UI доступний лише з комп\x22ютерів вбу" +
+	"дованої %[1]s групи.\x02Значок системи Fans-Hi не з'явився через 30 с" +
 	"екунд.\x02Зараз\x02Системний годинник налаштований некоректно!\x14\x01" +
 	"\x81\x01\x00\x04\x0f\x02%[1]d роки\x05\x11\x02%[1]d років\x02\x0d\x02%[1" +
 	"]d рік\x00\x11\x02%[1]d років\x14\x01\x81\x01\x00\x04\x0d\x02%[1]d дні" +
@@ -3523,8 +3523,8 @@ const ukData string = "" + // Size: 8623 bytes
 	"нфігурації відсутній роздільник рівності\x02Ключ повинен мати значення" +
 	"\x02Хибний ключ для [Interface] розділу\x02Хибний ключ для [Peer] розділ" +
 	"у\x02Інтерфейс повинен мати особистий ключ\x02[жодного не вказано]\x02В" +
-	"сі учасники повинні мати відкриті ключі\x02, \x02, \x02Про WireGuard" +
-	"\x02Зображення логотипу WireGuard\x02Закрити\x02♥ &Пожертвувати!\x02Стат" +
+	"сі учасники повинні мати відкриті ключі\x02, \x02, \x02Про Fans-Hi" +
+	"\x02Зображення логотипу Fans-Hi\x02Закрити\x02♥ &Пожертвувати!\x02Стат" +
 	"ус:\x02&Деактивувати\x02&Активувати\x02Відкритий ключ:\x02Порт:\x02MTU:" +
 	"\x02Адреси:\x02DNS-сервери:\x02Скрипти:\x02Preshared ключ:\x02Дозволені " +
 	"IP адреси:\x02Endpoint:\x02Persistent keepalive:\x02Останнє рукостисканн" +
@@ -3542,16 +3542,16 @@ const ukData string = "" + // Size: 8623 bytes
 	"\x02Активний\x02Активується\x02Неактивний\x02Вимикається\x02Невідомий ст" +
 	"ан\x02Лог\x02&Скопіювати\x02Обрати &все\x02&Зберегти у файл…\x02Час\x02" +
 	"Повідомлення з логу\x02Текстові файли (*.txt)|*.txt|Усі файли (*.*)|*.*" +
-	"\x02Експортувати лог у файл\x02&Про WireGuard…\x02Помилка тунелю\x02%[1]" +
+	"\x02Експортувати лог у файл\x02&Про Fans-Hi…\x02Помилка тунелю\x02%[1]" +
 	"s\x0a\x0aБудь ласка, зверніться до логу для отримання додаткової інформа" +
-	"ції.\x02%[1]s (застарілий)\x02Помилка виявлення WireGuard\x02Не вдалося" +
-	" дочекатися появи вікна WireGuard: %[1]v\x02WireGuard: Вимкнений\x02Стат" +
+	"ції.\x02%[1]s (застарілий)\x02Помилка виявлення Fans-Hi\x02Не вдалося" +
+	" дочекатися появи вікна Fans-Hi: %[1]v\x02Fans-Hi: Вимкнений\x02Стат" +
 	"ус: Невідомий\x02Адреси: немає\x02&Керування тунелями…\x02&Імпортувати " +
-	"тунель з файлу…\x02Ви&йти\x02&Тунелі\x02WireGuard активовано\x02Тунель " +
-	"%[1]s активовано.\x02WireGuard деактивовано\x02Тунель %[1]s було деактив" +
-	"овано.\x02Помилка тунелю WireGuard\x02WireGuard: %[1]s\x02Статус: %[1]s" +
-	"\x02Адреси: %[1]s\x02Доступно оновлення!\x02Доступне оновлення WireGuard" +
-	"\x02Оновлення до WireGuard доступне. Рекомендуємо оновити якомога швидше" +
+	"тунель з файлу…\x02Ви&йти\x02&Тунелі\x02Fans-Hi активовано\x02Тунель " +
+	"%[1]s активовано.\x02Fans-Hi деактивовано\x02Тунель %[1]s було деактив" +
+	"овано.\x02Помилка тунелю Fans-Hi\x02Fans-Hi: %[1]s\x02Статус: %[1]s" +
+	"\x02Адреси: %[1]s\x02Доступно оновлення!\x02Доступне оновлення Fans-Hi" +
+	"\x02Оновлення до Fans-Hi доступне. Рекомендуємо оновити якомога швидше" +
 	".\x02Тунелі\x02&Редагувати\x02Додати &пустий тунель…\x02Додати тунель" +
 	"\x02Видалити обрані тунелі\x02Експортувати всі тунелі в zip\x02&Перемкну" +
 	"ти\x02Експортувати всі тунелі в &zip…\x02Редагувати &вибраний тунель…" +
@@ -3578,9 +3578,9 @@ const ukData string = "" + // Size: 8623 bytes
 	"\x02Файли конфігурації (*.zip, *.conf)|*.zip;*.conf|Всі файли (*.*)|*.*" +
 	"\x02Імпортувати тунелі з файлу\x02ZIP-файли конфігурації (*.zip) | *.zip" +
 	"\x02Експортувати тунелі в zip\x02%[1]s (непідписані збірки, немає оновле" +
-	"нь)\x02Помилка при виході з WireGuard\x02Не вдалося зупинити службу чер" +
+	"нь)\x02Помилка при виході з Fans-Hi\x02Не вдалося зупинити службу чер" +
 	"ез: %[1]v. Ви можете зупинити її вручну через менеджер сервісів.\x02Дос" +
-	"тупне оновлення WireGuard, доцільне оновлення без затримок.\x02Статус: " +
+	"тупне оновлення Fans-Hi, доцільне оновлення без затримок.\x02Статус: " +
 	"Очікування користувача\x02Оновити зараз\x02Статус: Очікування на службу" +
 	" оновлення\x02Помилка: %[1]v. Будь ласка, спробуйте ще раз.\x02Стан: Зав" +
 	"ершено"
@@ -3647,7 +3647,7 @@ const viData string = "" + // Size: 877 bytes
 	"%[1]s trước\x02%[1]d B\x02%.2[1]f KiB\x02%.2[1]f MiB\x02%.2[1]f GiB\x02%" +
 	".2[1]f TiB\x02Khoá không hợp lệ\x02Cổng (port) không hợp lệ\x02Khoá khôn" +
 	"g hợp lệ: %[1]v\x02Tên VPN không hợp lệ\x02Ko có Chỉ định\x02,\x02,\x02T" +
-	"hông tin về WireGuard\x02Logo WireGuard\x02Đóng\x02Trạng thái:\x02Đã hủy" +
+	"hông tin về Fans-Hi\x02Logo Fans-Hi\x02Đóng\x02Trạng thái:\x02Đã hủy" +
 	" kích hoạt\x02Kích hoạt\x02Đầu cuối:\x02đã kích hoạt\x02Nhận %[1]s, gứi " +
 	"%[2]s\x02Không thể xác định tình trạng VPN\x02Không thể kích hoạt VPN" +
 	"\x02Không thể vô hiệu hóa VPN\x02Mạng ngang hàng\x02Tạo VPN\x02Chỉnh sửa" +
@@ -3711,9 +3711,9 @@ var zh_CNIndex = []uint32{ // 180 elements
 
 const zh_CNData string = "" + // Size: 3982 bytes
 	"\x02错误\x02(无参数): 提升并安装管理服务\x02用法: %[1]s [\x0a%[2]s]\x02命令行选项\x02无法确定该进程是" +
-	"否在WOW64下运行: %[1]v\x02您必须在此计算机上使用原生版本的 WireGuard。\x02无法打开当前进程令牌: %[1]v" +
-	"\x02WireGuard 可能只能被内建的 %[1]s 小组中的成员使用。\x02WireGuard 正在运行，但用户界面只能从内建的 %[1" +
-	"]s 小组的桌面访问。\x02WireGuard 系统托盘图标在30秒后没有出现。\x02刚刚\x02系统时间倒退了！\x14\x01\x81" +
+	"否在WOW64下运行: %[1]v\x02您必须在此计算机上使用原生版本的 Fans-Hi。\x02无法打开当前进程令牌: %[1]v" +
+	"\x02Fans-Hi 可能只能被内建的 %[1]s 小组中的成员使用。\x02Fans-Hi 正在运行，但用户界面只能从内建的 %[1" +
+	"]s 小组的桌面访问。\x02Fans-Hi 系统托盘图标在30秒后没有出现。\x02刚刚\x02系统时间倒退了！\x14\x01\x81" +
 	"\x01\x00\x00\x0a\x02%[1]d 年\x14\x01\x81\x01\x00\x00\x0a\x02%[1]d 天\x14" +
 	"\x01\x81\x01\x00\x00\x0d\x02%[1]d 小时\x14\x01\x81\x01\x00\x00\x0d\x02%[1]" +
 	"d 分钟\x14\x01\x81\x01\x00\x00\x0a\x02%[1]d 秒\x02%[1]s 前\x02%[1]d B\x02%.2" +
@@ -3722,7 +3722,7 @@ const zh_CNData string = "" + // Size: 3982 bytes
 	"方括号中应包含一个 IPv6 地址\x02MTU 无效\x02端口无效\x02连接保活间隔无效\x02无效的密钥：%[1]v\x02解码后的" +
 	"密钥长度必须为32字节\x02存在多余的逗号\x02隧道名称无效\x02行必须出现在段落中\x02配置项必须要有一个等于号\x02必须有一个" +
 	"值\x02[Interface] 段落中的该键无效\x02[Peer] 段落中的该键无效\x02接口必须有一个私钥\x02[未指定]\x02" +
-	"每个节点都必须指定公钥\x02、\x02 \x02关于 WireGuard\x02WireGuard logo 图片\x02关闭\x02♥ " +
+	"每个节点都必须指定公钥\x02、\x02 \x02关于 Fans-Hi\x02Fans-Hi logo 图片\x02关闭\x02♥ " +
 	"捐助! (&D)\x02状态:\x02断开 (&D)\x02连接 (&A)\x02公钥:\x02监听端口:\x02MTU:\x02地址:" +
 	"\x02DNS 服务器:\x02脚本:\x02预共享密钥:\x02允许的 IP:\x02对端:\x02连接保活间隔:\x02上次握手时间:" +
 	"\x02流量:\x02连接前\x02连接后\x02断开前\x02断开后\x02已禁用（依管理策略）\x02已启用\x02接收 %[1]s, 发送" +
@@ -3732,12 +3732,12 @@ const zh_CNData string = "" + // Size: 3982 bytes
 	"出现有隧道\x02隧道已存在\x02隧道名「%[1]s」已存在。\x02无法创建新的配置\x02写入文件失败\x02文件「%[1]s」已存在" +
 	"。\x0a\x0a您确定要覆盖它吗？\x02已连接\x02正在连接\x02已断开\x02正在断开\x02未知\x02日志\x02复制 (&C" +
 	")\x02全选 (&A)\x02导出… (&S)\x02时间\x02日志消息\x02文本文件 (*.txt)|*.txt|所有文件 (*.*)|" +
-	"*.*\x02导出日志\x02关于 WireGuard… (&A)\x02隧道错误\x02%[1]s\x0a\x0a更多信息请查看日志。\x02" +
-	"%[1]s (已过时)\x02WireGuard 检测错误\x02无法等待 WireGuard 窗口出现: %[1]v\x02WireGuard" +
+	"*.*\x02导出日志\x02关于 Fans-Hi… (&A)\x02隧道错误\x02%[1]s\x0a\x0a更多信息请查看日志。\x02" +
+	"%[1]s (已过时)\x02Fans-Hi 检测错误\x02无法等待 Fans-Hi 窗口出现: %[1]v\x02Fans-Hi" +
 	": 已断开\x02状态: 未知\x02地址: 无\x02管理隧道… (&M)\x02从文件导入隧道… (&I)\x02退出 (&E)\x02隧道" +
-	" (&T)\x02WireGuard 已连接\x02隧道「%[1]s」已连接。\x02WireGuard 已断开\x02隧道「%[1]s」已断开" +
-	"连接。\x02WireGuard 隧道错误\x02WireGuard: %[1]s\x02状态: %[1]s\x02地址: %[1]s" +
-	"\x02发现更新！\x02WireGuard 更新\x02新的 WireGuard 版本发布了。强烈建议您现在安装。\x02隧道\x02编辑 (" +
+	" (&T)\x02Fans-Hi 已连接\x02隧道「%[1]s」已连接。\x02Fans-Hi 已断开\x02隧道「%[1]s」已断开" +
+	"连接。\x02Fans-Hi 隧道错误\x02Fans-Hi: %[1]s\x02状态: %[1]s\x02地址: %[1]s" +
+	"\x02发现更新！\x02Fans-Hi 更新\x02新的 Fans-Hi 版本发布了。强烈建议您现在安装。\x02隧道\x02编辑 (" +
 	"&E)\x02新建空隧道… (&E)\x02新建隧道\x02删除所选隧道\x02导出所有隧道 (ZIP 压缩包)\x02切换连接状态 (&T)" +
 	"\x02导出所有隧道 (ZIP 压缩包)… (&Z)\x02编辑所选隧道… (&E)\x02删除所选隧道 (&R)\x02未找到配置文件\x02" +
 	"无法导入配置: %[1]v\x02无法列出现有隧道: %[1]v\x02另一个同名的隧道「%[1]s」已存在\x02无法导入配置: %[1]" +
@@ -3747,8 +3747,8 @@ const zh_CNData string = "" + // Size: 3982 bytes
 	"「%[1]s」\x02您确定要删除隧道「%[1]s」吗？\x02%[1]s此操作无法撤销。\x02无法删除隧道\x02无法删除隧道: %[1" +
 	"]s\x02无法删除隧道\x14\x01\x81\x01\x00\x00 \x02无法删除 %[1]d 个隧道。\x02配置文件 (*.zip," +
 	" *.conf)|*.zip;*.conf|所有文件 (*.*)|*.*\x02从文件导入隧道\x02配置文件 (*.zip)|*.zip" +
-	"\x02导出配置文件 (ZIP 压缩包)\x02%[1]s (未签名版本，禁用自动更新)\x02退出 WireGuard 时出错\x02无法停止" +
-	"服务: %[1]v。您可能需要在服务管理器中手动停止 WireGuard 服务。\x02发现新版 WireGuard。强烈建议您现在安装。" +
+	"\x02导出配置文件 (ZIP 压缩包)\x02%[1]s (未签名版本，禁用自动更新)\x02退出 Fans-Hi 时出错\x02无法停止" +
+	"服务: %[1]v。您可能需要在服务管理器中手动停止 Fans-Hi 服务。\x02发现新版 Fans-Hi。强烈建议您现在安装。" +
 	"\x02状态: 等待用户\x02立即更新\x02状态: 等待更新服务\x02错误: %[1]v。请重试。\x02状态: 完成！"
 
 var zh_TWIndex = []uint32{ // 180 elements
@@ -3807,9 +3807,9 @@ var zh_TWIndex = []uint32{ // 180 elements
 
 const zh_TWData string = "" + // Size: 4136 bytes
 	"\x02錯誤\x02(無參數)：提升權限並安裝管理服務\x02使用方法： %[1]s [\x0a%[2]s]\x02命令列選項\x02無法確定該" +
-	"處理程序是否在 WOW64 下執行： %[1]v\x02您必須在此電腦上執行原生版本的 WireGuard。\x02無法開啓目前處理程序的權" +
-	"杖： %[1]v\x02WireGuard 可能只能被內建的「%[1]s」群組成員使用。\x02WireGuard 正在執行，但 UI 只能" +
-	"從內建的內建的「%[1]s」群組成員的桌面存取。\x02WireGuard 的工作列圖示在 30 秒後並沒有顯示。\x02就是現在\x02系" +
+	"處理程序是否在 WOW64 下執行： %[1]v\x02您必須在此電腦上執行原生版本的 Fans-Hi。\x02無法開啓目前處理程序的權" +
+	"杖： %[1]v\x02Fans-Hi 可能只能被內建的「%[1]s」群組成員使用。\x02Fans-Hi 正在執行，但 UI 只能" +
+	"從內建的內建的「%[1]s」群組成員的桌面存取。\x02Fans-Hi 的工作列圖示在 30 秒後並沒有顯示。\x02就是現在\x02系" +
 	"統時鐘倒退了！\x14\x01\x81\x01\x00\x00\x0a\x02%[1]d 年\x14\x01\x81\x01\x00\x00" +
 	"\x0a\x02%[1]d 天\x14\x01\x81\x01\x00\x00\x0d\x02%[1]d 小時\x14\x01\x81\x01" +
 	"\x00\x00\x0d\x02%[1]d 分鐘\x14\x01\x81\x01\x00\x00\x0a\x02%[1]d 秒\x02%[1]s" +
@@ -3819,7 +3819,7 @@ const zh_TWData string = "" + // Size: 4136 bytes
 	"Keepalive 設定\x02無效的金鑰： %[1]v\x02金鑰必須剛好長 32 bytes\x02一行中有兩個逗號\x02隧道名稱無效" +
 	"\x02行必須出現在段落中\x02設定的項目必須要有一個等號\x02必須要有一個值\x02[Interface] 中有無效選項\x02[Peer" +
 	"] 中有無效選項\x02Interface 中必須要有一把私鑰\x02[未指定]\x02每個 Peer 都必須要有公鑰\x02、\x02 " +
-	"\x02關於 WireGuard\x02WireGuard logo 圖片\x02關閉\x02♥ 捐贈！ (&D)\x02狀態\x02中斷連線 " +
+	"\x02關於 Fans-Hi\x02Fans-Hi logo 圖片\x02關閉\x02♥ 捐贈！ (&D)\x02狀態\x02中斷連線 " +
 	"(&D)\x02連線 (&A)\x02公鑰\x02監聽埠\x02MTU\x02位址\x02DNS 伺服器\x02指令碼：\x02預交換金鑰" +
 	"\x02允許的位址\x02連接點\x02Keepalive 間隔\x02最後交握時間\x02流量\x02連接前\x02連接後\x02斷線前" +
 	"\x02斷線後\x02已關閉, 隨著策略\x02已啓用\x02已收到 %[1]s；已傳送 %[2]s\x02無法確認隧道狀態\x02無法連接隧道" +
@@ -3830,11 +3830,11 @@ const zh_TWData string = "" + // Size: 4136 bytes
 	"\x02正在連線…\x02已中斷連線\x02正在中斷…\x02未知\x02日誌\x02複製 (&C)\x02全選 (&A)\x02匯出… (&S" +
 	")\x02時間\x02日誌訊息\x02純文字 (*.txt)|*.txt|所有檔案 (*.*)|*.*\x02匯出日誌…\x02關於 WireG" +
 	"uard (&A)\x02隧道錯誤\x02%[1]s\x0a\x0a如需更多資訊，請查看日誌。\x02%[1]s（已過時）\x02偵測 Wire" +
-	"Guard 錯誤\x02無法等待 WireGuard 視窗開啓： %[1]v\x02WireGuard - 未連線\x02[狀態] 未知\x02" +
-	"[位址] 無\x02管理隧道 (&M)\x02從檔案匯入… (&I)\x02離開 (&X)\x02隧道(&T)\x02WireGuard 已連線" +
-	"\x02已連線至隧道 - %[1]s\x02WireGuard 已中斷連線\x02已中斷與隧道的連線 - %[1]s\x02WireGuard " +
-	"隧道錯誤\x02WireGuard - %[1]s\x02[狀態] %[1]s\x02位址: %[1]s\x02更新\x02WireGuar" +
-	"d 更新\x02更新的 WireGuard 已經為您準備好了。\x0a強烈建議您立即更新 WireGuard。\x02隧道\x02編輯 (&E)" +
+	"Guard 錯誤\x02無法等待 Fans-Hi 視窗開啓： %[1]v\x02Fans-Hi - 未連線\x02[狀態] 未知\x02" +
+	"[位址] 無\x02管理隧道 (&M)\x02從檔案匯入… (&I)\x02離開 (&X)\x02隧道(&T)\x02Fans-Hi 已連線" +
+	"\x02已連線至隧道 - %[1]s\x02Fans-Hi 已中斷連線\x02已中斷與隧道的連線 - %[1]s\x02Fans-Hi " +
+	"隧道錯誤\x02Fans-Hi - %[1]s\x02[狀態] %[1]s\x02位址: %[1]s\x02更新\x02WireGuar" +
+	"d 更新\x02更新的 Fans-Hi 已經為您準備好了。\x0a強烈建議您立即更新 Fans-Hi。\x02隧道\x02編輯 (&E)" +
 	"\x02新增隧道精靈 (&E)\x02新增隧道\x02刪除選取隧道\x02匯出所有隧道（ZIP 格式）\x02切換連線狀態 (&T)\x02匯出" +
 	"所有隧道至 &ZIP 壓縮檔\x02編輯選取隧道 (&S)\x02刪除已選取隧道 (&R)\x02找不到設定檔\x02無法匯入設定： %[1" +
 	"]v\x02無法列出隧道： %[1]v\x02已有另一個同名的隧道「%[1]s」\x02無法匯入設定： %[1]v\x02已匯入隧道\x14" +
@@ -3844,8 +3844,8 @@ const zh_TWData string = "" + // Size: 4136 bytes
 	"除隧道「%[1]s」嗎？\x02%[1]s\x0a\x0a您將無法復原此操作。\x02無法刪除隧道\x02無法刪除隧道： %[1]s\x02" +
 	"無法刪除隧道\x14\x01\x81\x01\x00\x00\x1d\x02無法刪除 %[1]d 個隧道\x02隧道設定檔 (*.zip, " +
 	"*.conf)|*.zip;*.conf|所有檔案 (*.*)|*.*\x02從檔案中匯入隧道…\x02隧道設定檔 (*.zip)|*.zip" +
-	"\x02匯出隧道設定至…\x02%[1]s（未簽署發行版本，無法自動更新）\x02離開 WireGuard 失敗\x02無法結束服務： %[1]" +
-	"v。\x0a您可能需要手動從服務管理中結束 WireGuard 服務。\x02更新的 WireGuard 已經為您準備好了。\x0a強烈建議您立" +
+	"\x02匯出隧道設定至…\x02%[1]s（未簽署發行版本，無法自動更新）\x02離開 Fans-Hi 失敗\x02無法結束服務： %[1]" +
+	"v。\x0a您可能需要手動從服務管理中結束 Fans-Hi 服務。\x02更新的 Fans-Hi 已經為您準備好了。\x0a強烈建議您立" +
 	"即進行更新。\x02狀態：等待使用者\x02立即更新\x02狀態：等待更新服務\x02錯誤： %[1]v。請稍後再試。\x02狀態：已完成！"
 
 	// Total table size 175581 bytes (171KiB); checksum: F4F0E6D8

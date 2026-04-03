@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package tunnel
@@ -15,12 +15,12 @@ import (
 	"golang.org/x/sys/windows"
 	"golang.org/x/text/unicode/norm"
 
-	"golang.zx2c4.com/wireguard/windows/conf"
+	"golang.zx2c4.com/fans-hi/windows/conf"
 )
 
 const (
-	deterministicGUIDLabel = "Deterministic WireGuard Windows GUID v1 jason@zx2c4.com"
-	fixedGUIDLabel         = "Fixed WireGuard Windows GUID v1 jason@zx2c4.com"
+	deterministicGUIDLabel = "Deterministic Fans-Hi Windows GUID v1 jason@zx2c4.com"
+	fixedGUIDLabel         = "Fixed Fans-Hi Windows GUID v1 jason@zx2c4.com"
 )
 
 // Escape hatch for external consumers, not us.

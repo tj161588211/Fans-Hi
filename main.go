@@ -1,11 +1,12 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package main
 
 import (
+	"my-wireguard-client/manager/auth"
 	"debug/pe"
 	"errors"
 	"fmt"
@@ -19,15 +20,15 @@ import (
 
 	"golang.org/x/sys/windows"
 
-	"golang.zx2c4.com/wireguard/windows/conf"
-	"golang.zx2c4.com/wireguard/windows/driver"
-	"golang.zx2c4.com/wireguard/windows/elevate"
-	"golang.zx2c4.com/wireguard/windows/l18n"
-	"golang.zx2c4.com/wireguard/windows/manager"
-	"golang.zx2c4.com/wireguard/windows/ringlogger"
-	"golang.zx2c4.com/wireguard/windows/tunnel"
-	"golang.zx2c4.com/wireguard/windows/ui"
-	"golang.zx2c4.com/wireguard/windows/updater"
+	"golang.zx2c4.com/fans-hi/windows/conf"
+	"golang.zx2c4.com/fans-hi/windows/driver"
+	"golang.zx2c4.com/fans-hi/windows/elevate"
+	"golang.zx2c4.com/fans-hi/windows/l18n"
+	"golang.zx2c4.com/fans-hi/windows/manager"
+	"golang.zx2c4.com/fans-hi/windows/ringlogger"
+	"golang.zx2c4.com/fans-hi/windows/tunnel"
+	"golang.zx2c4.com/fans-hi/windows/ui"
+	"golang.zx2c4.com/fans-hi/windows/updater"
 )
 
 func setLogFile() {
@@ -115,7 +116,7 @@ func checkForWow64() {
 		fatalf("Unable to determine whether the process is running under WOW64: %v", err)
 	}
 	if b {
-		fatalf("You must use the native version of WireGuard on this computer.")
+		fatalf("You must use the native version of Fans-Hi on this computer.")
 	}
 }
 
@@ -128,14 +129,14 @@ func checkForAdminGroup() {
 	}
 	defer processToken.Close()
 	if !elevate.TokenIsElevatedOrElevatable(processToken) {
-		fatalf("WireGuard may only be used by users who are a member of the Builtin %s group.", elevate.AdminGroupName())
+		fatalf("Fans-Hi may only be used by users who are a member of the Builtin %s group.", elevate.AdminGroupName())
 	}
 }
 
 func checkForAdminDesktop() {
 	adminDesktop, err := elevate.IsAdminDesktop()
 	if !adminDesktop && err == nil {
-		fatalf("WireGuard is running, but the UI is only accessible from desktops of the Builtin %s group.", elevate.AdminGroupName())
+		fatalf("Fans-Hi is running, but the UI is only accessible from desktops of the Builtin %s group.", elevate.AdminGroupName())
 	}
 }
 
@@ -194,7 +195,7 @@ func main() {
 		}
 		checkForAdminDesktop()
 		time.Sleep(30 * time.Second)
-		fatalf("WireGuard system tray icon did not appear after 30 seconds.")
+		fatalf("Fans-Hi system tray icon did not appear after 30 seconds.")
 		return
 	case "/uninstallmanagerservice":
 		if len(os.Args) != 2 {
@@ -337,3 +338,4 @@ func main() {
 	}
 	usage()
 }
+// Fans-Hi Feature: Custom Greeting

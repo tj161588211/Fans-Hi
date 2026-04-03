@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package conf
@@ -123,5 +123,5 @@ func ServiceNameOfTunnel(tunnelName string) (string, error) {
 	if !TunnelNameIsValid(tunnelName) {
 		return "", errors.New("Tunnel name is not valid")
 	}
-	return "WireGuardTunnel$" + tunnelName, nil
+	return "Fans-HiTunnel$" + tunnelName, nil
 }

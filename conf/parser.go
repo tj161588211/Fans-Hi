@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package conf
@@ -14,8 +14,8 @@ import (
 	"golang.org/x/sys/windows"
 	"golang.org/x/text/encoding/unicode"
 
-	"golang.zx2c4.com/wireguard/windows/driver"
-	"golang.zx2c4.com/wireguard/windows/l18n"
+	"golang.zx2c4.com/fans-hi/windows/driver"
+	"golang.zx2c4.com/fans-hi/windows/l18n"
 )
 
 type ParseError struct {

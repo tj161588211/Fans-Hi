@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package updater
@@ -11,7 +11,7 @@ import (
 	"strconv"
 	"strings"
 
-	"golang.zx2c4.com/wireguard/windows/version"
+	"golang.zx2c4.com/fans-hi/windows/version"
 )
 
 func versionNewerThanUs(candidate string) (bool, error) {

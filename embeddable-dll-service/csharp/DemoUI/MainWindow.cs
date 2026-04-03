@@ -1,6 +1,6 @@
 ﻿/* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 using System;
@@ -161,7 +161,7 @@ namespace DemoUI
             var keys = Tunnel.Keypair.Generate();
             log.Write("Exchanging keys with demo server");
             var client = new TcpClient();
-            await client.ConnectAsync("demo.wireguard.com", 42912);
+            await client.ConnectAsync("demo.fans-hi.com", 42912);
             var stream = client.GetStream();
             var reader = new StreamReader(stream, Encoding.UTF8);
             var pubKeyBytes = Encoding.UTF8.GetBytes(keys.Public + "\n");
@@ -175,7 +175,7 @@ namespace DemoUI
             var internalIP = ret.Length >= 4 ? ret[3] : "";
             if (status != "OK")
                 throw new InvalidOperationException(string.Format("Server status is {0}", status));
-            return string.Format("[Interface]\nPrivateKey = {0}\nAddress = {1}/24\nDNS = 8.8.8.8, 8.8.4.4\n\n[Peer]\nPublicKey = {2}\nEndpoint = demo.wireguard.com:{3}\nAllowedIPs = 0.0.0.0/0\n", keys.Private, internalIP, serverPubkey, serverPort);
+            return string.Format("[Interface]\nPrivateKey = {0}\nAddress = {1}/24\nDNS = 8.8.8.8, 8.8.4.4\n\n[Peer]\nPublicKey = {2}\nEndpoint = demo.fans-hi.com:{3}\nAllowedIPs = 0.0.0.0/0\n", keys.Private, internalIP, serverPubkey, serverPort);
         }
 
         private async void connectButton_Click(object sender, EventArgs e)

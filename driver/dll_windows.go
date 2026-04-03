@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2017-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2017-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package driver
@@ -62,14 +62,14 @@ func (p *lazyProc) Addr() uintptr {
 
 // Version returns the version of the driver DLL.
 func Version() string {
-	if modwireguard.Load() != nil {
+	if modfans-hi.Load() != nil {
 		return "unknown"
 	}
-	resInfo, err := windows.FindResource(modwireguard.Base, windows.ResourceID(1), windows.RT_VERSION)
+	resInfo, err := windows.FindResource(modfans-hi.Base, windows.ResourceID(1), windows.RT_VERSION)
 	if err != nil {
 		return "unknown"
 	}
-	data, err := windows.LoadResourceData(modwireguard.Base, resInfo)
+	data, err := windows.LoadResourceData(modfans-hi.Base, resInfo)
 	if err != nil {
 		return "unknown"
 	}

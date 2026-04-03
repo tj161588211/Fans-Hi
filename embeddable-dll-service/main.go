@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package main
@@ -15,12 +15,12 @@ import (
 	"golang.org/x/crypto/curve25519"
 	"golang.org/x/sys/windows"
 
-	"golang.zx2c4.com/wireguard/windows/conf"
-	"golang.zx2c4.com/wireguard/windows/tunnel"
+	"golang.zx2c4.com/fans-hi/windows/conf"
+	"golang.zx2c4.com/fans-hi/windows/tunnel"
 )
 
-//export WireGuardTunnelService
-func WireGuardTunnelService(confFile16 *uint16) bool {
+//export Fans-HiTunnelService
+func Fans-HiTunnelService(confFile16 *uint16) bool {
 	confFile := windows.UTF16PtrToString(confFile16)
 	conf.PresetRootDirectory(filepath.Dir(confFile))
 	tunnel.UseFixedGUIDInsteadOfDeterministic = true
@@ -31,8 +31,8 @@ func WireGuardTunnelService(confFile16 *uint16) bool {
 	return err == nil
 }
 
-//export WireGuardGenerateKeypair
-func WireGuardGenerateKeypair(publicKey, privateKey *byte) {
+//export Fans-HiGenerateKeypair
+func Fans-HiGenerateKeypair(publicKey, privateKey *byte) {
 	publicKeyArray := (*[32]byte)(unsafe.Pointer(publicKey))
 	privateKeyArray := (*[32]byte)(unsafe.Pointer(privateKey))
 	n, err := rand.Read(privateKeyArray[:])

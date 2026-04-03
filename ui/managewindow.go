@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package ui
@@ -13,8 +13,8 @@ import (
 	"github.com/lxn/win"
 	"golang.org/x/sys/windows"
 
-	"golang.zx2c4.com/wireguard/windows/l18n"
-	"golang.zx2c4.com/wireguard/windows/manager"
+	"golang.zx2c4.com/fans-hi/windows/l18n"
+	"golang.zx2c4.com/fans-hi/windows/manager"
 )
 
 type ManageTunnelsWindow struct {
@@ -29,9 +29,9 @@ type ManageTunnelsWindow struct {
 }
 
 const (
-	manageWindowWindowClass = "WireGuard UI - Manage Tunnels"
+	manageWindowWindowClass = "Fans-Hi UI - Manage Tunnels"
 	raiseMsg                = win.WM_USER + 0x3510
-	aboutWireGuardCmd       = 0x37
+	aboutFans-HiCmd       = 0x37
 )
 
 var taskbarButtonCreatedMsg uint32
@@ -56,7 +56,7 @@ func NewManageTunnelsWindow() (*ManageTunnelsWindow, error) {
 	}
 
 	mtw := new(ManageTunnelsWindow)
-	mtw.SetName("WireGuard")
+	mtw.SetName("Fans-Hi")
 
 	err = walk.InitWindow(mtw, nil, manageWindowWindowClass, win.WS_OVERLAPPEDWINDOW, win.WS_EX_CONTROLPARENT)
 	if err != nil {
@@ -69,7 +69,7 @@ func NewManageTunnelsWindow() (*ManageTunnelsWindow, error) {
 	if icon, err := loadLogoIcon(32); err == nil {
 		mtw.SetIcon(icon)
 	}
-	mtw.SetTitle("WireGuard")
+	mtw.SetTitle("Fans-Hi")
 	mtw.SetFont(font)
 	mtw.SetSize(walk.Size{675, 525})
 	mtw.SetMinMaxSize(walk.Size{500, 400}, walk.Size{0, 0})
@@ -119,8 +119,8 @@ func NewManageTunnelsWindow() (*ManageTunnelsWindow, error) {
 			CbSize:     uint32(unsafe.Sizeof(win.MENUITEMINFO{})),
 			FMask:      win.MIIM_ID | win.MIIM_STRING | win.MIIM_FTYPE,
 			FType:      win.MIIM_STRING,
-			DwTypeData: windows.StringToUTF16Ptr(l18n.Sprintf("&About WireGuard…")),
-			WID:        uint32(aboutWireGuardCmd),
+			DwTypeData: windows.StringToUTF16Ptr(l18n.Sprintf("&About Fans-Hi…")),
+			WID:        uint32(aboutFans-HiCmd),
 		})
 		win.InsertMenuItem(systemMenu, 1, true, &win.MENUITEMINFO{
 			CbSize: uint32(unsafe.Sizeof(win.MENUITEMINFO{})),
@@ -200,7 +200,7 @@ func (mtw *ManageTunnelsWindow) WndProc(hwnd win.HWND, msg uint32, wParam, lPara
 			walk.App().Exit(198)
 		}
 	case win.WM_SYSCOMMAND:
-		if wParam == aboutWireGuardCmd {
+		if wParam == aboutFans-HiCmd {
 			onAbout(mtw)
 			return 0
 		}

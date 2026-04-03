@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 /*
@@ -8,7 +8,7 @@
 Some tests in this file require:
 
 - A dedicated network adapter
-	Any network adapter will do. It may be virtual (WireGuardNT, Wintun,
+	Any network adapter will do. It may be virtual (Fans-HiNT, Wintun,
 	etc.). The adapter name must contain string "winipcfg_test".
 	Tests will add, remove, flush DNS servers, change adapter IP address, manipulate
 	routes etc.

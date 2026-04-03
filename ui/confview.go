@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package ui
@@ -13,9 +13,9 @@ import (
 	"github.com/lxn/walk"
 	"github.com/lxn/win"
 
-	"golang.zx2c4.com/wireguard/windows/conf"
-	"golang.zx2c4.com/wireguard/windows/l18n"
-	"golang.zx2c4.com/wireguard/windows/manager"
+	"golang.zx2c4.com/fans-hi/windows/conf"
+	"golang.zx2c4.com/fans-hi/windows/l18n"
+	"golang.zx2c4.com/fans-hi/windows/manager"
 )
 
 type widgetsLine interface {

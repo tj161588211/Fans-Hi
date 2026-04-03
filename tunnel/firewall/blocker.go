@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package firewall
@@ -15,7 +15,7 @@ import (
 
 type wfpObjectInstaller func(uintptr) error
 
-// Fundamental WireGuard specific WFP objects.
+// Fundamental Fans-Hi specific WFP objects.
 type baseObjects struct {
 	provider windows.GUID
 	filters  windows.GUID
@@ -24,7 +24,7 @@ type baseObjects struct {
 var wfpSession uintptr
 
 func createWfpSession() (uintptr, error) {
-	sessionDisplayData, err := createWtFwpmDisplayData0("WireGuard", "WireGuard dynamic session")
+	sessionDisplayData, err := createWtFwpmDisplayData0("Fans-Hi", "Fans-Hi dynamic session")
 	if err != nil {
 		return 0, wrapErr(err)
 	}
@@ -61,7 +61,7 @@ func registerBaseObjects(session uintptr) (*baseObjects, error) {
 	// Register provider.
 	//
 	{
-		displayData, err := createWtFwpmDisplayData0("WireGuard", "WireGuard provider")
+		displayData, err := createWtFwpmDisplayData0("Fans-Hi", "Fans-Hi provider")
 		if err != nil {
 			return nil, wrapErr(err)
 		}
@@ -80,7 +80,7 @@ func registerBaseObjects(session uintptr) (*baseObjects, error) {
 	// Register filters sublayer.
 	//
 	{
-		displayData, err := createWtFwpmDisplayData0("WireGuard filters", "Permissive and blocking filters")
+		displayData, err := createWtFwpmDisplayData0("Fans-Hi filters", "Permissive and blocking filters")
 		if err != nil {
 			return nil, wrapErr(err)
 		}
@@ -115,7 +115,7 @@ func EnableFirewall(luid uint64, doNotRestrict bool, restrictToDNSServers []neti
 			return wrapErr(err)
 		}
 
-		err = permitWireGuardService(session, baseObjects, 15)
+		err = permitFans-HiService(session, baseObjects, 15)
 		if err != nil {
 			return wrapErr(err)
 		}

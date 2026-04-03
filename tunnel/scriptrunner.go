@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package tunnel
@@ -15,7 +15,7 @@ import (
 
 	"golang.org/x/sys/windows"
 
-	"golang.zx2c4.com/wireguard/windows/conf"
+	"golang.zx2c4.com/fans-hi/windows/conf"
 )
 
 func runScriptCommand(command, interfaceName string) error {
@@ -47,7 +47,7 @@ func runScriptCommand(command, interfaceName string) error {
 	}
 	process, err := os.StartProcess(comspec, nil /* CmdLine below */, &os.ProcAttr{
 		Files: []*os.File{devNull, writer, writer},
-		Env:   append(os.Environ(), "WIREGUARD_TUNNEL_NAME="+interfaceName),
+		Env:   append(os.Environ(), "FANS-HI_TUNNEL_NAME="+interfaceName),
 		Sys: &syscall.SysProcAttr{
 			HideWindow: true,
 			CmdLine:    fmt.Sprintf("cmd /c %s", command),

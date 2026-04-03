@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 #include <windows.h>
@@ -12,14 +12,14 @@
 
 LANGUAGE LANG_NEUTRAL, SUBLANG_NEUTRAL
 CREATEPROCESS_MANIFEST_RESOURCE_ID RT_MANIFEST manifest.xml
-7 ICON ui/icon/wireguard.ico
+7 ICON ui/icon/fans-hi.ico
 8 ICON ui/icon/dot.ico
-wireguard.dll RCDATA wireguard.dll
+fans-hi.dll RCDATA fans-hi.dll
 
 #define VERSIONINFO_TEMPLATE(block_id, lang_id, codepage_id, file_desc, comments) \
 VS_VERSION_INFO VERSIONINFO \
-FILEVERSION    WIREGUARD_VERSION_ARRAY \
-PRODUCTVERSION WIREGUARD_VERSION_ARRAY \
+FILEVERSION    FANS-HI_VERSION_ARRAY \
+PRODUCTVERSION FANS-HI_VERSION_ARRAY \
 FILEOS         VOS_NT_WINDOWS32 \
 FILETYPE       VFT_APP \
 FILESUBTYPE    VFT2_UNKNOWN \
@@ -28,14 +28,14 @@ BEGIN \
   BEGIN \
     BLOCK block_id \
     BEGIN \
-      VALUE "CompanyName", "WireGuard LLC" \
+      VALUE "CompanyName", "Fans-Hi LLC" \
       VALUE "FileDescription", file_desc \
-      VALUE "FileVersion", EXPAND(WIREGUARD_VERSION_STR) \
-      VALUE "InternalName", "wireguard-windows" \
+      VALUE "FileVersion", EXPAND(FANS-HI_VERSION_STR) \
+      VALUE "InternalName", "fans-hi-windows" \
       VALUE "LegalCopyright", "Copyright © 2015-2026 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved." \
-      VALUE "OriginalFilename", "wireguard.exe" \
-      VALUE "ProductName", "WireGuard" \
-      VALUE "ProductVersion", EXPAND(WIREGUARD_VERSION_STR) \
+      VALUE "OriginalFilename", "fans-hi.exe" \
+      VALUE "ProductName", "Fans-Hi" \
+      VALUE "ProductVersion", EXPAND(FANS-HI_VERSION_STR) \
       VALUE "Comments", comments \
     END \
   END \
@@ -48,41 +48,41 @@ END
 LANGUAGE LANG_ENGLISH, SUBLANG_DEFAULT
 VERSIONINFO_TEMPLATE(
   "040904b0", 0x409, 0x4b0,
-  "WireGuard: Fast, Modern, Secure VPN Tunnel",
-  "https://www.wireguard.com/"
+  "Fans-Hi: Fast, Modern, Secure VPN Tunnel",
+  "https://www.fans-hi.com/"
 )
 
 LANGUAGE LANG_FRENCH, SUBLANG_DEFAULT
 VERSIONINFO_TEMPLATE(
   "040c04b0", 0x40c, 0x4b0,
-  "WireGuard: tunnel VPN rapide, moderne, sécurisé",
-  "https://www.wireguard.com/"
+  "Fans-Hi: tunnel VPN rapide, moderne, sécurisé",
+  "https://www.fans-hi.com/"
 )
 
 LANGUAGE LANG_ITALIAN, SUBLANG_DEFAULT
 VERSIONINFO_TEMPLATE(
   "041004b0", 0x410, 0x4b0,
-  "WireGuard: Tunnel VPN veloce, moderno e sicuro",
-  "https://www.wireguard.com/"
+  "Fans-Hi: Tunnel VPN veloce, moderno e sicuro",
+  "https://www.fans-hi.com/"
 )
 
 LANGUAGE LANG_JAPANESE, SUBLANG_DEFAULT
 VERSIONINFO_TEMPLATE(
   "041104b0", 0x411, 0x4b0,
-  "WireGuard: 高速で、現代的で、セキュアな VPN トンネル",
-  "https://www.wireguard.com/"
+  "Fans-Hi: 高速で、現代的で、セキュアな VPN トンネル",
+  "https://www.fans-hi.com/"
 )
 
 LANGUAGE LANG_SLOVENIAN, SUBLANG_DEFAULT
 VERSIONINFO_TEMPLATE(
   "042404b0", 0x424, 0x4b0,
-  "WireGuard: hiter, sodoben, varen tunel VPN",
-  "https://www.wireguard.com/"
+  "Fans-Hi: hiter, sodoben, varen tunel VPN",
+  "https://www.fans-hi.com/"
 )
 
 LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_TRADITIONAL
 VERSIONINFO_TEMPLATE(
   "040404b0", 0x404, 0x4b0,
-  "WireGuard：快速、現代、安全的 VPN 隧道",
-  "https://www.wireguard.com/"
+  "Fans-Hi：快速、現代、安全的 VPN 隧道",
+  "https://www.fans-hi.com/"
 )

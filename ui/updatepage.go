@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package ui
@@ -8,9 +8,9 @@ package ui
 import (
 	"github.com/lxn/walk"
 
-	"golang.zx2c4.com/wireguard/windows/l18n"
-	"golang.zx2c4.com/wireguard/windows/manager"
-	"golang.zx2c4.com/wireguard/windows/updater"
+	"golang.zx2c4.com/fans-hi/windows/l18n"
+	"golang.zx2c4.com/fans-hi/windows/manager"
+	"golang.zx2c4.com/fans-hi/windows/updater"
 )
 
 type UpdatePage struct {
@@ -40,7 +40,7 @@ func NewUpdatePage() (*UpdatePage, error) {
 	if err != nil {
 		return nil, err
 	}
-	instructions.SetText(l18n.Sprintf("An update to WireGuard is available. It is highly advisable to update without delay."))
+	instructions.SetText(l18n.Sprintf("An update to Fans-Hi is available. It is highly advisable to update without delay."))
 	instructions.SetMinMaxSize(walk.Size{1, 0}, walk.Size{0, 0})
 
 	status, err := walk.NewTextLabel(up)

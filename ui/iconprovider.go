@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package ui
@@ -8,8 +8,8 @@ package ui
 import (
 	"github.com/lxn/walk"
 
-	"golang.zx2c4.com/wireguard/windows/l18n"
-	"golang.zx2c4.com/wireguard/windows/manager"
+	"golang.zx2c4.com/fans-hi/windows/l18n"
+	"golang.zx2c4.com/fans-hi/windows/manager"
 )
 
 type widthAndState struct {
@@ -31,16 +31,16 @@ func iconWithOverlayForState(state manager.TunnelState, size int) (icon walk.Ima
 		return
 	}
 
-	wireguardIcon, err := loadLogoIcon(size)
+	fans-hiIcon, err := loadLogoIcon(size)
 	if err != nil {
 		return
 	}
 
 	if state == manager.TunnelStopped {
-		return wireguardIcon, err // TODO: if we find something prettier than the gray dot, then remove this clause
+		return fans-hiIcon, err // TODO: if we find something prettier than the gray dot, then remove this clause
 	}
 
-	iconSize := wireguardIcon.Size()
+	iconSize := fans-hiIcon.Size()
 	w := int(float64(iconSize.Width) * 0.65)
 	h := int(float64(iconSize.Height) * 0.65)
 	overlayBounds := walk.Rectangle{iconSize.Width - w, iconSize.Height - h, w, h}
@@ -50,7 +50,7 @@ func iconWithOverlayForState(state manager.TunnelState, size int) (icon walk.Ima
 	}
 
 	icon = walk.NewPaintFuncImage(walk.Size{size, size}, func(canvas *walk.Canvas, bounds walk.Rectangle) error {
-		if err := canvas.DrawImageStretched(wireguardIcon, bounds); err != nil {
+		if err := canvas.DrawImageStretched(fans-hiIcon, bounds); err != nil {
 			return err
 		}
 		if err := canvas.DrawImageStretched(overlayIcon, overlayBounds); err != nil {

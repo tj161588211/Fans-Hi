@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package conf
@@ -38,7 +38,7 @@ func tunnelConfigurationsDirectory() (string, error) {
 }
 
 // PresetRootDirectory causes RootDirectory() to not try any automatic deduction, and instead
-// uses what's passed to it. This isn't used by wireguard-windows, but is useful for external
+// uses what's passed to it. This isn't used by fans-hi-windows, but is useful for external
 // consumers of our libraries who might want to do strange things.
 func PresetRootDirectory(root string) {
 	cachedRootDir = root
@@ -52,7 +52,7 @@ func RootDirectory(create bool) (string, error) {
 	if err != nil {
 		return "", err
 	}
-	root = filepath.Join(root, "WireGuard")
+	root = filepath.Join(root, "Fans-Hi")
 	if !create {
 		return filepath.Join(root, "Data"), nil
 	}

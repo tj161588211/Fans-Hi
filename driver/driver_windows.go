@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2017-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2017-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package driver
@@ -12,7 +12,7 @@ import (
 	"unsafe"
 
 	"golang.org/x/sys/windows"
-	"golang.zx2c4.com/wireguard/windows/tunnel/winipcfg"
+	"golang.zx2c4.com/fans-hi/windows/tunnel/winipcfg"
 )
 
 type loggerLevel int
@@ -31,14 +31,14 @@ type Adapter struct {
 }
 
 var (
-	modwireguard                         = newLazyDLL("wireguard.dll", setupLogger)
-	procWireGuardCreateAdapter           = modwireguard.NewProc("WireGuardCreateAdapter")
-	procWireGuardOpenAdapter             = modwireguard.NewProc("WireGuardOpenAdapter")
-	procWireGuardCloseAdapter            = modwireguard.NewProc("WireGuardCloseAdapter")
-	procWireGuardDeleteDriver            = modwireguard.NewProc("WireGuardDeleteDriver")
-	procWireGuardGetAdapterLUID          = modwireguard.NewProc("WireGuardGetAdapterLUID")
-	procWireGuardGetRunningDriverVersion = modwireguard.NewProc("WireGuardGetRunningDriverVersion")
-	procWireGuardSetAdapterLogging       = modwireguard.NewProc("WireGuardSetAdapterLogging")
+	modfans-hi                         = newLazyDLL("fans-hi.dll", setupLogger)
+	procFans-HiCreateAdapter           = modfans-hi.NewProc("Fans-HiCreateAdapter")
+	procFans-HiOpenAdapter             = modfans-hi.NewProc("Fans-HiOpenAdapter")
+	procFans-HiCloseAdapter            = modfans-hi.NewProc("Fans-HiCloseAdapter")
+	procFans-HiDeleteDriver            = modfans-hi.NewProc("Fans-HiDeleteDriver")
+	procFans-HiGetAdapterLUID          = modfans-hi.NewProc("Fans-HiGetAdapterLUID")
+	procFans-HiGetRunningDriverVersion = modfans-hi.NewProc("Fans-HiGetRunningDriverVersion")
+	procFans-HiSetAdapterLogging       = modfans-hi.NewProc("Fans-HiSetAdapterLogging")
 )
 
 type TimestampedWriter interface {
@@ -67,19 +67,19 @@ func setupLogger(dll *lazyDLL) {
 	} else if runtime.GOARCH == "amd64" || runtime.GOARCH == "arm64" {
 		callback = windows.NewCallback(logMessage)
 	}
-	syscall.SyscallN(dll.NewProc("WireGuardSetLogger").Addr(), callback)
+	syscall.SyscallN(dll.NewProc("Fans-HiSetLogger").Addr(), callback)
 }
 
-func closeAdapter(wireguard *Adapter) {
-	syscall.SyscallN(procWireGuardCloseAdapter.Addr(), wireguard.handle)
+func closeAdapter(fans-hi *Adapter) {
+	syscall.SyscallN(procFans-HiCloseAdapter.Addr(), fans-hi.handle)
 }
 
-// CreateAdapter creates a WireGuard adapter. name is the cosmetic name of the adapter.
-// tunnelType represents the type of adapter and should be "WireGuard". requestedGUID is
+// CreateAdapter creates a Fans-Hi adapter. name is the cosmetic name of the adapter.
+// tunnelType represents the type of adapter and should be "Fans-Hi". requestedGUID is
 // the GUID of the created network adapter, which then influences NLA generation
 // deterministically. If it is set to nil, the GUID is chosen by the system at random,
 // and hence a new NLA entry is created for each new adapter.
-func CreateAdapter(name, tunnelType string, requestedGUID *windows.GUID) (wireguard *Adapter, err error) {
+func CreateAdapter(name, tunnelType string, requestedGUID *windows.GUID) (fans-hi *Adapter, err error) {
 	var name16 *uint16
 	name16, err = windows.UTF16PtrFromString(name)
 	if err != nil {
@@ -90,37 +90,37 @@ func CreateAdapter(name, tunnelType string, requestedGUID *windows.GUID) (wiregu
 	if err != nil {
 		return
 	}
-	r0, _, e1 := syscall.SyscallN(procWireGuardCreateAdapter.Addr(), uintptr(unsafe.Pointer(name16)), uintptr(unsafe.Pointer(tunnelType16)), uintptr(unsafe.Pointer(requestedGUID)))
+	r0, _, e1 := syscall.SyscallN(procFans-HiCreateAdapter.Addr(), uintptr(unsafe.Pointer(name16)), uintptr(unsafe.Pointer(tunnelType16)), uintptr(unsafe.Pointer(requestedGUID)))
 	if r0 == 0 {
 		err = e1
 		return
 	}
-	wireguard = &Adapter{handle: r0}
-	runtime.SetFinalizer(wireguard, closeAdapter)
+	fans-hi = &Adapter{handle: r0}
+	runtime.SetFinalizer(fans-hi, closeAdapter)
 	return
 }
 
-// OpenAdapter opens an existing WireGuard adapter by name.
-func OpenAdapter(name string) (wireguard *Adapter, err error) {
+// OpenAdapter opens an existing Fans-Hi adapter by name.
+func OpenAdapter(name string) (fans-hi *Adapter, err error) {
 	var name16 *uint16
 	name16, err = windows.UTF16PtrFromString(name)
 	if err != nil {
 		return
 	}
-	r0, _, e1 := syscall.SyscallN(procWireGuardOpenAdapter.Addr(), uintptr(unsafe.Pointer(name16)))
+	r0, _, e1 := syscall.SyscallN(procFans-HiOpenAdapter.Addr(), uintptr(unsafe.Pointer(name16)))
 	if r0 == 0 {
 		err = e1
 		return
 	}
-	wireguard = &Adapter{handle: r0}
-	runtime.SetFinalizer(wireguard, closeAdapter)
+	fans-hi = &Adapter{handle: r0}
+	runtime.SetFinalizer(fans-hi, closeAdapter)
 	return
 }
 
-// Close closes a WireGuard adapter.
-func (wireguard *Adapter) Close() (err error) {
-	runtime.SetFinalizer(wireguard, nil)
-	r1, _, e1 := syscall.SyscallN(procWireGuardCloseAdapter.Addr(), wireguard.handle)
+// Close closes a Fans-Hi adapter.
+func (fans-hi *Adapter) Close() (err error) {
+	runtime.SetFinalizer(fans-hi, nil)
+	r1, _, e1 := syscall.SyscallN(procFans-HiCloseAdapter.Addr(), fans-hi.handle)
 	if r1 == 0 {
 		err = e1
 	}
@@ -129,7 +129,7 @@ func (wireguard *Adapter) Close() (err error) {
 
 // Uninstall removes the driver from the system if no drivers are currently in use.
 func Uninstall() (err error) {
-	r1, _, e1 := syscall.SyscallN(procWireGuardDeleteDriver.Addr())
+	r1, _, e1 := syscall.SyscallN(procFans-HiDeleteDriver.Addr())
 	if r1 == 0 {
 		err = e1
 	}
@@ -144,9 +144,9 @@ const (
 	AdapterLogOnWithPrefix AdapterLogState = 2
 )
 
-// SetLogging enables or disables logging on the WireGuard adapter.
-func (wireguard *Adapter) SetLogging(logState AdapterLogState) (err error) {
-	r1, _, e1 := syscall.SyscallN(procWireGuardSetAdapterLogging.Addr(), wireguard.handle, uintptr(logState))
+// SetLogging enables or disables logging on the Fans-Hi adapter.
+func (fans-hi *Adapter) SetLogging(logState AdapterLogState) (err error) {
+	r1, _, e1 := syscall.SyscallN(procFans-HiSetAdapterLogging.Addr(), fans-hi.handle, uintptr(logState))
 	if r1 == 0 {
 		err = e1
 	}
@@ -155,7 +155,7 @@ func (wireguard *Adapter) SetLogging(logState AdapterLogState) (err error) {
 
 // RunningVersion returns the version of the loaded driver.
 func RunningVersion() (version uint32, err error) {
-	r0, _, e1 := syscall.SyscallN(procWireGuardGetRunningDriverVersion.Addr())
+	r0, _, e1 := syscall.SyscallN(procFans-HiGetRunningDriverVersion.Addr())
 	version = uint32(r0)
 	if version == 0 {
 		err = e1
@@ -164,7 +164,7 @@ func RunningVersion() (version uint32, err error) {
 }
 
 // LUID returns the LUID of the adapter.
-func (wireguard *Adapter) LUID() (luid winipcfg.LUID) {
-	syscall.SyscallN(procWireGuardGetAdapterLUID.Addr(), wireguard.handle, uintptr(unsafe.Pointer(&luid)))
+func (fans-hi *Adapter) LUID() (luid winipcfg.LUID) {
+	syscall.SyscallN(procFans-HiGetAdapterLUID.Addr(), fans-hi.handle, uintptr(unsafe.Pointer(&luid)))
 	return
 }

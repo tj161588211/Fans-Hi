@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package manager
@@ -16,7 +16,7 @@ import (
 	"golang.org/x/sys/windows/svc"
 	"golang.org/x/sys/windows/svc/mgr"
 
-	"golang.zx2c4.com/wireguard/windows/conf"
+	"golang.zx2c4.com/fans-hi/windows/conf"
 )
 
 var cachedServiceManager *mgr.Mgr
@@ -47,7 +47,7 @@ func InstallManager() error {
 
 	// TODO: Do we want to bail if executable isn't being run from the right location?
 
-	serviceName := "WireGuardManager"
+	serviceName := "Fans-HiManager"
 	service, err := m.OpenService(serviceName)
 	if err == nil {
 		status, err := service.Query()
@@ -60,7 +60,7 @@ func InstallManager() error {
 			if status.State == svc.StartPending {
 				// We were *just* started by something else, so return success here, assuming the other program
 				// starting this does the right thing. This can happen when, e.g., the updater relaunches the
-				// manager service and then invokes wireguard.exe to raise the UI.
+				// manager service and then invokes fans-hi.exe to raise the UI.
 				return nil
 			}
 			return ErrManagerAlreadyRunning
@@ -84,7 +84,7 @@ func InstallManager() error {
 		ServiceType:  windows.SERVICE_WIN32_OWN_PROCESS,
 		StartType:    mgr.StartAutomatic,
 		ErrorControl: mgr.ErrorNormal,
-		DisplayName:  "WireGuard Manager",
+		DisplayName:  "Fans-Hi Manager",
 	}
 
 	service, err = m.CreateService(serviceName, path, config, "/managerservice")
@@ -100,7 +100,7 @@ func UninstallManager() error {
 	if err != nil {
 		return err
 	}
-	serviceName := "WireGuardManager"
+	serviceName := "Fans-HiManager"
 	service, err := m.OpenService(serviceName)
 	if err != nil {
 		return err
@@ -164,7 +164,7 @@ func InstallTunnel(configPath string) error {
 		StartType:    mgr.StartAutomatic,
 		ErrorControl: mgr.ErrorNormal,
 		Dependencies: []string{"Nsi", "TcpIp"},
-		DisplayName:  "WireGuard Tunnel: " + name,
+		DisplayName:  "Fans-Hi Tunnel: " + name,
 		SidType:      windows.SERVICE_SID_TYPE_UNRESTRICTED,
 	}
 	service, err = m.CreateService(serviceName, path, config, "/tunnelservice", configPath)

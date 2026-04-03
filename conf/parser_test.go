@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package conf
@@ -33,7 +33,7 @@ PersistentKeepalive = 100
 [Peer] 
 PublicKey = gN65BkIKy1eCE9pP1wdc8ROUtkHLF2PfAqYdyYBz6EA= 
 PresharedKey = TrMvSoP4jYQlY6RIzBgbssQqY3vxI2Pi+y71lOWWXX0= 
-Endpoint = test.wireguard.com:18981 
+Endpoint = test.fans-hi.com:18981 
 AllowedIPs = 10.10.10.230/32`
 
 func noError(t *testing.T, err error) bool {
@@ -96,7 +96,7 @@ func TestFromWgQuick(t *testing.T) {
 		equal(t, uint16(100), conf.Peers[1].PersistentKeepalive)
 
 		lenTest(t, conf.Peers[2].AllowedIPs, 1)
-		equal(t, Endpoint{Host: "test.wireguard.com", Port: 18981}, conf.Peers[2].Endpoint)
+		equal(t, Endpoint{Host: "test.fans-hi.com", Port: 18981}, conf.Peers[2].Endpoint)
 		equal(t, "gN65BkIKy1eCE9pP1wdc8ROUtkHLF2PfAqYdyYBz6EA=", conf.Peers[2].PublicKey.String())
 		equal(t, "TrMvSoP4jYQlY6RIzBgbssQqY3vxI2Pi+y71lOWWXX0=", conf.Peers[2].PresharedKey.String())
 	}
@@ -112,9 +112,9 @@ func TestParseEndpoint(t *testing.T) {
 		equal(t, "192.168.42.0", e.Host)
 		equal(t, uint16(51880), e.Port)
 	}
-	e, err = parseEndpoint("test.wireguard.com:18981")
+	e, err = parseEndpoint("test.fans-hi.com:18981")
 	if noError(t, err) {
-		equal(t, "test.wireguard.com", e.Host)
+		equal(t, "test.fans-hi.com", e.Host)
 		equal(t, uint16(18981), e.Port)
 	}
 	e, err = parseEndpoint("[2607:5300:60:6b0::c05f:543]:2468")

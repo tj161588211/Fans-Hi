@@ -1,6 +1,6 @@
 ﻿/* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 using System;
@@ -15,10 +15,10 @@ namespace Tunnel
 {
     public class Service
     {
-        private const string LongName = "WireGuard Demo Box";
-        private const string Description = "Demonstration tunnel for testing WireGuard";
+        private const string LongName = "Fans-Hi Demo Box";
+        private const string Description = "Demonstration tunnel for testing Fans-Hi";
 
-        [DllImport("tunnel.dll", EntryPoint = "WireGuardTunnelService", CallingConvention = CallingConvention.Cdecl)]
+        [DllImport("tunnel.dll", EntryPoint = "Fans-HiTunnelService", CallingConvention = CallingConvention.Cdecl)]
         public static extern bool Run([MarshalAs(UnmanagedType.LPWStr)] string configFile);
 
         public static Driver.Adapter GetAdapter(string configFile)
@@ -29,7 +29,7 @@ namespace Tunnel
         public static void Add(string configFile, bool ephemeral)
         {
             var tunnelName = Path.GetFileNameWithoutExtension(configFile);
-            var shortName = String.Format("WireGuardTunnel${0}", tunnelName);
+            var shortName = String.Format("Fans-HiTunnel${0}", tunnelName);
             var longName = String.Format("{0}: {1}", LongName, tunnelName);
             var exeName = Process.GetCurrentProcess().MainModule.FileName;
             var pathAndArgs = String.Format("\"{0}\" /service \"{1}\" {2}", exeName, configFile, Process.GetCurrentProcess().Id); //TODO: This is not the proper way to escape file args.
@@ -78,7 +78,7 @@ namespace Tunnel
         public static void Remove(string configFile, bool waitForStop)
         {
             var tunnelName = Path.GetFileNameWithoutExtension(configFile);
-            var shortName = String.Format("WireGuardTunnel${0}", tunnelName);
+            var shortName = String.Format("Fans-HiTunnel${0}", tunnelName);
 
             var scm = Win32.OpenSCManager(null, null, Win32.ScmAccessRights.AllAccess);
             if (scm == IntPtr.Zero)

@@ -23,15 +23,15 @@ BEGIN
   BEGIN
     BLOCK "040904b0"
     BEGIN
-      VALUE "CompanyName", "WireGuard LLC"
-      VALUE "FileDescription", "WireGuard Installer: Fast, Modern, Secure VPN Tunnel"
+      VALUE "CompanyName", "Fans-Hi LLC"
+      VALUE "FileDescription", "Fans-Hi Installer: Fast, Modern, Secure VPN Tunnel"
       VALUE "FileVersion", VERSION_STR
-      VALUE "InternalName", "wireguard-installer"
+      VALUE "InternalName", "fans-hi-installer"
       VALUE "LegalCopyright", "Copyright © 2015-2026 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved."
-      VALUE "OriginalFilename", "wireguard-installer.exe"
-      VALUE "ProductName", "WireGuard"
+      VALUE "OriginalFilename", "fans-hi-installer.exe"
+      VALUE "ProductName", "Fans-Hi"
       VALUE "ProductVersion", VERSION_STR
-      VALUE "Comments", "https://www.wireguard.com/"
+      VALUE "Comments", "https://www.fans-hi.com/"
     END
   END
   BLOCK "VarFileInfo"

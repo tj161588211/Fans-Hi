@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2017-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2017-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package driver
@@ -10,7 +10,7 @@ import (
 	"unsafe"
 
 	"golang.org/x/sys/windows"
-	"golang.zx2c4.com/wireguard/windows/tunnel/winipcfg"
+	"golang.zx2c4.com/fans-hi/windows/tunnel/winipcfg"
 )
 
 type AdapterState uint32
@@ -79,15 +79,15 @@ type Interface struct {
 }
 
 var (
-	procWireGuardSetAdapterState  = modwireguard.NewProc("WireGuardSetAdapterState")
-	procWireGuardGetAdapterState  = modwireguard.NewProc("WireGuardGetAdapterState")
-	procWireGuardSetConfiguration = modwireguard.NewProc("WireGuardSetConfiguration")
-	procWireGuardGetConfiguration = modwireguard.NewProc("WireGuardGetConfiguration")
+	procFans-HiSetAdapterState  = modfans-hi.NewProc("Fans-HiSetAdapterState")
+	procFans-HiGetAdapterState  = modfans-hi.NewProc("Fans-HiGetAdapterState")
+	procFans-HiSetConfiguration = modfans-hi.NewProc("Fans-HiSetConfiguration")
+	procFans-HiGetConfiguration = modfans-hi.NewProc("Fans-HiGetConfiguration")
 )
 
 // SetAdapterState sets the adapter either Up or Down.
-func (wireguard *Adapter) SetAdapterState(adapterState AdapterState) (err error) {
-	r0, _, e1 := syscall.SyscallN(procWireGuardSetAdapterState.Addr(), wireguard.handle, uintptr(adapterState))
+func (fans-hi *Adapter) SetAdapterState(adapterState AdapterState) (err error) {
+	r0, _, e1 := syscall.SyscallN(procFans-HiSetAdapterState.Addr(), fans-hi.handle, uintptr(adapterState))
 	if r0 == 0 {
 		err = e1
 	}
@@ -95,8 +95,8 @@ func (wireguard *Adapter) SetAdapterState(adapterState AdapterState) (err error)
 }
 
 // AdapterState returns the current state of the adapter.
-func (wireguard *Adapter) AdapterState() (adapterState AdapterState, err error) {
-	r0, _, e1 := syscall.SyscallN(procWireGuardGetAdapterState.Addr(), wireguard.handle, uintptr(unsafe.Pointer(&adapterState)))
+func (fans-hi *Adapter) AdapterState() (adapterState AdapterState, err error) {
+	r0, _, e1 := syscall.SyscallN(procFans-HiGetAdapterState.Addr(), fans-hi.handle, uintptr(unsafe.Pointer(&adapterState)))
 	if r0 == 0 {
 		err = e1
 	}
@@ -104,8 +104,8 @@ func (wireguard *Adapter) AdapterState() (adapterState AdapterState, err error) 
 }
 
 // SetConfiguration sets the adapter configuration.
-func (wireguard *Adapter) SetConfiguration(interfaze *Interface, size uint32) (err error) {
-	r0, _, e1 := syscall.SyscallN(procWireGuardSetConfiguration.Addr(), wireguard.handle, uintptr(unsafe.Pointer(interfaze)), uintptr(size))
+func (fans-hi *Adapter) SetConfiguration(interfaze *Interface, size uint32) (err error) {
+	r0, _, e1 := syscall.SyscallN(procFans-HiSetConfiguration.Addr(), fans-hi.handle, uintptr(unsafe.Pointer(interfaze)), uintptr(size))
 	if r0 == 0 {
 		err = e1
 	}
@@ -113,16 +113,16 @@ func (wireguard *Adapter) SetConfiguration(interfaze *Interface, size uint32) (e
 }
 
 // Configuration gets the adapter configuration.
-func (wireguard *Adapter) Configuration() (interfaze *Interface, err error) {
-	size := wireguard.lastGetGuessSize
+func (fans-hi *Adapter) Configuration() (interfaze *Interface, err error) {
+	size := fans-hi.lastGetGuessSize
 	if size == 0 {
 		size = 512
 	}
 	for {
 		buf := make([]byte, size)
-		r0, _, e1 := syscall.SyscallN(procWireGuardGetConfiguration.Addr(), wireguard.handle, uintptr(unsafe.Pointer(&buf[0])), uintptr(unsafe.Pointer(&size)))
+		r0, _, e1 := syscall.SyscallN(procFans-HiGetConfiguration.Addr(), fans-hi.handle, uintptr(unsafe.Pointer(&buf[0])), uintptr(unsafe.Pointer(&size)))
 		if r0 != 0 {
-			wireguard.lastGetGuessSize = size
+			fans-hi.lastGetGuessSize = size
 			return (*Interface)(unsafe.Pointer(&buf[0])), nil
 		}
 		if e1 != windows.ERROR_MORE_DATA {

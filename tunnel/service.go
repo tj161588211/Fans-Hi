@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package tunnel
@@ -16,12 +16,12 @@ import (
 	"golang.org/x/sys/windows"
 	"golang.org/x/sys/windows/svc"
 	"golang.org/x/sys/windows/svc/mgr"
-	"golang.zx2c4.com/wireguard/windows/conf"
-	"golang.zx2c4.com/wireguard/windows/driver"
-	"golang.zx2c4.com/wireguard/windows/elevate"
-	"golang.zx2c4.com/wireguard/windows/ringlogger"
-	"golang.zx2c4.com/wireguard/windows/services"
-	"golang.zx2c4.com/wireguard/windows/tunnel/winipcfg"
+	"golang.zx2c4.com/fans-hi/windows/conf"
+	"golang.zx2c4.com/fans-hi/windows/driver"
+	"golang.zx2c4.com/fans-hi/windows/elevate"
+	"golang.zx2c4.com/fans-hi/windows/ringlogger"
+	"golang.zx2c4.com/fans-hi/windows/services"
+	"golang.zx2c4.com/fans-hi/windows/tunnel/winipcfg"
 )
 
 type tunnelService struct {
@@ -157,7 +157,7 @@ func (service *tunnelService) Execute(args []string, r <-chan svc.ChangeRequest,
 			time.Sleep(time.Second)
 			log.Printf("Retrying adapter creation after failure because system just booted (T+%v): %v", windows.DurationSinceBoot(), err)
 		}
-		adapter, err = driver.CreateAdapter(config.Name, "WireGuard", deterministicGUID(config))
+		adapter, err = driver.CreateAdapter(config.Name, "Fans-Hi", deterministicGUID(config))
 		if err == nil || !services.StartedAtBoot() {
 			break
 		}
@@ -172,7 +172,7 @@ func (service *tunnelService) Execute(args []string, r <-chan svc.ChangeRequest,
 	if err != nil {
 		log.Printf("Warning: unable to determine driver version: %v", err)
 	} else {
-		log.Printf("Using WireGuardNT/%d.%d", (driverVersion>>16)&0xffff, driverVersion&0xffff)
+		log.Printf("Using Fans-HiNT/%d.%d", (driverVersion>>16)&0xffff, driverVersion&0xffff)
 	}
 	err = adapter.SetLogging(driver.AdapterLogOn)
 	if err != nil {

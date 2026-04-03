@@ -1,6 +1,6 @@
 ﻿/* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 namespace DemoUI
@@ -71,7 +71,7 @@ namespace DemoUI
             this.Controls.Add(this.logBox);
             this.Controls.Add(this.connectButton);
             this.Name = "MainWindow";
-            this.Text = "WireGuard Demo Client";
+            this.Text = "Fans-Hi Demo Client";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.MainWindow_FormClosing);
             this.Load += new System.EventHandler(this.MainWindow_Load);
             this.ResumeLayout(false);

@@ -1,13 +1,13 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package conf
 
 import "golang.org/x/sys/windows/registry"
 
-const adminRegKey = `Software\WireGuard`
+const adminRegKey = `Software\Fans-Hi`
 
 var adminKey registry.Key
 

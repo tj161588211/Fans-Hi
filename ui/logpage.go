@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 package ui
@@ -12,8 +12,8 @@ import (
 	"time"
 
 	"github.com/lxn/walk"
-	"golang.zx2c4.com/wireguard/windows/l18n"
-	"golang.zx2c4.com/wireguard/windows/ringlogger"
+	"golang.zx2c4.com/fans-hi/windows/l18n"
+	"golang.zx2c4.com/fans-hi/windows/ringlogger"
 )
 
 const (
@@ -148,7 +148,7 @@ func (lp *LogPage) onSelectAll() {
 func (lp *LogPage) onSave() {
 	fd := walk.FileDialog{
 		Filter:   l18n.Sprintf("Text Files (*.txt)|*.txt|All Files (*.*)|*.*"),
-		FilePath: fmt.Sprintf("wireguard-log-%s.txt", time.Now().Format("2006-01-02T150405")),
+		FilePath: fmt.Sprintf("fans-hi-log-%s.txt", time.Now().Format("2006-01-02T150405")),
 		Title:    l18n.Sprintf("Export log to file"),
 	}
 

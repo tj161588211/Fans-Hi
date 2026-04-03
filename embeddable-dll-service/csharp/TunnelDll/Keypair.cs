@@ -1,6 +1,6 @@
 ﻿/* SPDX-License-Identifier: MIT
  *
- * Copyright (C) 2019-2026 WireGuard LLC. All Rights Reserved.
+ * Copyright (C) 2019-2026 Fans-Hi LLC. All Rights Reserved.
  */
 
 using System;
@@ -19,14 +19,14 @@ namespace Tunnel
             Private = priv;
         }
 
-        [DllImport("tunnel.dll", EntryPoint = "WireGuardGenerateKeypair", CallingConvention = CallingConvention.Cdecl)]
-        private static extern bool WireGuardGenerateKeypair(byte[] publicKey, byte[] privateKey);
+        [DllImport("tunnel.dll", EntryPoint = "Fans-HiGenerateKeypair", CallingConvention = CallingConvention.Cdecl)]
+        private static extern bool Fans-HiGenerateKeypair(byte[] publicKey, byte[] privateKey);
 
         public static Keypair Generate()
         {
             var publicKey = new byte[32];
             var privateKey = new byte[32];
-            WireGuardGenerateKeypair(publicKey, privateKey);
+            Fans-HiGenerateKeypair(publicKey, privateKey);
             return new Keypair(Convert.ToBase64String(publicKey), Convert.ToBase64String(privateKey));
         }
     }

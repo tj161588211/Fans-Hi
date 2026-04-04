@@ -60,7 +60,8 @@ func info(title, format string, v ...any) {
 	if log.Writer() == io.Discard {
 		windows.MessageBox(0, windows.StringToUTF16Ptr(l18n.Sprintf(format, v...)), windows.StringToUTF16Ptr(title), windows.MB_ICONINFORMATION)
 	} else {
-		log.Printf(title+":\n"+format, v...)
+		log.Printf(title+":
+"+format, v...)
 	}
 }
 
@@ -80,9 +81,11 @@ func usage() {
 	}
 	builder := strings.Builder{}
 	for _, flag := range flags {
-		builder.WriteString(fmt.Sprintf("    %s\n", flag))
+		builder.WriteString(fmt.Sprintf("    %s
+", flag))
 	}
-	info(l18n.Sprintf("Command Line Options"), "Usage: %s [\n%s]", os.Args[0], builder.String())
+	info(l18n.Sprintf("Command Line Options"), "Usage: %s [
+%s]", os.Args[0], builder.String())
 	os.Exit(1)
 }
 
@@ -312,13 +315,15 @@ func main() {
 					if progress.BytesTotal > 0 {
 						percent = float64(progress.BytesDownloaded) / float64(progress.BytesTotal) * 100.0
 					}
-					log.Printf("%s: %d/%d (%.2f%%)\n", progress.Activity, progress.BytesDownloaded, progress.BytesTotal, percent)
+					log.Printf("%s: %d/%d (%.2f%%)
+", progress.Activity, progress.BytesDownloaded, progress.BytesTotal, percent)
 				} else {
 					log.Println(progress.Activity)
 				}
 			}
 			if progress.Error != nil {
-				log.Printf("Error: %v\n", progress.Error)
+				log.Printf("Error: %v
+", progress.Error)
 			}
 			if progress.Complete || progress.Error != nil {
 				return

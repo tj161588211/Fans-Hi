@@ -1,4 +1,4 @@
-name: Build Fans-Hi v1.0.1 (License Check)
+name: Build Fans-Hi v1.0.1
 
 on:
   push:
@@ -6,22 +6,27 @@ on:
   workflow_dispatch:
 
 jobs:
-  build-windows:
+  build:
     runs-on: windows-latest
     steps:
-    - uses: actions/checkout@v3
-      with:
-        ref: v1.0.1-license-check
-    - name: Set up Go
-      uses: actions/setup-go@v4
-      with:
-        go-version: '1.21'
-    - name: Build
-      run: |
-        go mod download
-        # 编译带验证的版本
-        go build -ldflags="-s -w" -o Fans-Hi-v1.0.1.exe .
-    - uses: actions/upload-artifact@v3
-      with:
-        name: Fans-Hi-v1.0.1-Windows
-        path: Fans-Hi-v1.0.1.exe
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: v1.0.1-license-check
+          
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.21'
+          
+      - name: Download dependencies
+        run: go mod download
+        
+      - name: Build
+        run: go build -ldflags="-s -w" -o Fans-Hi-v1.0.1.exe .
+        
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Fans-Hi-v1.0.1-Windows
+          path: Fans-Hi-v1.0.1.exe

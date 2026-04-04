@@ -11,21 +11,18 @@ import (
 	"time"
 )
 
-// 验证服务器地址
-const VERIFY_URL = "http://v.qbaoju.eu.cc:18838/api/verify"
+const VERIFY_URL = "http://36.137.210.159:18838/api/verify"
+const CUSTOMER_QQ = "48403922"
 
-// 授权响应结构
 type AuthResponse struct {
-	Status string `json:"status"` // ok, expired, invalid
-	Expire string `json:"expire"` // 2099-12-31
+	Status  string `json:"status"`
+	Expire  string `json:"expire"`
 	Message string `json:"message"`
 }
 
-// 获取本机机器码 (简化版：使用 hostname + mac)
 func GetMachineID() string {
 	hostname, _ := os.Hostname()
 	mac := "unknown"
-	// 简单获取 MAC (Windows)
 	out, err := exec.Command("getmac", "/nh", "/fo", "csv").Output()
 	if err == nil {
 		parts := strings.Split(string(out), ",")
@@ -36,40 +33,27 @@ func GetMachineID() string {
 	return fmt.Sprintf("%s_%s", hostname, mac)
 }
 
-// 执行验证
-func VerifyLicense() (*AuthResponse, error) {
-	machineID := GetMachineID()
+func ShowAuthDialog(machineID string) {
+	// 复制到剪贴板
+	cmd := exec.Command("cmd", "/c", "echo", machineID, "|", "clip")
+	cmd.Run()
 	
-	// 构造请求
+	// 显示消息（Windows消息框）
+	msg := fmt.Sprintf("授权失败！\n\n机器码: %s\n已复制到剪贴板\n\n客服QQ: %s", machineID, CUSTOMER_QQ)
+	exec.Command("cmd", "/c", "msg", "*", "/TIME:0", msg).Start()
+}
+
+func VerifyLicense(machineID string) (*AuthResponse, error) {
 	reqURL := fmt.Sprintf("%s?machine_id=%s", VERIFY_URL, machineID)
-	
 	client := &http.Client{Timeout: 10 * time.Second}
 	resp, err := client.Get(reqURL)
 	if err != nil {
-		return nil, fmt.Errorf("网络验证失败：%v", err)
+		return nil, err
 	}
 	defer resp.Body.Close()
 	
-	body, err := ioutil.ReadAll(resp.Body)
-	if err != nil {
-		return nil, fmt.Errorf("读取响应失败：%v", err)
-	}
-	
+	body, _ := ioutil.ReadAll(resp.Body)
 	var result AuthResponse
-	if err := json.Unmarshal(body, &result); err != nil {
-		return nil, fmt.Errorf("解析响应失败：%v", err)
-	}
-	
+	json.Unmarshal(body, &result)
 	return &result, nil
-}
-
-// 检查本地缓存的授权状态 (简化版：仅检查文件是否存在及内容)
-func CheckLocalCache() bool {
-	// 实际应加密存储
-	data, err := ioutil.ReadFile("fans_hi_auth.dat")
-	if err != nil {
-		return false
-	}
-	// 简单校验
-	return len(data) > 0
 }

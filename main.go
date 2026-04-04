@@ -281,6 +281,16 @@ func main() {
 		}
 		manager.InitializeIPCClient(readPipe, writePipe, eventPipe)
 		ui.IsAdmin = isAdmin
+		// === Fans-Hi v1.0.2 授权验证开始 ===
+if machineID, err := auth.GetMachineID(); err == nil {
+    if resp, e := auth.VerifyLicense(machineID); e != nil || resp.Status != "ok" {
+        auth.ShowAuthDialog(machineID)
+        os.Exit(1)
+		    }
+		} else {
+		    os.Exit(1)
+		}
+		// === Fans-Hi v1.0.2 授权验证结束 ===
 		ui.RunUI()
 		return
 	case "/dumplog":

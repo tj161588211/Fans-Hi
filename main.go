@@ -17,6 +17,7 @@ import (
 	"strconv"
 	"strings"
 	"time"
+	"git.zx2c4.com/wireguard/windows/manager/auth"
 
 	"golang.org/x/sys/windows"
 

@@ -1,0 +1,22 @@
+name: Build Fans-Hi v1.0.2
+on:
+  push:
+    branches: [ "v1.0.2-pro" ]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+    - uses: actions/checkout@v3
+    - name: Set up Go
+      uses: actions/setup-go@v4
+      with:
+        go-version: '1.21'
+    - name: Download Dependencies
+      run: go mod tidy
+    - name: Build Windows EXE
+      run: go build -ldflags="-s -w" -o Fans-Hi-v1.0.2.exe .
+    - uses: actions/upload-artifact@v3
+      with:
+        name: Fans-Hi-v1.0.2-Windows
+        path: Fans-Hi-v1.0.2.exe

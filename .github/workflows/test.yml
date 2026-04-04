@@ -1,0 +1,14 @@
+name: Simple Build
+
+on:
+  push:
+    branches: [v1.0.2-pro]
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest  # 先用 ubuntu 测试，排除 windows 环境问题
+    steps:
+      - uses: actions/checkout@v3
+      - name: Hello
+        run: echo "Hello World"

@@ -6,8 +6,7 @@
 package main
 
 import (
-	"my-wireguard-client/manager/auth"
-	"debug/pe"
+		"debug/pe"
 	"errors"
 	"fmt"
 	"io"
